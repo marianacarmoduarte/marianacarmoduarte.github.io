@@ -33,6 +33,7 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
+external_link: 'https://ejpr.onlinelibrary.wiley.com/doi/10.1111/1475-6765.12683'
 url_pdf: 'https://ejpr.onlinelibrary.wiley.com/doi/10.1111/1475-6765.12683'
 url_code: 'https://osf.io/xjgny/'
 url_dataset: ''
