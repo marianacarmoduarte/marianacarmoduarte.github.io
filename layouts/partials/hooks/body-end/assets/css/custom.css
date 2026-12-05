@@ -1,0 +1,16 @@
+/* Hide inactive sections */
+.home-section[hidden] {
+  display: none !important;
+}
+
+/* Keep navigation visible */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+/* Highlight the selected navigation item */
+.navbar .nav-link.active {
+  font-weight: 700;
+}
