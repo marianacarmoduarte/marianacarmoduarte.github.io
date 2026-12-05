@@ -1,0 +1,83 @@
+<script>
+(function () {
+  const sectionIds = ["about", "publications", "workingpapers", "data", "contact"];
+
+  function initSectionTabs() {
+    const sections = sectionIds
+      .map(id => document.getElementById(id))
+      .filter(Boolean);
+
+    if (!sections.length) return;
+
+    const navLinks = Array.from(document.querySelectorAll("#navbar-main a[href]"))
+      .filter(link => sectionIds.includes(link.getAttribute("href").replace(/^.*#/, "")));
+
+    // Add spacing below the navigation and above the About section.
+    const style = document.createElement("style");
+    style.textContent = `
+      #navbar-main { position: sticky; top: 0; z-index: 1030; }
+      #about { scroll-margin-top: 1.5rem; padding-top: 2rem; }
+      #about .avatar, #about .avatar-circle, #about .portrait { margin-top: 1rem; }
+      .home-section[hidden] { display: none !important; }
+      #navbar-main .nav-link.active { font-weight: 700; }
+    `;
+    document.head.appendChild(style);
+
+    function showSection(id, updateUrl) {
+      const target = sections.find(section => section.id === id);
+      if (!target) return;
+
+      sections.forEach(section => {
+        section.hidden = section !== target;
+        section.setAttribute("aria-hidden", section === target ? "false" : "true");
+      });
+
+      navLinks.forEach(link => {
+        const active = link.getAttribute("href").endsWith("#" + id);
+        link.classList.toggle("active", active);
+        if (active) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      });
+
+      if (updateUrl && location.hash !== "#" + id) {
+        history.pushState({ section: id }, "", "#" + id);
+      }
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+
+    // Delegation ensures menu clicks work even if the mobile menu is re-rendered.
+    document.addEventListener("click", function (event) {
+      const link = event.target.closest("#navbar-main a[href]");
+      if (!link) return;
+      const id = link.getAttribute("href").replace(/^.*#/, "");
+      if (!sectionIds.includes(id)) return;
+      event.preventDefault();
+      showSection(id, true);
+
+      const navbarCollapse = document.querySelector("#navbar-main .navbar-collapse.show");
+      if (navbarCollapse && window.bootstrap && window.bootstrap.Collapse) {
+        window.bootstrap.Collapse.getOrCreateInstance(navbarCollapse).hide();
+      }
+    });
+
+    window.addEventListener("popstate", function () {
+      const id = location.hash.slice(1);
+      showSection(sectionIds.includes(id) ? id : "about", false);
+    });
+
+    window.addEventListener("hashchange", function () {
+      const id = location.hash.slice(1);
+      showSection(sectionIds.includes(id) ? id : "about", false);
+    });
+
+    const initial = location.hash.slice(1);
+    showSection(sectionIds.includes(initial) ? initial : "about", false);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initSectionTabs, { once: true });
+  } else {
+    initSectionTabs();
+  }
+})();
+</script>
