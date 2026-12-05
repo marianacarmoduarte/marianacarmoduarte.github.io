@@ -14,9 +14,3 @@
 .navbar .nav-link.active {
   font-weight: 700;
 }
-
-/* Left-align only the Publications subsection headings */
-#publications .section-heading,
-#bookchapters .section-heading {
-  text-align: left !important;
-}
