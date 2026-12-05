@@ -1,13 +1,38 @@
-{{/* Display author list, with external profile links for selected co-authors. */}}
+{{/* Display author list, linking selected co-authors to their external profiles. */}}
+
+{{- $links := dict
+  "Carvalho, João" "https://ciencia.iscte-iul.pt/authors/joao-miguel-duarte-de-carvalho/cv"
+  "Ruedin, Didier" "https://druedin.com"
+  "Didier Ruedin" "https://druedin.com"
+  "Dennison, James" "https://www.jamesdennison.eu"
+  "James Dennison" "https://www.jamesdennison.eu"
+  "Piccoli, Lorenzo" "https://www.lorenzopiccoli.eu"
+  "Lorenzo Piccoli" "https://www.lorenzopiccoli.eu"
+  "Freire, André" "https://scholar.google.com/citations?user=RNJvJdIAAAAJ&hl=pt-PT"
+  "André Freire" "https://scholar.google.com/citations?user=RNJvJdIAAAAJ&hl=pt-PT"
+  "Lopes, Hugo F." "https://hugoferrinholopes.github.io"
+  "Hugo F. Lopes" "https://hugoferrinholopes.github.io"
+  "Juratic, Morgan L. C" "https://www.morganlecorrejuratic.com"
+  "Morgan L. C. Juratic" "https://www.morganlecorrejuratic.com"
+  "Versailles, Alban" "https://www.editions-ulb.be/en/author/?person_ID=3243"
+  "Alban Versailles" "https://www.editions-ulb.be/en/author/?person_ID=3243"
+  "Russo, Luís" "https://scholar.google.es/citations?user=4e62IcAAAAAJ&hl=es"
+  "Luís Russo" "https://scholar.google.es/citations?user=4e62IcAAAAAJ&hl=es"
+  "Fernandes, Jorge M." "https://jorgemfernandes.github.io"
+  "Jorge M. Fernandes" "https://jorgemfernandes.github.io"
+  "Pereira, Miguel M." "https://miguel-m-pereira.com"
+  "Miguel M. Pereira" "https://miguel-m-pereira.com"
+-}}
 
 {{- $taxonomy := "authors" -}}
 {{- if .Param $taxonomy -}}
   {{- range $index, $value := (.GetTerms $taxonomy) -}}
     {{- $highlight_name := .Page.Params.highlight_name | default false -}}
+    {{- $author_url := index $links .LinkTitle -}}
     {{- if gt $index 0 }}, {{ end -}}
     <span {{ if $highlight_name }}class="author-highlighted"{{ end }}>
-      {{- if eq .LinkTitle "Carvalho, João" -}}
-        <a href="https://ciencia.iscte-iul.pt/authors/joao-miguel-duarte-de-carvalho/cv" target="_blank" rel="noopener" class="author-external-link" title="Visit João Carvalho’s website">{{ .LinkTitle }}</a>
+      {{- if $author_url -}}
+        <a href="{{ $author_url }}" target="_blank" rel="noopener" class="author-external-link" title="Visit {{ .LinkTitle }}’s website">{{ .LinkTitle }}</a>
       {{- else if .RelPermalink -}}
         <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
       {{- else -}}
