@@ -34,13 +34,16 @@
         scroll-margin-top: 6rem;
       }
 
-      /* Lower the profile photo slightly without shifting the text column. */
+      /* Slightly enlarge the profile photo without changing the layout. */
       #about .avatar,
       #about .avatar img,
       #about img.avatar,
       #about .avatar-circle,
       #about .portrait,
       #about .wg-about-avatar {
+        width: 160px !important;
+        height: 160px !important;
+        object-fit: cover;
         margin-top: 2rem !important;
       }
 
@@ -70,8 +73,9 @@
         #about .portrait,
         #about .wg-about-avatar {
           margin-top: 0 !important;
-          max-height: 210px;
-          width: auto;
+          max-height: 170px;
+          width: 170px !important;
+          height: 170px !important;
         }
         #about .section-heading {
           margin-top: 0 !important;
