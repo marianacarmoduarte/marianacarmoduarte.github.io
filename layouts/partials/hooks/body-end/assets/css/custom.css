@@ -85,3 +85,18 @@
     display: block;
   }
 }
+
+
+/* Subtle visual cue for co-author names linking to external profiles. */
+.author-external-link {
+  color: var(--bs-link-color, #0d6efd);
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: currentColor;
+}
+
+.author-external-link:hover,
+.author-external-link:focus-visible {
+  text-decoration-style: solid;
+}
