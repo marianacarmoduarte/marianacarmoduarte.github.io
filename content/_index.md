@@ -11,33 +11,12 @@ sections:
       title: 
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
-  - block: collection
+  - block: publications
     id: publications
     content:
-      title: Articles
-      count: 0
-      archive:
-        enable: false
-      filters:
-        folders:
-          - publication
-        publication_type: 'article-journal'
+      title: Publications
     design:
-      columns: '1'
-      view: citation
-  - block: collection
-    id: bookchapters
-    content:
-      title: Book Chapters
-      count: 0
-      archive:
-        enable: false
-      filters:
-        folders:
-          - publication
-        publication_type: 'book-section'
-    design:
-      columns: '1'
+      columns: '2'
       view: citation
   - block: collection
     id: workingpapers
