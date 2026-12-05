@@ -53,6 +53,41 @@
       }
       .home-section[hidden] { display: none !important; }
       #navbar-main .nav-link.active { font-weight: 700; }
+
+      /* On desktop, keep the full About section within a single viewport. */
+      @media (min-width: 992px) {
+        #about {
+          min-height: calc(100vh - 5rem);
+          padding-top: 1.25rem !important;
+          padding-bottom: 1rem !important;
+          display: flex;
+          align-items: center;
+        }
+        #about .avatar,
+        #about .avatar img,
+        #about img.avatar,
+        #about .avatar-circle,
+        #about .portrait,
+        #about .wg-about-avatar {
+          margin-top: 0 !important;
+          max-height: 230px;
+          width: auto;
+        }
+        #about .section-heading {
+          margin-bottom: 0.5rem;
+        }
+        #about .article-style,
+        #about .biography,
+        #about .about-me {
+          font-size: 0.94rem;
+          line-height: 1.42;
+        }
+        #about .article-style p,
+        #about .biography p,
+        #about .about-me p {
+          margin-bottom: 0.55rem;
+        }
+      }
     `;
     document.head.appendChild(style);
 
