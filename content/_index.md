@@ -33,7 +33,9 @@ sections:
       # Choose how many pages you would like to display (0 = all pages)
       count: 5
       # Filter on criteria
-      folders:
+      filters:
+        folders:
+          - wpapers
         author: ""
         category: ""
         tag: ""
