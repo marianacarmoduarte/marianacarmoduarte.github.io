@@ -16,7 +16,7 @@ sections:
     content:
       title: Publications
     design:
-      columns: '2'
+      columns: '1'
       view: citation
   - block: collection
     id: workingpapers
