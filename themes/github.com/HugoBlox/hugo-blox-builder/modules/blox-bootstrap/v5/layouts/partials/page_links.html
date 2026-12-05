@@ -14,7 +14,7 @@
   {{ i18n "btn_preprint" }}
 </a>
 {{ end }}
-{{ if not (and $is_list (eq $page.Type "publication")) }}
+{{ if not $is_list }}
 {{ $pdf := "" }}
 {{ $resource := $page.Resources.GetMatch (printf "%s.pdf" $page.File.ContentBaseName) }}
 {{ with $resource }}
