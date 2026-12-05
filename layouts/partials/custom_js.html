@@ -44,6 +44,19 @@
         margin-top: 2rem !important;
       }
 
+      /* Use the original profile photo in a square crop rather than a circle. */
+      #about .avatar,
+      #about .avatar img,
+      #about img.avatar,
+      #about .avatar-circle,
+      #about .portrait,
+      #about .wg-about-avatar {
+        border-radius: 8px !important;
+      }
+      #about .avatar {
+        overflow: hidden;
+      }
+
       /* Prevent the section heading and first paragraph from sitting under the navbar. */
       #about .section-heading,
       #about .article-style,
