@@ -19,3 +19,69 @@
 #publications .section-heading {
   text-align: left !important;
 }
+
+
+/* Publication actions: one button row with an inline expandable abstract. */
+.pub-list-item .pub-action-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.45rem;
+  overflow: visible;
+}
+
+.pub-list-item .pub-action-links > .pub-abstract {
+  display: contents;
+}
+
+.pub-list-item .pub-action-links > .pub-abstract > summary {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  margin: 0;
+}
+
+.pub-list-item .pub-action-links > .pub-abstract > summary::-webkit-details-marker {
+  display: none;
+}
+
+.pub-list-item .pub-action-links > .pub-abstract > .pub-abstract-content {
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+  padding: 0.85rem 1rem;
+  margin: 0.25rem 0 0.5rem;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 0.35rem;
+  background: var(--bs-tertiary-bg, #f8f9fa);
+  color: var(--bs-body-color, #212529);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  white-space: normal;
+}
+
+.pub-list-item .pub-action-links > a {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  margin: 0;
+}
+
+@media (max-width: 575.98px) {
+  .pub-list-item .pub-action-links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.2rem;
+  }
+
+  .pub-list-item .pub-action-links > .pub-abstract > .pub-abstract-content {
+    display: none;
+  }
+
+  .pub-list-item .pub-action-links > .pub-abstract[open] > .pub-abstract-content {
+    display: block;
+  }
+}
