@@ -22,7 +22,7 @@ sections:
         folders:
           - publication
     design:
-      columns: '2'
+      columns: '1'
       view: citation
   - block: collection
     id: workingpapers
@@ -33,9 +33,7 @@ sections:
       # Choose how many pages you would like to display (0 = all pages)
       count: 5
       # Filter on criteria
-      filters:
-        folders:
-          - wpapers
+      folders:
         author: ""
         category: ""
         tag: ""
