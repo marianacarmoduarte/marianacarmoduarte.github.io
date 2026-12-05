@@ -14,13 +14,28 @@ sections:
   - block: collection
     id: publications
     content:
-      title: Publications
+      title: Articles
       count: 0
       archive:
         enable: false
       filters:
         folders:
           - publication
+        publication_type: 'article-journal'
+    design:
+      columns: '1'
+      view: citation
+  - block: collection
+    id: bookchapters
+    content:
+      title: Book Chapters
+      count: 0
+      archive:
+        enable: false
+      filters:
+        folders:
+          - publication
+        publication_type: 'book-section'
     design:
       columns: '1'
       view: citation
