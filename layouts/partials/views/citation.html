@@ -1,0 +1,58 @@
+{{ $item := .item }}
+{{ $has_attachments := partial "functions/has_attachments" $item }}
+
+<div class="pub-list-item view-citation" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+
+  {{/* APA Style */}}
+  {{ if eq (site.Params.publications.citation_style | default "apa") "apa" }}
+
+  <span class="article-metadata li-cite-author">
+    {{ partial "page_metadata_authors" $item }}
+  </span>
+  ({{- $item.Date.Format "2006" -}}).
+  <span class="pub-title">{{ $item.Title }}</span>.
+  {{ if $item.Params.publication_short }}
+    {{- $item.Params.publication_short | markdownify -}}.
+  {{ else if $item.Params.publication }}
+    {{- $item.Params.publication | markdownify -}}.
+  {{ end }}
+
+  <div class="btn-links pub-action-links">
+    {{ with $item.Params.abstract }}
+      <details class="pub-abstract">
+        <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
+        <div class="pub-abstract-content">{{ . | markdownify }}</div>
+      </details>
+    {{ end }}
+    {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+  </div>
+
+  {{/* MLA Style */}}
+  {{ else }}
+
+  <span class="article-metadata li-cite-author">
+    {{ partial "page_metadata_authors" $item }}.
+  </span>
+  <span class="pub-title">{{ $item.Title }}</span>.
+  {{ if $item.Params.publication_short }}
+    {{- $item.Params.publication_short | markdownify -}},
+  {{ else if $item.Params.publication }}
+    {{- $item.Params.publication | markdownify -}},
+  {{ end }}
+  {{- $item.Date.Format "2006" -}}.
+
+  <div class="btn-links pub-action-links">
+    {{ with $item.Params.abstract }}
+      <details class="pub-abstract">
+        <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
+        <div class="pub-abstract-content">{{ . | markdownify }}</div>
+      </details>
+    {{ end }}
+    {{ if $has_attachments }}
+      {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+    {{ end }}
+  </div>
+
+  {{ end }}
+</div>
