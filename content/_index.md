@@ -15,10 +15,12 @@ sections:
     id: publications
     content:
       title: Publications
+      count: 0
+      archive:
+        enable: false
       filters:
         folders:
           - publication
-        exclude_featured: true
     design:
       columns: '2'
       view: citation
