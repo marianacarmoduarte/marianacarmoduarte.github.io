@@ -11,7 +11,7 @@
     {{ partial "page_metadata_authors" $item }}
   </span>
   ({{- $item.Date.Format "2006" -}}).
-  <span class="pub-title">{{ $item.Title }}</span>.
+  <a class="pub-title" href="{{ $item.Params.url_pdf | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>.
   {{ if $item.Params.publication_short }}
     {{- $item.Params.publication_short | markdownify -}}.
   {{ else if $item.Params.publication }}
