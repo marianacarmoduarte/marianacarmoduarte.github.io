@@ -1,0 +1,62 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const sectionIds = [
+    "about",
+    "publications",
+    "workingpapers",
+    "data",
+    "contact"
+  ];
+
+  const sections = sectionIds
+    .map(id => document.getElementById(id))
+    .filter(Boolean);
+
+  const links = Array.from(
+    document.querySelectorAll('a[href^="#"]')
+  ).filter(link =>
+    sectionIds.includes(link.getAttribute("href").slice(1))
+  );
+
+  if (!sections.length) return;
+
+  function showSection(id) {
+    sections.forEach(section => {
+      section.hidden = section.id !== id;
+    });
+
+    links.forEach(link => {
+      const active = link.getAttribute("href") === "#" + id;
+      link.classList.toggle("active", active);
+
+      if (active) {
+        link.setAttribute("aria-current", "page");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+
+    history.replaceState(null, "", "#" + id);
+    window.scrollTo(0, 0);
+  }
+
+  links.forEach(link => {
+    link.addEventListener("click", function (event) {
+      const id = this.getAttribute("href").slice(1);
+
+      if (sectionIds.includes(id)) {
+        event.preventDefault();
+        showSection(id);
+      }
+    });
+  });
+
+  const initialSection = location.hash.slice(1);
+  showSection(
+    sectionIds.includes(initialSection) &&
+    document.getElementById(initialSection)
+      ? initialSection
+      : "about"
+  );
+});
+</script>
