@@ -1,0 +1,16 @@
+/* Slightly enlarge the About section while preserving its layout. */
+#about .bio-text {
+  font-size: 1.08rem;
+}
+
+#about .avatar {
+  max-width: 250px;
+  max-height: 250px;
+}
+
+@media (max-width: 575.98px) {
+  #about .avatar {
+    max-width: 220px;
+    max-height: 220px;
+  }
+}
