@@ -1,5 +1,16 @@
 <script>
 (function () {
+  // Always open the homepage at the top, even when the URL contains #about
+  // or the browser attempts to restore a previous scroll position.
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
+  function scrollPageToTop() {
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    requestAnimationFrame(() => window.scrollTo({ top: 0, left: 0, behavior: "auto" }));
+  }
+
+  window.addEventListener("pageshow", scrollPageToTop);
+
   const sectionIds = ["about", "publications", "workingpapers", "data", "contact"];
 
   function initSectionTabs() {
@@ -94,6 +105,8 @@
 
     const initial = location.hash.slice(1);
     showSection(sectionIds.includes(initial) ? initial : "about", false);
+    // Run after the browser has processed the initial URL fragment/layout.
+    scrollPageToTop();
   }
 
   if (document.readyState === "loading") {
