@@ -7,7 +7,7 @@
     {{- if gt $index 0 }}, {{ end -}}
     <span {{ if $highlight_name }}class="author-highlighted"{{ end }}>
       {{- if eq .LinkTitle "Carvalho, João" -}}
-        <a href="https://ciencia.iscte-iul.pt/authors/joao-miguel-duarte-de-carvalho/cv" target="_blank" rel="noopener">{{ .LinkTitle }}</a>
+        <a href="https://ciencia.iscte-iul.pt/authors/joao-miguel-duarte-de-carvalho/cv" target="_blank" rel="noopener" class="author-external-link" title="Visit João Carvalho’s website">{{ .LinkTitle }}</a>
       {{- else if .RelPermalink -}}
         <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
       {{- else -}}
