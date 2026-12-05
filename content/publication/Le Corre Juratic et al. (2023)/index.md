@@ -33,6 +33,7 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
+external_link: 'https://library.oapen.org/handle/20.500.12657/59861'
 url_pdf: 'https://library.oapen.org/handle/20.500.12657/59861'
 url_code: ''
 url_dataset: ''
