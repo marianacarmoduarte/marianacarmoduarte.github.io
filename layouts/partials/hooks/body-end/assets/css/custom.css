@@ -14,3 +14,8 @@
 .navbar .nav-link.active {
   font-weight: 700;
 }
+
+/* Align the Publications section heading above its content */
+#publications .section-heading {
+  text-align: left !important;
+}
