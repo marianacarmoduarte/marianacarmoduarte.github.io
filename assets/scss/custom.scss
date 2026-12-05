@@ -1,0 +1,25 @@
+/* Small, scoped refinements to the About section. */
+#about .bio-text {
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+#about .avatar {
+  width: 250px;
+  height: 250px;
+  max-width: 250px;
+  max-height: 250px;
+}
+
+@media (max-width: 575.98px) {
+  #about .bio-text {
+    font-size: 1.03rem;
+  }
+
+  #about .avatar {
+    width: 215px;
+    height: 215px;
+    max-width: 215px;
+    max-height: 215px;
+  }
+}
