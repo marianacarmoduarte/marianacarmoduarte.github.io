@@ -29,9 +29,12 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
 }
 
 
-/* Tighten spacing between the two affiliation lines in the About profile. */
-#profile .portrait-title h3:nth-of-type(n + 2) {
-  margin-top: 0.15rem;
-  margin-bottom: 0.15rem;
+/* Reduce the gap between the two organization names in the About profile. */
+#about .portrait-title h3:first-of-type {
+  margin-bottom: 0 !important;
+}
+
+#about .portrait-title h3:nth-of-type(2) {
+  margin-top: 0.1rem !important;
   line-height: 1.2;
 }
