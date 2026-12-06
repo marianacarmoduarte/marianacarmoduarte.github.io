@@ -3,7 +3,7 @@ title: 'Only Hot Air? National Parliamentary Discourse and Its Effect on Public 
 summary: Working Paper
 weight: 5
 authors:
-  - Mariana C. Duarte
+  - Duarte, Mariana C.
   - and Rebecca C. Kittel
 
 
