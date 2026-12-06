@@ -1,10 +1,10 @@
-@import url('https://cdn.jsdelivr.net/gh/vsalvino/computer-modern@main/fonts/serif.css');
+@import url('https://fonts.cdnfonts.com/css/tex-gyre-schola');
 
-/* Use the classic Computer Modern Serif typeface used in LaTeX throughout the site. */
+/* Use TeX Gyre Schola throughout the site. */
 html,
 body,
 body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
-  font-family: 'Computer Modern Serif', 'Latin Modern Roman', 'Computer Modern', serif;
+  font-family: 'TeXGyreSchola', 'TeX Gyre Schola', serif;
 }
 
 /* Small, scoped refinements to the About section. */
