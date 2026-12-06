@@ -2,7 +2,8 @@
 title: 'Political Claims Analysis: Support and Opposition to Migration in Portugal'
 summary: |
   This dataset is part of the broader *Support and Opposition to Migration (SOM)* political claims database, which examines media coverage of immigration across seven European countries (Austria, Belgium, Ireland, the Netherlands, Poland, Spain, and the United Kingdom). The Portuguese dataset focuses on newspaper articles on immigration and integration between 1995 and 2014. It identifies and categorizes claims made by different actors, capturing their positions on immigration. It provides a resource for examining how immigration was politicized in the Portuguese media over time.
-  For the broader comparative dataset, see the [SOM Political Claims Analysis database](https://doi.org/10.7910/DVN/IEKX8U).authors:
+  For the broader comparative dataset, see the [SOM Political Claims Analysis database](https://doi.org/10.7910/DVN/IEKX8U).
+authors:
   - João Carvalho
   - Mariana C. Duarte
 date: '2016-04-27T00:00:00Z'
