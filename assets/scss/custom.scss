@@ -61,13 +61,15 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   margin-bottom: 1.1rem;
 }
 
-#publications .pub-list-item {
+#publications .pub-list-item,
+#data .pub-list-item {
   margin-bottom: 1.35rem;
   padding-bottom: 1.1rem;
   border-bottom: 1px solid rgba(128, 128, 128, 0.22);
 }
 
-#publications .pub-list-item:last-child {
+#publications .pub-list-item:last-child,
+#data .pub-list-item:last-child {
   border-bottom: 0;
   padding-bottom: 0;
 }
