@@ -191,3 +191,9 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 #publications h2.publication-subheading.mt-4 {
   margin-top: 3rem !important;
 }
+
+
+/* Use the flex gap as the sole spacing between Abstract, Cite, Code, and Dataset buttons. */
+.pub-list-item .pub-action-links .btn {
+  margin-left: 0 !important;
+}
