@@ -31,9 +31,12 @@
 }
 
 /* Give Publications more horizontal room without changing other sections. */
-#publications .universal-wrapper {
-  width: calc(100% - 3rem);
-  max-width: 1200px;
+#publications > .container,
+#publications .container {
+  width: calc(100% - 2rem) !important;
+  max-width: 1440px !important;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
   margin-left: auto;
   margin-right: auto;
 }
