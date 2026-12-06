@@ -186,3 +186,8 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 #publications .publication-articles {
   margin-bottom: 1.5rem;
 }
+
+/* Explicitly increase the gap before the Book Chapters heading. */
+#publications h2.publication-subheading.mt-4 {
+  margin-top: 3rem !important;
+}
