@@ -39,7 +39,7 @@
     {{ $chapters = sort $chapters "Date" "desc" }}
     {{ if gt (len $chapters) 0 }}
       <div id="research-panel-book-chapters" class="publication-group" data-research-panel="book-chapters">
-        <h2 id="book-chapters" class="publication-subheading">Book Chapters</h2>
+        <h2 id="book-chapters" class="publication-subheading mt-4">Book Chapters</h2>
         {{ range $index, $item := $chapters }}
           {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
         {{ end }}
@@ -51,7 +51,7 @@
   {{ $working_papers = sort $working_papers "Weight" "asc" }}
   {{ if gt (len $working_papers) 0 }}
     <div id="research-panel-working-papers" class="publication-group" data-research-panel="working-papers">
-      <h2 id="working-papers" class="publication-subheading">Working Papers</h2>
+      <h2 id="working-papers" class="publication-subheading mt-4">Working Papers</h2>
       {{ range $index, $item := $working_papers }}
         {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
       {{ end }}
