@@ -1,10 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/vsalvino/computer-modern@main/fonts/serif.css');
 
-/* Use Lato throughout the site while preserving existing sizing and layout. */
+/* Use the classic Computer Modern Serif typeface used in LaTeX throughout the site. */
 html,
 body,
 body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Computer Modern Serif', 'Latin Modern Roman', 'Computer Modern', serif;
 }
 
 /* Small, scoped refinements to the About section. */
