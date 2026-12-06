@@ -7,6 +7,24 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
   font-family: 'TeXGyreSchola', serif !important;
 }
 
+/* Increase the actual biography text rendered in the About section. */
+#about .article-style,
+#about .article-style p,
+#about .bio-text,
+#about .bio-text p {
+  font-size: 1.25rem !important;
+  line-height: 1.7;
+}
+
+@media (max-width: 575.98px) {
+  #about .article-style,
+  #about .article-style p,
+  #about .bio-text,
+  #about .bio-text p {
+    font-size: 1.15rem !important;
+  }
+}
+
 /* Justify the biography paragraphs in the About section. */
 #about .article-style,
 #about .bio-text {
