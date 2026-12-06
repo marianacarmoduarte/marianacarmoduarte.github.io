@@ -1,10 +1,10 @@
-/* Load and apply TeX Gyre Schola after the Hugo Blox theme styles. */
-@import url('https://fonts.cdnfonts.com/css/tex-gyre-schola');
+/* Load TeX Gyre Schola and apply it across the website. */
+@import url('https://fonts.googleapis.com/css2?family=TeX+Gyre+Schola:wght@400;700&display=swap');
 
 html,
 body,
 body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea, label, blockquote, small, strong, em) {
-  font-family: 'TeXGyreSchola', serif !important;
+  font-family: 'TeX Gyre Schola', serif !important;
 }
 
 /* Increase the actual biography text rendered in the About section. */
