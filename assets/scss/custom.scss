@@ -181,3 +181,8 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 #publications .section-heading h3 {
   font-weight: 700;
 }
+
+/* Add breathing room between the Articles list and Book Chapters heading. */
+#publications .publication-articles {
+  margin-bottom: 1.5rem;
+}
