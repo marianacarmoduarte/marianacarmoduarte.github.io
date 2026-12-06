@@ -141,8 +141,9 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 @media (max-width: 575.98px) {
   .pub-list-item .pub-action-links {
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    /* Let an expanded abstract take a full line beneath its button. */
+    flex-wrap: wrap;
+    overflow: visible;
     padding-bottom: 0.2rem;
   }
 
