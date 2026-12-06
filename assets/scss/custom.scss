@@ -200,12 +200,7 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 }
 
 
-/* Match Working Papers spacing and heading treatment to Publications. */
-#workingpapers {
-  padding-top: 1.5rem !important;
-  padding-bottom: 1.5rem !important;
-}
-
+/* Give Working Papers the same citation layout and spacing as Publications. */
 #workingpapers .section-heading {
   align-items: flex-start !important;
   text-align: left;
@@ -216,6 +211,11 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 #workingpapers .section-heading h2,
 #workingpapers .section-heading h3 {
   font-weight: 700;
+}
+
+#workingpapers {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
 }
 
 #workingpapers > .container,
@@ -230,13 +230,13 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   box-sizing: border-box;
 }
 
-#workingpapers .view-compact {
+#workingpapers .pub-list-item {
   margin-bottom: 1.35rem;
   padding-bottom: 1.1rem;
   border-bottom: 1px solid rgba(128, 128, 128, 0.22);
 }
 
-#workingpapers .view-compact:last-child {
+#workingpapers .pub-list-item:last-child {
   border-bottom: 0;
   padding-bottom: 0;
 }
@@ -245,38 +245,6 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   #workingpapers > .container,
   #workingpapers .container,
   #workingpapers .universal-wrapper {
-    width: calc(100% - 0.5rem) !important;
-    padding-left: 0.25rem !important;
-    padding-right: 0.25rem !important;
-  }
-}
-
-
-/* Match the Publications content edges: neutralize the Bootstrap row's
-   negative gutters so Working Papers entries align with the section margins. */
-#workingpapers > .container {
-  width: calc(100% - 1rem) !important;
-  max-width: 1600px !important;
-  padding-left: 0.5rem !important;
-  padding-right: 0.5rem !important;
-}
-
-#workingpapers > .container > .row {
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-}
-
-#workingpapers > .container > .row > * {
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-}
-
-#workingpapers .section-heading.text-center {
-  text-align: left !important;
-}
-
-@media (max-width: 575.98px) {
-  #workingpapers > .container {
     width: calc(100% - 0.5rem) !important;
     padding-left: 0.25rem !important;
     padding-right: 0.25rem !important;
