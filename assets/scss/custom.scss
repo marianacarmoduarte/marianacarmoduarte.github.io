@@ -4,7 +4,7 @@
 html,
 body,
 body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
-  font-family: 'TeXGyreSchola', 'TeX Gyre Schola', serif;
+  font-family: 'TeXGyreSchola', serif !important;
 }
 
 /* Small, scoped refinements to the About section. */
