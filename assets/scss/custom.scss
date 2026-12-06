@@ -166,3 +166,10 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 #publications .publication-subheading {
   font-weight: 700;
 }
+
+/* Make the main Publications section title bold. */
+#publications .section-heading h1,
+#publications .section-heading h2,
+#publications .section-heading h3 {
+  font-weight: 700;
+}
