@@ -158,15 +158,21 @@
 
     // Delegation ensures menu clicks work even if the mobile menu is re-rendered.
     document.addEventListener("click", function (event) {
-      // Research subsection buttons scroll within the currently visible Research section.
-      // Prevent their fragment IDs from being interpreted as top-level section tabs.
-      const subsectionLink = event.target.closest("#publications .research-subsection-nav a[href^=\"#\"]");
+      // Research subsection buttons behave as tabs: show the chosen group in place.
+      const subsectionLink = event.target.closest("#publications .research-subsection-nav [data-research-tab]");
       if (subsectionLink) {
-        const subsection = document.getElementById(subsectionLink.getAttribute("href").slice(1));
-        if (subsection) {
-          event.preventDefault();
-          subsection.scrollIntoView({ behavior: "smooth", block: "start" });
-        }
+        event.preventDefault();
+        const selected = subsectionLink.getAttribute("data-research-tab");
+        const panels = document.querySelectorAll("#publications [data-research-panel]");
+        const tabs = document.querySelectorAll("#publications [data-research-tab]");
+        panels.forEach(panel => {
+          panel.hidden = panel.getAttribute("data-research-panel") !== selected;
+        });
+        tabs.forEach(tab => {
+          const active = tab.getAttribute("data-research-tab") === selected;
+          tab.setAttribute("aria-pressed", active ? "true" : "false");
+          tab.classList.toggle("active", active);
+        });
         return;
       }
 
