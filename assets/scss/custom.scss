@@ -1,3 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+/* Use Lato throughout the site while preserving existing sizing and layout. */
+html,
+body,
+body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
+  font-family: 'Lato', sans-serif;
+}
+
 /* Small, scoped refinements to the About section. */
 #about .bio-text {
   font-size: 1.08rem;
@@ -158,4 +167,17 @@
 .author-external-link:hover,
 .author-external-link:focus-visible {
   text-decoration-style: solid;
+}
+
+
+/* Emphasize the publication category headings. */
+#publications .publication-subheading {
+  font-weight: 700;
+}
+
+/* Make the main Publications section title bold. */
+#publications .section-heading h1,
+#publications .section-heading h2,
+#publications .section-heading h3 {
+  font-weight: 700;
 }
