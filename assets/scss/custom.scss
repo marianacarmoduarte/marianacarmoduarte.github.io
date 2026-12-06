@@ -32,8 +32,8 @@
 
 /* Reduce horizontal and vertical whitespace in Publications only. */
 #publications {
-  padding-top: 1.25rem !important;
-  padding-bottom: 1.25rem !important;
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
 }
 
 #publications > .container,
@@ -49,11 +49,11 @@
 }
 
 #publications .section-heading {
-  margin-bottom: 1rem;
+  margin-bottom: 1.1rem;
 }
 
 #publications .pub-list-item {
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.35rem;
 }
 
 @media (max-width: 575.98px) {
