@@ -33,7 +33,7 @@ featured: false
 #   url: http://example.org
 
 external_link: 'https://www.taylorfrancis.com/chapters/edit/10.4324/9781003488736-29/permissive-consensus-constraining-dissensus-luís-russo-mariana-duarte'
-url_pdf: 'https://www.taylorfrancis.com/chapters/edit/10.4324/9781003488736-29/permissive-consensus-constraining-dissensus-luís-russo-mariana-duarte'
+url_pdf: ''
 url_code: ''
 url_dataset: ''
 url_poster: ''
