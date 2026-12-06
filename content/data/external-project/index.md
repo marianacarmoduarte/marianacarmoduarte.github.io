@@ -1,6 +1,6 @@
 ---
 title: 'Political Claims Analysis: Support and Opposition to Migration in Portugal'
-summary: Claims analysis of newspapers articles on immigration and integration in Portugal, 1995-2014. 
+summary: This dataset contains a political claims analysis of newspaper articles on immigration and integration in Portugal between 1995 and 2014. Using the SOM project's political claims analysis methodology, it identifies and categorizes claims made by different actors, capturing their positions on immigration. The dataset provides a resource for examining how immigration was politicized in the Portuguese media over time.
 authors:
   - João Carvalho
   - Mariana C. Duarte
