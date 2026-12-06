@@ -3,8 +3,8 @@ title: 'Who Participates in Deliberative Democracy (and Does it Matter)? An Anal
 summary: Working Paper
 weight: 1
 authors:
-  - Mariana C. Duarte
   - Carnes, Nicholas
+  - Duarte, Mariana C.
   - Jorge M. Fernandes
   - and Noam Lupu
 
