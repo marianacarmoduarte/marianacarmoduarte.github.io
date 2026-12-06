@@ -151,3 +151,9 @@
 .author-external-link:focus-visible {
   text-decoration-style: solid;
 }
+
+
+/* Emphasize the publication category headings. */
+#publications .publication-subheading {
+  font-weight: 700;
+}
