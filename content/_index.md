@@ -14,7 +14,7 @@ sections:
   - block: publications
     id: publications
     content:
-      title: Publications
+      title: Research
     design:
       columns: '1'
       view: citation
