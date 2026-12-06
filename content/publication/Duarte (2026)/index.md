@@ -32,7 +32,7 @@ featured: false
 #   url: http://example.org
 
 external_link: 'https://doi.org/10.1177/14651165261503281'
-url_pdf: 'https://doi.org/10.1177/14651165261503281'
+url_pdf: ''
 url_code: 'https://doi.org/10.7910/DVN/KOXIXT'
 url_dataset: ''
 url_poster: ''
