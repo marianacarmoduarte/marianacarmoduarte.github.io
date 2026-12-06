@@ -24,10 +24,7 @@
     {{ if eq $item.Section "wpapers" }}
       <details class="pub-abstract">
         <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
-<<<<<<< HEAD
-=======
         <div class="pub-abstract-content">{{ $item.Content }}</div>
->>>>>>> a764414a9bf88e45c3bc6d28f87e8137cbaf375a
       </details>
     {{ else }}
       {{ with $item.Params.abstract }}
@@ -38,9 +35,6 @@
       {{ end }}
     {{ end }}
     {{ partial "page_links" (dict "page" $item "is_list" 1) }}
-    {{ with $item.Params.abstract }}
-      <div class="pub-abstract-content">{{ . | markdownify }}</div>
-    {{ end }}
   </div>
 
   {{/* MLA Style */}}
@@ -61,10 +55,7 @@
     {{ if eq $item.Section "wpapers" }}
       <details class="pub-abstract">
         <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
-<<<<<<< HEAD
-=======
         <div class="pub-abstract-content">{{ $item.Content }}</div>
->>>>>>> a764414a9bf88e45c3bc6d28f87e8137cbaf375a
       </details>
     {{ else }}
       {{ with $item.Params.abstract }}
@@ -76,9 +67,6 @@
     {{ end }}
     {{ if $has_attachments }}
       {{ partial "page_links" (dict "page" $item "is_list" 1) }}
-    {{ end }}
-    {{ with $item.Params.abstract }}
-      <div class="pub-abstract-content">{{ . | markdownify }}</div>
     {{ end }}
   </div>
 
