@@ -90,10 +90,14 @@
         }
       }
 
-      /* Add more breathing room between the portrait and biography text. */
+      /* Increase the actual Bootstrap column gutter between portrait and biography. */
       @media (min-width: 992px) {
-        #about .bio-text {
-          margin-left: 2rem !important;
+        #about .row > .col-lg-7 {
+          padding-left: 3rem !important;
+        }
+        #about .row > .col-lg-7 .vertical-center,
+        #about .row > .col-lg-7 .article-style {
+          margin-left: 0 !important;
         }
       }
 
