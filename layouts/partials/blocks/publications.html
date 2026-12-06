@@ -26,7 +26,7 @@
     {{ $articles = sort $articles "Date" "desc" }}
     {{ if gt (len $articles) 0 }}
       <div id="research-panel-articles" class="publication-group publication-articles" data-research-panel="articles">
-        <h2 id="articles" class="publication-subheading">Articles</h2>
+        <h2 id="articles" class="publication-subheading mt-4">Articles</h2>
         {{ range $index, $item := $articles }}
           {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
         {{ end }}
