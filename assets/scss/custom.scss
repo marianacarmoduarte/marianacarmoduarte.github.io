@@ -1,10 +1,10 @@
-@import url('https://fonts.cdnfonts.com/css/tex-gyre-schola');
+@import url('https://fonts.googleapis.com/css2?family=TeX+Gyre+Schola:wght@400;700&display=swap');
 
 /* Use TeX Gyre Schola throughout the site. */
 html,
 body,
 body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
-  font-family: 'TeXGyreSchola', serif !important;
+  font-family: 'TeX Gyre Schola', serif !important;
 }
 
 /* Small, scoped refinements to the About section. */
