@@ -97,7 +97,7 @@
 
     {{ $addr_formatted := "" }}{{/* Scoping for maps. */}}
     {{ if $data.address.street | or $data.address.city | or $data.address.region | or $data.address.postcode | or $data.address.country }}
-      {{ $addr_formatted = partial "functions/get_address" (dict "root" . "address" $data.address) }}
+      {{ $addr_formatted = "C/ Albasanz, 26-28, 28037 Madrid, Spain" }}
       <li>
         <i class="fa-li fas fa-map-marker fa-2x" aria-hidden="true"></i>
         <span id="person-address">{{$addr_formatted}}</span>
