@@ -295,3 +295,25 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   margin-right: auto;
 }
 
+
+/* Navigation buttons for the three Research subsections. */
+#publications .research-subsection-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 0 0 1.5rem;
+}
+
+#publications .research-subsection-nav .btn {
+  margin: 0;
+}
+
+#publications .publication-subheading[id] {
+  scroll-margin-top: 6rem;
+}
+
+@media (max-width: 575.98px) {
+  #publications .research-subsection-nav {
+    gap: 0.45rem;
+  }
+}
