@@ -49,11 +49,11 @@ social:
 highlight_name: true
 ---
 
-I am a postdoctoral research fellow at the [Institute of Public Goods and Policies (IPP)](https://ipp.csic.es/en/welcome-ipp) of the [Spanish National Research Council (CSIC)](https://www.csic.es/en) in Madrid. I am currently working on the ERC-funded project [Seeing and Being Seen: Representation in Proportional Electoral Systems (SEE)](https://cordis.europa.eu/project/id/101170281). Before that, I was a postdoctoral researcher at [ICS - University of Lisbon](https://www.ics.ulisboa.pt). I received my PhD in Political and Social Sciences from the [European University Institute](https://www.eui.eu/en/home).
+I am a postdoctoral research fellow at the [Institute of Public Goods and Policies (IPP)](https://ipp.csic.es/en/welcome-ipp) of the [Spanish National Research Council (CSIC)](https://www.csic.es/en) in Madrid. I am currently working on the ERC-funded project [Seeing and Being Seen: Representation in Proportional Electoral Systems (SEE)](https://cordis.europa.eu/project/id/101170281). Before that, I was a postdoctoral researcher at [ICS - University of Lisbon](https://www.ics.ulisboa.pt). 
 
-My research interests include comparative politics, European politics, public opinion, and party competition. Methodologically, I am interested in survey analysis and experimental designs.
+I received my PhD in Political and Social Sciences from the [European University Institute](https://www.eui.eu/en/home). I held visiting positions at the [Migrations Policy Centre, EUI](https://migrationpolicycentre.eu) and [Leiden University](https://www.universiteitleiden.nl/en). 
 
-My work has been published in the *European Journal of Political Research*, *Journal of European Public Policy*, *Political Science Research and Methods*, *West European Politics*, and *European Union Politics*, among others.
+My research interests include comparative politics, European politics, public opinion, and party competition. Methodologically, I am interested in survey analysis and experimental designs. My work has been published in the *European Journal of Political Research*, *Journal of European Public Policy*, *Political Science Research and Methods*, *West European Politics*, and *European Union Politics*, among others.
 
 If you are interested in knowing more about my research, please feel free to contact me at mariana.duarte@csic.es
 
