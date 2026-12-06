@@ -21,9 +21,7 @@ role: Postdoctoral Research Fellow
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: Institute of Public Goods and Policies
-    url: https://ipp.csic.es/es
-  - name: Spanish National Research Council
+  - name: IPP - Spanish National Research Council
     url: https://ipp.csic.es/es
 
 # Short bio (displayed in user profile at end of posts)
