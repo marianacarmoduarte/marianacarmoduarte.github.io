@@ -121,3 +121,58 @@
   padding-left: 0 !important;
   margin-left: 0 !important;
 }
+
+/* Make Data use the exact same section spacing, content width, and list rhythm as Research. */
+#data.home-section {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+#data.home-section > .container,
+#data.home-section .container,
+#data.home-section .universal-wrapper {
+  width: calc(100% - 1rem) !important;
+  max-width: 1600px !important;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+#data .section-heading {
+  width: 100% !important;
+  text-align: center !important;
+  align-items: center !important;
+  margin-bottom: 1.1rem !important;
+}
+
+#data .section-heading h1,
+#data .section-heading h2,
+#data .section-heading h3 {
+  width: 100% !important;
+  text-align: center !important;
+  font-weight: 700;
+}
+
+#data .pub-list-item {
+  margin-bottom: 1.35rem !important;
+  padding-bottom: 1.1rem !important;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.22) !important;
+}
+
+#data .pub-list-item:last-child {
+  border-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+@media (max-width: 575.98px) {
+  #data.home-section > .container,
+  #data.home-section .container,
+  #data.home-section .universal-wrapper {
+    width: calc(100% - 0.5rem) !important;
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+  }
+}
+
