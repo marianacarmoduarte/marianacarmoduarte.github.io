@@ -10,6 +10,7 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
 /* Slightly enlarge the About section while preserving its layout. */
 #about .bio-text {
   font-size: 1.15rem !important;
+  text-align: justify;
 }
 
 #about .avatar {
