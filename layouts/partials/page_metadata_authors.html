@@ -32,14 +32,17 @@
   {{- range $index, $value := (.GetTerms $taxonomy) -}}
     {{- $highlight_name := .Page.Params.highlight_name | default false -}}
     {{- $author_url := index $links .LinkTitle -}}
+    {{- $author_name := strings.TrimPrefix "and " .LinkTitle -}}
+    {{- $has_and := ne $author_name .LinkTitle -}}
     {{- if gt $index 0 }}, {{ end -}}
     <span {{ if $highlight_name }}class="author-highlighted"{{ end }}>
+      {{- if $has_and }}and {{ end -}}
       {{- if $author_url -}}
-        <a href="{{ $author_url }}" target="_blank" rel="noopener" class="author-external-link" title="Visit {{ .LinkTitle }}’s website">{{ .LinkTitle }}</a>
+        <a href="{{ $author_url }}" target="_blank" rel="noopener" class="author-external-link" title="Visit {{ $author_name }}’s website">{{ $author_name }}</a>
       {{- else if .RelPermalink -}}
-        <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+        <a href="{{ .RelPermalink }}">{{ $author_name }}</a>
       {{- else -}}
-        {{ .LinkTitle }}
+        {{ $author_name }}
       {{- end -}}
     </span>
     {{- if isset $.Params "author_notes" -}}
