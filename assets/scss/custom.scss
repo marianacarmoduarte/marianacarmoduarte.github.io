@@ -30,15 +30,40 @@
   text-align: left;
 }
 
-/* Give Publications more horizontal room without changing other sections. */
+/* Reduce horizontal and vertical whitespace in Publications only. */
+#publications {
+  padding-top: 1.25rem !important;
+  padding-bottom: 1.25rem !important;
+}
+
 #publications > .container,
-#publications .container {
-  width: calc(100% - 2rem) !important;
-  max-width: 1440px !important;
-  padding-left: 0.75rem;
-  padding-right: 0.75rem;
-  margin-left: auto;
-  margin-right: auto;
+#publications .container,
+#publications .universal-wrapper {
+  width: calc(100% - 1rem) !important;
+  max-width: 1600px !important;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box;
+}
+
+#publications .section-heading {
+  margin-bottom: 1rem;
+}
+
+#publications .pub-list-item {
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 575.98px) {
+  #publications > .container,
+  #publications .container,
+  #publications .universal-wrapper {
+    width: calc(100% - 0.5rem) !important;
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+  }
 }
 
 /* Publication actions: one button row with an inline expandable abstract. */
