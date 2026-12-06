@@ -37,11 +37,14 @@
     {{- $author_key := strings.TrimPrefix "and " $value -}}
     {{- $author_name := index $display_names $author_key | default $author_key -}}
     {{- $author_url := index $links $author_key -}}
+    {{- $author_page := site.GetPage (printf "/authors/%s" ($author_key | urlize)) -}}
     {{- if gt $index 0 }}, {{ end -}}
-    <span>
+    <span {{ with $author_page }}{{ if .Params.highlight_name }}class="author-highlighted"{{ end }}{{ end }}>
       {{- if $has_and }}and {{ end -}}
       {{- if $author_url -}}
         <a href="{{ $author_url }}" target="_blank" rel="noopener" class="author-external-link" title="Visit {{ $author_name }}’s website">{{ $author_name }}</a>
+      {{- else if $author_page -}}
+        <a href="{{ $author_page.RelPermalink }}">{{ $author_name }}</a>
       {{- else -}}
         {{ $author_name }}
       {{- end -}}
