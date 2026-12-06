@@ -9,7 +9,7 @@
 
   <span class="article-metadata li-cite-author">
     {{ partial "page_metadata_authors" $item }}
-  </span>
+  </span>{{ if eq $item.Section "wpapers" }}.{{ end }}
   {{ if ne $item.Section "wpapers" }}({{- $item.Date.Format "2006" -}}). {{ end }}
   <a class="pub-title" href="{{ $item.Params.url_pdf | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>.
   {{ if $item.Params.publication_short }}
