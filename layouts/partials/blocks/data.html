@@ -10,7 +10,7 @@
       <div class="pub-list-item view-citation">
         <a class="pub-title" href="{{ $item.Params.external_link | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>.
         {{ with $item.Params.authors }}
-          <span class="article-metadata li-cite-author">{{ partial "page_metadata_authors" $item }}</span>
+          <div class="article-metadata li-cite-author">{{ partial "page_metadata_authors" $item }}</div>
         {{ end }}
         {{ with $item.Params.summary }}
           <p class="article-style">{{ . | markdownify }}</p>
