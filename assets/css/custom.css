@@ -9,7 +9,7 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
 
 /* Slightly enlarge the About section while preserving its layout. */
 #about .bio-text {
-  font-size: 1.08rem;
+  font-size: 1.15rem !important;
 }
 
 #about .avatar {
@@ -18,6 +18,10 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
 }
 
 @media (max-width: 575.98px) {
+  #about .bio-text {
+    font-size: 1.1rem !important;
+  }
+
   #about .avatar {
     max-width: 220px;
     max-height: 220px;
