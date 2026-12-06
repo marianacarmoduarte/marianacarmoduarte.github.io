@@ -54,6 +54,13 @@
 
 #publications .pub-list-item {
   margin-bottom: 1.35rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.22);
+}
+
+#publications .pub-list-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
 }
 
 @media (max-width: 575.98px) {
