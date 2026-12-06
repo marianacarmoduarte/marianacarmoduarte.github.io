@@ -37,6 +37,7 @@
   "Rebecca C. Kittel" "https://www.rebecca-kittel.eu/?utm_source=chatgpt.com"
   "and Rebecca C. Kittel" "https://www.rebecca-kittel.eu/?utm_source=chatgpt.com"
 -}}
+{{- $display_names := dict "Duarte, Mariana C" "Duarte, Mariana C." -}}
 
 {{- $taxonomy := "authors" -}}
 {{- if .Param $taxonomy -}}
@@ -44,6 +45,7 @@
     {{- $highlight_name := .Page.Params.highlight_name | default false -}}
     {{- $author_url := index $links .LinkTitle -}}
     {{- $author_name := strings.TrimPrefix "and " .LinkTitle -}}
+    {{- $author_name = index $display_names $author_name | default $author_name -}}
     {{- $has_and := ne $author_name .LinkTitle -}}
     {{- if gt $index 0 }}, {{ end -}}
     <span {{ if $highlight_name }}class="author-highlighted"{{ end }}>
