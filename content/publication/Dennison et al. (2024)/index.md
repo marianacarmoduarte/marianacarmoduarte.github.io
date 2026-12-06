@@ -34,7 +34,7 @@ featured: false
 #   url: http://example.org
 
 external_link: 'https://www.tandfonline.com/doi/full/10.1080/13501763.2024.2419550#abstract'
-url_pdf: 'https://www.tandfonline.com/doi/full/10.1080/13501763.2024.2419550#abstract'
+url_pdf: ''
 url_code: ''
 url_dataset: 'https://hdl.handle.net/1814/76561'
 url_poster: ''
