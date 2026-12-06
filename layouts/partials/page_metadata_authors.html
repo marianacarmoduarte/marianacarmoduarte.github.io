@@ -1,21 +1,18 @@
-{{/* Display author list, linking selected co-authors to their external profiles. */}}
+{{/* Render author names directly from front matter to avoid taxonomy-title mismatches. */}}
 
 {{- $links := dict
   "Carvalho, João" "https://ciencia.iscte-iul.pt/authors/joao-miguel-duarte-de-carvalho/cv"
   "João Carvalho" "https://ciencia.iscte-iul.pt/authors/joao-miguel-duarte-de-carvalho/cv"
   "Ruedin, Didier" "https://druedin.com"
   "Didier Ruedin" "https://druedin.com"
-  "and Didier Ruedin" "https://druedin.com"
   "Dennison, James" "https://www.jamesdennison.eu"
   "James Dennison" "https://www.jamesdennison.eu"
-  "and James Dennison" "https://www.jamesdennison.eu"
   "Piccoli, Lorenzo" "https://www.lorenzopiccoli.eu"
   "Lorenzo Piccoli" "https://www.lorenzopiccoli.eu"
   "Freire, André" "https://scholar.google.com/citations?user=RNJvJdIAAAAJ&hl=pt-PT"
   "André Freire" "https://scholar.google.com/citations?user=RNJvJdIAAAAJ&hl=pt-PT"
   "Lopes, Hugo F." "https://hugoferrinholopes.github.io"
   "Hugo F. Lopes" "https://hugoferrinholopes.github.io"
-  "and Hugo F. Lopes" "https://hugoferrinholopes.github.io"
   "Juratic, Morgan L. C" "https://www.morganlecorrejuratic.com"
   "Morgan L. C. Juratic" "https://www.morganlecorrejuratic.com"
   "Versailles, Alban" "https://www.editions-ulb.be/en/author/?person_ID=3243"
@@ -26,42 +23,31 @@
   "Jorge M. Fernandes" "https://jorgemfernandes.github.io"
   "Pereira, Miguel M." "https://miguel-m-pereira.com"
   "Miguel M. Pereira" "https://miguel-m-pereira.com"
-  "and Miguel M. Pereira" "https://miguel-m-pereira.com"
   "Carnes, Nicholas" "https://people.duke.edu/~nwc8/"
   "Nicholas Carnes" "https://people.duke.edu/~nwc8/"
-  "and Nicholas Carnes" "https://people.duke.edu/~nwc8/"
   "Noam Lupu" "https://www.noamlupu.com"
-  "and Noam Lupu" "https://www.noamlupu.com"
   "Roberto Pannico" "https://robertopannico.weebly.com/?utm_source=chatgpt.com"
-  "and Roberto Pannico" "https://robertopannico.weebly.com/?utm_source=chatgpt.com"
   "Rebecca C. Kittel" "https://www.rebecca-kittel.eu/?utm_source=chatgpt.com"
-  "and Rebecca C. Kittel" "https://www.rebecca-kittel.eu/?utm_source=chatgpt.com"
 -}}
 {{- $display_names := dict "Duarte, Mariana C" "Duarte, Mariana C." -}}
 
-{{- $taxonomy := "authors" -}}
-{{- if .Param $taxonomy -}}
-  {{- range $index, $value := (.GetTerms $taxonomy) -}}
-    {{- $highlight_name := .Page.Params.highlight_name | default false -}}
-    {{- $author_url := index $links .LinkTitle -}}
-    {{- $author_name := strings.TrimPrefix "and " .LinkTitle -}}
-    {{- $author_name = index $display_names $author_name | default $author_name -}}
-    {{- $has_and := ne $author_name .LinkTitle -}}
+{{- with .Params.authors -}}
+  {{- range $index, $value := . -}}
+    {{- $has_and := hasPrefix "and " $value -}}
+    {{- $author_key := strings.TrimPrefix "and " $value -}}
+    {{- $author_name := index $display_names $author_key | default $author_key -}}
+    {{- $author_url := index $links $author_key -}}
     {{- if gt $index 0 }}, {{ end -}}
-    <span {{ if $highlight_name }}class="author-highlighted"{{ end }}>
+    <span>
       {{- if $has_and }}and {{ end -}}
       {{- if $author_url -}}
         <a href="{{ $author_url }}" target="_blank" rel="noopener" class="author-external-link" title="Visit {{ $author_name }}’s website">{{ $author_name }}</a>
-      {{- else if .RelPermalink -}}
-        <a href="{{ .RelPermalink }}">{{ $author_name }}</a>
       {{- else -}}
         {{ $author_name }}
       {{- end -}}
     </span>
-    {{- if isset $.Params "author_notes" -}}
-      {{- with (index $.Params.author_notes $index) -}}
-        <i class="author-notes fas fa-info-circle" data-toggle="tooltip" title="{{ . }}"></i>
-      {{- end -}}
+    {{- with (index $.Params.author_notes $index) -}}
+      <i class="author-notes fas fa-info-circle" data-toggle="tooltip" title="{{ . }}"></i>
     {{- end -}}
   {{- end -}}
 {{- end -}}
