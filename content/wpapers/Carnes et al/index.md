@@ -4,7 +4,7 @@ summary: Working Paper
 weight: 1
 authors:
   - Carnes, Nicholas
-  - Duarte, Mariana C.
+  - Mariana C. Duarte
   - Jorge M. Fernandes
   - and Noam Lupu
 
