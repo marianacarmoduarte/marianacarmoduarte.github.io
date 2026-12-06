@@ -21,7 +21,7 @@
 }
 
 
-/* Publication actions: one button row with an inline expandable abstract. */
+/* Publication actions: consistent button spacing and a separate abstract panel. */
 .pub-list-item .pub-action-links {
   display: flex;
   flex-wrap: wrap;
@@ -32,16 +32,15 @@
   overflow: visible;
 }
 
-/* Make the Abstract summary participate in the same flex gap as the links. */
 .pub-list-item .pub-action-links > .pub-abstract {
-  display: contents !important;
+  display: block;
+  flex: 0 0 auto;
   margin: 0 !important;
   padding: 0 !important;
 }
 
 .pub-list-item .pub-action-links > .pub-abstract > summary {
   display: inline-flex;
-  flex: 0 0 auto;
   align-items: center;
   white-space: nowrap;
   cursor: pointer;
@@ -53,10 +52,14 @@
   display: none;
 }
 
-.pub-list-item .pub-action-links > .pub-abstract > .pub-abstract-content {
+/* The abstract is a sibling of the buttons, so it can reliably occupy a full row below them. */
+.pub-list-item .pub-action-links > .pub-abstract-content {
+  display: none;
   flex: 0 0 100%;
   width: 100%;
   max-width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
   padding: 0.85rem 1rem;
   margin: 0.25rem 0 0.5rem;
   border: 1px solid var(--bs-border-color, #dee2e6);
@@ -68,6 +71,11 @@
   white-space: normal;
 }
 
+/* Show the panel when the Abstract disclosure is open. */
+.pub-list-item .pub-action-links:has(> .pub-abstract[open]) > .pub-abstract-content {
+  display: block;
+}
+
 /* Remove individual link margins: spacing is controlled only by flex gap. */
 .pub-list-item .pub-action-links > a {
   flex: 0 0 auto;
@@ -76,25 +84,14 @@
 }
 
 @media (max-width: 575.98px) {
-  /* Buttons stay together; an expanded abstract is placed on its own row after them. */
   .pub-list-item .pub-action-links {
     flex-wrap: wrap;
     overflow: visible;
     padding-bottom: 0.2rem;
   }
 
-  .pub-list-item .pub-action-links > .pub-abstract > .pub-abstract-content {
-    display: none;
-  }
-
-  .pub-list-item .pub-action-links > .pub-abstract[open] > .pub-abstract-content {
-    display: block;
+  .pub-list-item .pub-action-links > .pub-abstract-content {
     order: 99;
-    flex: 0 0 100%;
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    min-width: 0;
   }
 }
 
