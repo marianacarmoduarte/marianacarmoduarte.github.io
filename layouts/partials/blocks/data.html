@@ -1,10 +1,10 @@
-{{/* Display data projects in the same single-column list layout as Research. */}}
-{{ $items := where site.RegularPages "Section" "data" }}
-{{ $items = sort $items "Date" "desc" }}
-
+{{/* Render Data projects with the same heading and single-column list structure as Research. */}}
 <div class="col-12 col-lg-8">
+  <h1 class="data-section-heading">Data</h1>
+  {{ $items := where site.RegularPages "Section" "data" }}
+  {{ $items = sort $items "Date" "desc" }}
   {{ range $index, $item := $items }}
-    <div class="pub-list-item view-citation" style="margin-bottom: 1rem">
+    <div class="pub-list-item view-citation">
       <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
       <a class="pub-title" href="{{ $item.Params.external_link | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>.
       {{ with $item.Params.authors }}
