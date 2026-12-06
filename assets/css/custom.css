@@ -25,6 +25,12 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
   }
 }
 
+/* Lower the About biography text slightly relative to the profile column. */
+#about .article-style,
+#about .bio-text {
+  margin-top: 1rem !important;
+}
+
 /* Justify the biography paragraphs in the About section. */
 #about .article-style,
 #about .bio-text {
