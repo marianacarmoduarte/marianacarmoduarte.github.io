@@ -45,3 +45,10 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
   margin-top: 0.1rem !important;
   line-height: 1.2;
 }
+
+/* Force justified alignment on each About biography paragraph. */
+#about .article-style p,
+#about .bio-text p {
+  text-align: justify !important;
+  text-justify: inter-word;
+}
