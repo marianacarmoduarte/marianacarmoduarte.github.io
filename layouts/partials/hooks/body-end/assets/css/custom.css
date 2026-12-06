@@ -26,13 +26,17 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem;
+  column-gap: 0.4rem !important;
+  row-gap: 0.4rem;
   margin-top: 0.45rem;
   overflow: visible;
 }
 
+/* Make the Abstract summary participate in the same flex gap as the links. */
 .pub-list-item .pub-action-links > .pub-abstract {
-  display: contents;
+  display: contents !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 .pub-list-item .pub-action-links > .pub-abstract > summary {
@@ -42,7 +46,7 @@
   white-space: nowrap;
   cursor: pointer;
   list-style: none;
-  margin: 0;
+  margin: 0 !important;
 }
 
 .pub-list-item .pub-action-links > .pub-abstract > summary::-webkit-details-marker {
@@ -64,10 +68,11 @@
   white-space: normal;
 }
 
+/* Remove individual link margins: spacing is controlled only by flex gap. */
 .pub-list-item .pub-action-links > a {
   flex: 0 0 auto;
   white-space: nowrap;
-  margin: 0;
+  margin: 0 !important;
 }
 
 @media (max-width: 575.98px) {
