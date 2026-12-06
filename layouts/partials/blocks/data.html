@@ -8,7 +8,7 @@
     {{ $items = sort $items "Date" "desc" }}
     {{ range $index, $item := $items }}
       <div class="pub-list-item view-citation">
-        <a class="pub-title" href="{{ $item.Params.external_link | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>.
+        <a class="pub-title" href="{{ $item.Params.external_link | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>
         {{ with $item.Params.authors }}
           <div class="article-metadata li-cite-author">{{ partial "page_metadata_authors" $item }}</div>
         {{ end }}
