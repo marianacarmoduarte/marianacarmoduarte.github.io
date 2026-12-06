@@ -24,6 +24,11 @@
   }
 }
 
+/* Left-align the Publications section heading on all screen sizes. */
+#publications .section-heading {
+  align-items: flex-start !important;
+  text-align: left;
+}
 
 /* Publication actions: one button row with an inline expandable abstract. */
 .pub-list-item .pub-action-links {
@@ -89,7 +94,6 @@
     display: block;
   }
 }
-
 
 /* Subtle visual cue for co-author names linking to external profiles. */
 .author-external-link {
