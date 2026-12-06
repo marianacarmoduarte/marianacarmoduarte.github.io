@@ -18,16 +18,12 @@ sections:
     design:
       columns: '1'
       view: citation
-  - block: collection
+  - block: data
     id: data
     content:
       title: Data
-      filters:
-        folders:
-          - data
     design:
-      columns: '2'
-      view: compact
+      columns: '1'
   - block: contact
     id: contact
     content:
