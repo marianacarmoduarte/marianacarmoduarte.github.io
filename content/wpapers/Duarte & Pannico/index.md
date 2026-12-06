@@ -1,11 +1,12 @@
 ---
-title: '4. Do Citizens Get It Right? 
-How Individuals Perceive Party Positions on the European Union'
+title: 'Do Citizens Get It Right? How Individuals Perceive Party Positions on the European Union'
 summary: Working Paper
+weight: 3
 authors:
-  - Duarte, Mariana C
+  - Mariana C. Duarte
   - and Roberto Pannico
-  
+
+
 date: '2023-01-01'
 
 # Optional external URL for project (replaces project detail page).

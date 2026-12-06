@@ -141,8 +141,9 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 @media (max-width: 575.98px) {
   .pub-list-item .pub-action-links {
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    /* Let an expanded abstract take a full line beneath its button. */
+    flex-wrap: wrap;
+    overflow: visible;
     padding-bottom: 0.2rem;
   }
 
@@ -196,4 +197,22 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 /* Use the flex gap as the sole spacing between Abstract, Cite, Code, and Dataset buttons. */
 .pub-list-item .pub-action-links .btn {
   margin-left: 0 !important;
+}
+
+/* Keep Working Paper abstract text free of the theme's quote-bar styling. */
+.pub-list-item .pub-abstract-content,
+.pub-list-item .pub-abstract-content > *,
+.pub-list-item .pub-abstract-content blockquote,
+.pub-list-item .pub-abstract-content p {
+  border-left: 0 !important;
+  border-inline-start: 0 !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+.pub-list-item .pub-abstract-content > *::before,
+.pub-list-item .pub-abstract-content > *::after {
+  border-left: 0 !important;
+  border-inline-start: 0 !important;
+  content: none !important;
 }

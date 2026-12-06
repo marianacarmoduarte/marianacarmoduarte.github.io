@@ -1,8 +1,10 @@
 ---
-title: '1. Do you Always Toe the Line? The Influence of Party Cues on Public Opinion Formation in the 2019 EP Election'
+title: 'Do you Always Toe the Line? The Influence of Party Cues on Public Opinion Formation in the 2019 European Parliament Election'
 summary: Working Paper
+weight: 4
 authors:
   - Mariana C. Duarte
+
 
 date: '2023-01-01'
 

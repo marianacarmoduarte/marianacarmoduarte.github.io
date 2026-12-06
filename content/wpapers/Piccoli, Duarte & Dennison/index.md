@@ -1,12 +1,13 @@
 ---
-title: '5. Constructing migration narratives through organised campaigns. 
-A content analysis of migration communication campaigns in Europe'
+title: 'Constructing Migration Narratives Through Organised Campaigns. A Content Analysis of Migration Communication Campaigns in Europe'
 summary: Working Paper
+weight: 6
 authors:
-  - Piccoli, Lorenzo
   - Mariana C. Duarte
+  - Piccoli, Lorenzo
   - and James Dennison
-  
+
+
 date: '2023-01-01'
 
 # Optional external URL for project (replaces project detail page).
