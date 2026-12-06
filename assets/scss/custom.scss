@@ -199,3 +199,9 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   margin-left: 0 !important;
 }
 
+/* Working Paper abstracts should not inherit the theme's blockquote rule. */
+.pub-list-item .pub-abstract-content blockquote {
+  border-left: 0 !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
