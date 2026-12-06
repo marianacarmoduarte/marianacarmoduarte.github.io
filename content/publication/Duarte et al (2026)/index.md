@@ -7,7 +7,7 @@ title: 'The Effects of Participating in Government-Led Citizens’ Assemblies'
 authors:
   - Duarte, Mariana C 
   - Jorge M. Fernandes
-  - Miguel M. Pereira
+  - and Miguel M. Pereira
 
 date: '2026-05-01T00:00:00Z'
 doi: ''
