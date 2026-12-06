@@ -8,10 +8,12 @@
     {{ $articles := $query | intersect $article_archive.Pages }}
     {{ $articles = sort $articles "Date" "desc" }}
     {{ if gt (len $articles) 0 }}
-      <h2 class="publication-subheading">Articles</h2>
-      {{ range $index, $item := $articles }}
-        {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
-      {{ end }}
+      <div class="publication-group publication-articles">
+        <h2 class="publication-subheading">Articles</h2>
+        {{ range $index, $item := $articles }}
+          {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
+        {{ end }}
+      </div>
     {{ end }}
   {{ end }}
 
