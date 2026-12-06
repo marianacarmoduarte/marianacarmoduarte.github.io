@@ -166,7 +166,7 @@
         const panels = document.querySelectorAll("#publications [data-research-panel]");
         const tabs = document.querySelectorAll("#publications [data-research-tab]");
         panels.forEach(panel => {
-          panel.hidden = panel.getAttribute("data-research-panel") !== selected;
+          panel.hidden = selected !== "all" && panel.getAttribute("data-research-panel") !== selected;
         });
         tabs.forEach(tab => {
           const active = tab.getAttribute("data-research-tab") === selected;
