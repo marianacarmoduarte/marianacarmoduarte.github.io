@@ -1,12 +1,13 @@
 ---
-title: '4. Who Participates in Deliberative Democracy (and Does it Matter)? 
-An Analysis of Lisbon’s Citizens’ Assembly'
+title: 'Who Participates in Deliberative Democracy (and Does it Matter)? An Analysis of Lisbon’s Citizens’ Assembly'
 summary: Working Paper
+weight: 1
 authors:
-  - Carnes, Nicholas
   - Mariana C. Duarte
+  - Carnes, Nicholas
   - Jorge M. Fernandes
   - and Noam Lupu
+
 
 date: '2023-01-01'
 
