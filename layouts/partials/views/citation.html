@@ -17,11 +17,18 @@
   {{ end }}
 
   <div class="btn-links pub-action-links">
-    {{ with $item.Params.abstract }}
+    {{ if eq $item.Section "wpapers" }}
       <details class="pub-abstract">
         <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
-        <div class="pub-abstract-content">{{ . | markdownify }}</div>
+        <div class="pub-abstract-content">{{ $item.Content }}</div>
       </details>
+    {{ else }}
+      {{ with $item.Params.abstract }}
+        <details class="pub-abstract">
+          <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
+          <div class="pub-abstract-content">{{ . | markdownify }}</div>
+        </details>
+      {{ end }}
     {{ end }}
     {{ partial "page_links" (dict "page" $item "is_list" 1) }}
   </div>
@@ -41,11 +48,18 @@
   {{ if ne $item.Section "wpapers" }}{{- $item.Date.Format "2006" -}}.{{ end }}
 
   <div class="btn-links pub-action-links">
-    {{ with $item.Params.abstract }}
+    {{ if eq $item.Section "wpapers" }}
       <details class="pub-abstract">
         <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
-        <div class="pub-abstract-content">{{ . | markdownify }}</div>
+        <div class="pub-abstract-content">{{ $item.Content }}</div>
       </details>
+    {{ else }}
+      {{ with $item.Params.abstract }}
+        <details class="pub-abstract">
+          <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
+          <div class="pub-abstract-content">{{ . | markdownify }}</div>
+        </details>
+      {{ end }}
     {{ end }}
     {{ if $has_attachments }}
       {{ partial "page_links" (dict "page" $item "is_list" 1) }}
