@@ -9,7 +9,7 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 /* Small, scoped refinements to the About section. */
 #about .bio-text {
-  font-size: 1.08rem;
+  font-size: 1.15rem !important;
   line-height: 1.7;
 }
 
@@ -22,7 +22,7 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 @media (max-width: 575.98px) {
   #about .bio-text {
-    font-size: 1.03rem;
+    font-size: 1.1rem !important;
   }
 
   #about .avatar {
