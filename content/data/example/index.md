@@ -1,6 +1,6 @@
 ---
 title: Migration Communication Campaigns Database
-summary: This is an inventory that helps beginning a unified, inter-disciplinary research agenda on migration communication campaigns (MCCs).
+summary: The Migration Communication Campaigns Database is an interactive and open source database with 301 migration communication campaigns conducted across Europe between 2012 and 2022. The database allows users to analyse and explore migration campaigns by demographics, objectives, content, and strategy. The database is a useful tool to explore, inform, and improve migration communication.
 authors:
   - Lorenzo Piccoli
   - James Dennison
