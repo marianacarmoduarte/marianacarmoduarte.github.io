@@ -28,7 +28,7 @@ featured: false
 # - name: ""
 #   url: ""
 external_link: 'https://journals.sagepub.com/doi/abs/10.1177/1024258917696239'
-url_pdf: 'https://journals.sagepub.com/doi/abs/10.1177/1024258917696239'
+url_pdf: ''
 url_code: ''
 url_dataset: ''
 url_poster: ''
