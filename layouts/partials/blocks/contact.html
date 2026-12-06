@@ -23,11 +23,7 @@
   <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 {{ end }}
 
-<div class="row justify-content-center">
-  <div class="section-heading col-12 mb-5 text-center">
-    <h1 class="mb-0">{{ $block.content.title | default "Contact" }}</h1>
-  </div>
-  <div class="col-12 col-lg-8">
+<div class="col-12 {{if eq $columns "2"}}col-lg-8{{end}}">
   {{ with $block.content.text }}<p>{{ . | emojify | $page.RenderString }}</p>{{ end }}
 
   {{ if $use_form }}
@@ -170,6 +166,4 @@
   <div id="map"></div>
   {{ end }}
 
-</div>
-  </div>
 </div>
