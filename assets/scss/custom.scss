@@ -267,6 +267,11 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   }
 }
 
+/* Match the top spacing of the Research and Data sections. */
+#contact {
+  padding-top: 1.5rem !important;
+}
+
 /* Centre the Contact heading and align it with the Research and Data headings. */
 #contact .section-heading {
   flex: 0 0 100% !important;
