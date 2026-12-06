@@ -1,21 +1,25 @@
-{{/* Render Data projects with the same heading and single-column list structure as Research. */}}
-<div class="col-12 col-lg-8">
-  <h1 class="data-section-heading">Data</h1>
-  {{ $items := where site.RegularPages "Section" "data" }}
-  {{ $items = sort $items "Date" "desc" }}
-  {{ range $index, $item := $items }}
-    <div class="pub-list-item view-citation">
-      <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
-      <a class="pub-title" href="{{ $item.Params.external_link | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>.
-      {{ with $item.Params.authors }}
-        <span class="article-metadata li-cite-author">{{ partial "page_metadata_authors" $item }}</span>
-      {{ end }}
-      {{ with $item.Params.summary }}
-        <p class="article-style">{{ . | markdownify }}</p>
-      {{ end }}
-      <div class="btn-links pub-action-links">
-        {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+{{/* Mirror the Research block's one-column row, centred section heading, and content width. */}}
+<div class="row justify-content-center">
+  <div class="section-heading col-12 mb-3 text-center">
+    <h1 class="mb-0">Data</h1>
+  </div>
+  <div class="col-12 col-lg-8">
+    {{ $items := where site.RegularPages "Section" "data" }}
+    {{ $items = sort $items "Date" "desc" }}
+    {{ range $index, $item := $items }}
+      <div class="pub-list-item view-citation">
+        <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+        <a class="pub-title" href="{{ $item.Params.external_link | default $item.RelPermalink }}" target="_blank" rel="noopener">{{ $item.Title }}</a>.
+        {{ with $item.Params.authors }}
+          <span class="article-metadata li-cite-author">{{ partial "page_metadata_authors" $item }}</span>
+        {{ end }}
+        {{ with $item.Params.summary }}
+          <p class="article-style">{{ . | markdownify }}</p>
+        {{ end }}
+        <div class="btn-links pub-action-links">
+          {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+        </div>
       </div>
-    </div>
-  {{ end }}
+    {{ end }}
+  </div>
 </div>
