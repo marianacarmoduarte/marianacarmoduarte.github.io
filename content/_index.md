@@ -37,7 +37,7 @@ sections:
         postcode: 28037
         country: Spain
         country_code: ES
-      directions: 3A13
+      directions: "Office: 3A13"
       # Automatically link email and phone or display as text?
       autolink: true
     design:
