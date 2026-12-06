@@ -22,10 +22,12 @@
     {{ with $item.Params.abstract }}
       <details class="pub-abstract">
         <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
-        <div class="pub-abstract-content">{{ . | markdownify }}</div>
       </details>
     {{ end }}
     {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+    {{ with $item.Params.abstract }}
+      <div class="pub-abstract-content">{{ . | markdownify }}</div>
+    {{ end }}
   </div>
 
   {{/* MLA Style */}}
@@ -46,11 +48,13 @@
     {{ with $item.Params.abstract }}
       <details class="pub-abstract">
         <summary class="btn btn-outline-primary btn-page-header btn-sm">Abstract</summary>
-        <div class="pub-abstract-content">{{ . | markdownify }}</div>
       </details>
     {{ end }}
     {{ if $has_attachments }}
       {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+    {{ end }}
+    {{ with $item.Params.abstract }}
+      <div class="pub-abstract-content">{{ . | markdownify }}</div>
     {{ end }}
   </div>
 
