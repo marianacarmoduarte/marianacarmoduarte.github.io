@@ -1,9 +1,11 @@
 ---
-title: '3. Only Hot Air? National Parliamentary Discourse and Its Effect on Public Opinion on the European Union'
+title: 'Only Hot Air? National Parliamentary Discourse and Its Effect on Public Opinion on the European Union'
 summary: Working Paper
+weight: 5
 authors:
-  - Duarte, Mariana C
+  - Mariana C. Duarte
   - and Rebecca C. Kittel
+
 
 date: '2023-01-01'
 
