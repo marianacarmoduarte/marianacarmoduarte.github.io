@@ -3,8 +3,8 @@ title: 'Hostility towards Whom? Public Opinion on Roma and Immigrant Groups in S
 summary: Working Paper
 weight: 2
 authors:
-  - Mariana C. Duarte
   - Carvalho, João
+  - Mariana C. Duarte
   - and Didier Ruedin
 
 external_link: ''
