@@ -250,3 +250,35 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
     padding-right: 0.25rem !important;
   }
 }
+
+
+/* Match the Publications content edges: neutralize the Bootstrap row's
+   negative gutters so Working Papers entries align with the section margins. */
+#workingpapers > .container {
+  width: calc(100% - 1rem) !important;
+  max-width: 1600px !important;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+}
+
+#workingpapers > .container > .row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+#workingpapers > .container > .row > * {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+#workingpapers .section-heading.text-center {
+  text-align: left !important;
+}
+
+@media (max-width: 575.98px) {
+  #workingpapers > .container {
+    width: calc(100% - 0.5rem) !important;
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+  }
+}
