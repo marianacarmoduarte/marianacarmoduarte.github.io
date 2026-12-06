@@ -158,6 +158,18 @@
 
     // Delegation ensures menu clicks work even if the mobile menu is re-rendered.
     document.addEventListener("click", function (event) {
+      // Research subsection buttons scroll within the currently visible Research section.
+      // Prevent their fragment IDs from being interpreted as top-level section tabs.
+      const subsectionLink = event.target.closest("#publications .research-subsection-nav a[href^=\"#\"]");
+      if (subsectionLink) {
+        const subsection = document.getElementById(subsectionLink.getAttribute("href").slice(1));
+        if (subsection) {
+          event.preventDefault();
+          subsection.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        return;
+      }
+
       const link = event.target.closest("#navbar-main a[href]");
       if (!link) return;
       const id = link.getAttribute("href").replace(/^.*#/, "");
