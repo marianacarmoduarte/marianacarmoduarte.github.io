@@ -1,6 +1,6 @@
 ---
 title: Migration Communication Campaigns Database
-summary: This is an interactive and open source database with 301 migration communication campaigns conducted across Europe between 2012 and 2022. The database allows users to analyse and explore migration campaigns by demographics, objectives, content, and strategy. The database is a useful too to explore, inform, and improve migration communication.
+summary: This is an interactive, open-source database of 301 migration communication campaigns conducted across Europe between 2012 and 2022. It allows users to analyze and explore campaigns based on their demographics, objectives, content, and strategies. The database is a useful tool for exploring, informing, and improving migration communication.
 authors:
   - Lorenzo Piccoli
   - James Dennison
