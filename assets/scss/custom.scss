@@ -73,6 +73,14 @@
   }
 }
 
+/* Slightly stronger dividers under publication category headings (e.g. Articles, Book Chapters). */
+#publications h2:not(.section-heading),
+#publications h3 {
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid rgba(100, 100, 100, 0.42);
+  margin-bottom: 1rem;
+}
+
 /* Publication actions: one button row with an inline expandable abstract. */
 .pub-list-item .pub-action-links {
   display: flex;
