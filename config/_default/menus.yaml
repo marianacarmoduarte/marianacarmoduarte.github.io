@@ -4,7 +4,7 @@
 #   The weight parameter defines the order that the links will appear.
 
 main:
-  - name: Publications
+  - name: Research
     url: '#publications'
     weight: 30
   - name: Data
