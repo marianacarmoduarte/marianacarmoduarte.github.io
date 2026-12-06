@@ -3,7 +3,7 @@ title: 'Do Citizens Get It Right? How Individuals Perceive Party Positions on th
 summary: Working Paper
 weight: 3
 authors:
-  - Duarte, Mariana C
+  - Duarte, Mariana C.
   - and Roberto Pannico
 
 
