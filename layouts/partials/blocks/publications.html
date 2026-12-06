@@ -20,7 +20,6 @@
     <a class="btn btn-outline-primary" href="#book-chapters" data-research-tab="book-chapters" aria-controls="research-panel-book-chapters" aria-pressed="false">Book Chapters</a>
     <a class="btn btn-outline-primary" href="#working-papers" data-research-tab="working-papers" aria-controls="research-panel-working-papers" aria-pressed="false">Working Papers</a>
   </nav>
-  <p class="research-access-note small">Most of my research is open access. If you have difficulty accessing any of my publications, please <a href="mailto:mariana.duarte@csic.es">get in touch</a>.</p>
   {{ if $article_archive }}
     {{ $articles := $query | intersect $article_archive.Pages }}
     {{ $articles = sort $articles "Date" "desc" }}
