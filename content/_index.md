@@ -43,8 +43,8 @@ sections:
       order: desc
     design:
       # Choose a layout view
-      view: compact
-      columns: '1'    
+      view: citation
+      columns: '1'
   - block: collection
     id: data
     content:
