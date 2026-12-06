@@ -3,7 +3,7 @@ title: 'Do you Always Toe the Line? The Influence of Party Cues on Public Opinio
 summary: Working Paper
 weight: 4
 authors:
-  - Mariana C. Duarte
+  - Duarte, Mariana C
 
 
 date: '2023-01-01'
