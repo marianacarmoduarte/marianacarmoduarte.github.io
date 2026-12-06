@@ -1,4 +1,4 @@
-{{/* Display journal articles and book chapters under one Publications section. */}}
+{{/* Display journal articles, book chapters, and working papers under one Publications section. */}}
 {{ $query := where site.RegularPages "Section" "publication" }}
 {{ $article_archive := site.GetPage "publication_types/article-journal" }}
 {{ $chapter_archive := site.GetPage "publication_types/book-section" }}
@@ -13,7 +13,16 @@
         {{ range $index, $item := $articles }}
           {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
         {{ end }}
-      </div>
+      
+  {{ $working_papers := where site.RegularPages "Section" "wpapers" }}
+  {{ $working_papers = sort $working_papers "Date" "desc" }}
+  {{ if gt (len $working_papers) 0 }}
+    <h2 class="publication-subheading mt-4">Working Papers</h2>
+    {{ range $index, $item := $working_papers }}
+      {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
+    {{ end }}
+  {{ end }}
+</div>
     {{ end }}
   {{ end }}
 
