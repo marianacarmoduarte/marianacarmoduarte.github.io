@@ -3,8 +3,8 @@ title: 'Constructing Migration Narratives Through Organised Campaigns. A Content
 summary: Working Paper
 weight: 6
 authors:
-  - Mariana C. Duarte
   - Piccoli, Lorenzo
+  - Mariana C. Duarte
   - and James Dennison
 
 
