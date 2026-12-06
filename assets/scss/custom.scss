@@ -220,3 +220,48 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   content: none !important;
 }
 
+/* Match the Data section's spacing and content width to Research,
+   while centering its section title at the top. */
+#data {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+#data > .container,
+#data .container,
+#data .universal-wrapper {
+  width: calc(100% - 1rem) !important;
+  max-width: 1600px !important;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box;
+}
+
+#data .section-heading {
+  display: flex;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  margin-bottom: 1.1rem;
+}
+
+#data .section-heading h1,
+#data .section-heading h2,
+#data .section-heading h3 {
+  width: 100%;
+  text-align: center !important;
+  font-weight: 700;
+}
+
+@media (max-width: 575.98px) {
+  #data > .container,
+  #data .container,
+  #data .universal-wrapper {
+    width: calc(100% - 0.5rem) !important;
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+  }
+}
+
