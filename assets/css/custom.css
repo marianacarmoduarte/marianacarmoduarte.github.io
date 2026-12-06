@@ -76,3 +76,15 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
   text-align: justify !important;
   text-justify: inter-word;
 }
+
+/* Move the biography column down relative to the profile image. */
+#about .row > .col-lg-8 {
+  padding-top: 1.5rem !important;
+}
+
+@media (max-width: 991.98px) {
+  #about .row > .col-lg-8 {
+    padding-top: 1rem !important;
+  }
+}
+
