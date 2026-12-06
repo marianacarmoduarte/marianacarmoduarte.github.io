@@ -76,14 +76,19 @@
 }
 
 @media (max-width: 575.98px) {
+  /* Keep the action buttons together and let an open abstract take a full row below. */
   .pub-list-item .pub-action-links {
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    flex-wrap: wrap;
+    overflow: visible;
     padding-bottom: 0.2rem;
   }
 
   .pub-list-item .pub-action-links > .pub-abstract > .pub-abstract-content {
     display: none;
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .pub-list-item .pub-action-links > .pub-abstract[open] > .pub-abstract-content {
