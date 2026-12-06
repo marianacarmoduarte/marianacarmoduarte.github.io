@@ -90,14 +90,16 @@
         }
       }
 
-      /* Increase the actual Bootstrap column gutter between portrait and biography. */
+      /* Widen the dedicated spacer column between the portrait and biography. */
       @media (min-width: 992px) {
-        #about .row > .col-lg-7 {
-          padding-left: 3rem !important;
+        #about .row > .col-lg-1 {
+          flex: 0 0 16.666667% !important;
+          max-width: 16.666667% !important;
         }
-        #about .row > .col-lg-7 .vertical-center,
-        #about .row > .col-lg-7 .article-style {
-          margin-left: 0 !important;
+        #about .row > .col-lg-7 {
+          flex: 0 0 50% !important;
+          max-width: 50% !important;
+          padding-left: 1.5rem !important;
         }
       }
 
