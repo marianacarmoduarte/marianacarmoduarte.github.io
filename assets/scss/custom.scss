@@ -296,6 +296,38 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 }
 
 
+/* Keep the research-area buttons centered in a horizontal row. */
+#publications .research-topic-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0 0 1.25rem;
+  width: 100%;
+}
+
+#publications .research-topic-nav .btn {
+  margin: 0;
+}
+
+#publications .research-filter-group {
+  width: 100%;
+  text-align: center;
+}
+
+#publications .research-filter-label {
+  text-align: center;
+  margin-bottom: 0.55rem;
+  font-weight: 600;
+}
+
+@media (max-width: 575.98px) {
+  #publications .research-topic-nav {
+    gap: 0.45rem;
+  }
+}
+
 /* Navigation buttons for the three Research subsections. */
 #publications .research-subsection-nav {
   display: flex;
