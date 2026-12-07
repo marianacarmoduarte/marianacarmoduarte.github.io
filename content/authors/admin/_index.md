@@ -51,7 +51,8 @@ highlight_name: true
 
 I am a postdoctoral researcher at the [Institute of Public Goods and Policies (IPP)](https://ipp.csic.es/en/welcome-ipp) of the [Spanish National Research Council (CSIC)](https://www.csic.es/en) in Madrid. I am currently working on the ERC-funded project [Seeing and Being Seen: Representation in Proportional Electoral Systems (SEE)](https://cordis.europa.eu/project/id/101170281). Before joining IPP-CSIC, I was a postdoctoral researcher at [ICS - University of Lisbon](https://www.ics.ulisboa.pt). I received my PhD in Political and Social Sciences from the [European University Institute](https://www.eui.eu/en/home) in 2023. 
 
-My research focuses on European politics, public opinion, party competition, and political communication. You can learn about my research agenda [here](https://marianacarmoduarte.github.io/#publications). 
+My research focuses on European politics, public opinion, and party competition. I study how individual characteristics and political contexts shape public opinion formation.
+You can learn about my research agenda [here](https://marianacarmoduarte.github.io/#publications). 
 
 My work has been published in the *European Journal of Political Research*, *Journal of European Public Policy*, *Political Science Research and Methods*, *West European Politics*, and *European Union Politics*, among others.
 
