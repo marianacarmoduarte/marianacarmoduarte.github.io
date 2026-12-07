@@ -171,20 +171,49 @@
 
     // Delegation ensures menu clicks work even if the mobile menu is re-rendered.
     document.addEventListener("click", function (event) {
-      // Research subsection buttons behave as tabs: show the chosen group in place.
+      // Research-area and publication-type controls filter the publication list in place.
+      const topicLink = event.target.closest("#publications .research-topic-nav [data-research-topic]");
       const subsectionLink = event.target.closest("#publications .research-subsection-nav [data-research-tab]");
-      if (subsectionLink) {
+      if (topicLink || subsectionLink) {
         event.preventDefault();
-        const selected = subsectionLink.getAttribute("data-research-tab");
-        const panels = document.querySelectorAll("#publications [data-research-panel]");
-        const tabs = document.querySelectorAll("#publications [data-research-tab]");
-        panels.forEach(panel => {
-          panel.hidden = selected !== "all" && panel.getAttribute("data-research-panel") !== selected;
+        const publicationRoot = document.querySelector("#publications");
+        if (!publicationRoot) return;
+        if (typeof publicationRoot.dataset.selectedTopic === "undefined") publicationRoot.dataset.selectedTopic = "";
+        if (typeof publicationRoot.dataset.selectedType === "undefined") publicationRoot.dataset.selectedType = "all";
+
+        if (topicLink) {
+          const chosenTopic = topicLink.getAttribute("data-research-topic");
+          publicationRoot.dataset.selectedTopic = publicationRoot.dataset.selectedTopic === chosenTopic ? "" : chosenTopic;
+        }
+        if (subsectionLink) {
+          publicationRoot.dataset.selectedType = subsectionLink.getAttribute("data-research-tab");
+        }
+
+        const selectedTopic = publicationRoot.dataset.selectedTopic;
+        const selectedType = publicationRoot.dataset.selectedType;
+        const topicButtons = publicationRoot.querySelectorAll("[data-research-topic]");
+        const typeButtons = publicationRoot.querySelectorAll("[data-research-tab]");
+        topicButtons.forEach(button => {
+          const active = button.getAttribute("data-research-topic") === selectedTopic && selectedTopic !== "";
+          button.setAttribute("aria-pressed", active ? "true" : "false");
+          button.classList.toggle("active", active);
         });
-        tabs.forEach(tab => {
-          const active = tab.getAttribute("data-research-tab") === selected;
-          tab.setAttribute("aria-pressed", active ? "true" : "false");
-          tab.classList.toggle("active", active);
+        typeButtons.forEach(button => {
+          const active = button.getAttribute("data-research-tab") === selectedType;
+          button.setAttribute("aria-pressed", active ? "true" : "false");
+          button.classList.toggle("active", active);
+        });
+
+        publicationRoot.querySelectorAll("[data-research-panel]").forEach(panel => {
+          const typeMatches = selectedType === "all" || panel.getAttribute("data-research-panel") === selectedType;
+          let visibleCount = 0;
+          panel.querySelectorAll(".research-publication-item").forEach(item => {
+            const tags = (item.getAttribute("data-research-topics") || "").split(",").filter(Boolean);
+            const topicMatches = !selectedTopic || tags.includes(selectedTopic);
+            item.hidden = !topicMatches;
+            if (topicMatches) visibleCount++;
+          });
+          panel.hidden = !typeMatches || visibleCount === 0;
         });
         return;
       }
