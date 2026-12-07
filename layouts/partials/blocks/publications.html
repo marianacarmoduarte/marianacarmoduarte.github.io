@@ -2,6 +2,23 @@
 {{ $query := where site.RegularPages "Section" "publication" }}
 {{ $article_archive := site.GetPage "publication_types/article-journal" }}
 {{ $chapter_archive := site.GetPage "publication_types/book-section" }}
+{{ $research_topics := dict
+  "Workers’ EU Political Alignments during the Great Recession" "eu"
+  "Eurosceptic, Polarized or Undecided? How Party Politicization May Shape the Structure of Public Attitudes Towards European Integration" "eu"
+  "Informing or Guiding? The Influence of Party Politicisation of the European Union on Public Opinion Formation" "eu"
+  "The Role of Issue Salience and Party Polarization on Framing Effects: Evidence from EU Public Opinion Formation" "eu"
+  "From Permissive Consensus to Constraining Dissensus: The Politicisation of the European Union in Domestic Public Opinion" "eu"
+  "The Politicization of Immigration in Portugal between 1995 and 2014: A European Exception?" "immigration"
+  "Follow the Media? News Environment and Public Concern about Immigration" "immigration"
+  "Migration Communication Campaigns: Towards a Research Agenda and Open Database" "immigration"
+  "The Effects of Participating in Government-Led Citizens’ Assemblies" "democracy"
+  "Only Hot Air? National Parliamentary Discourse and Its Effect on Public Opinion on the European Union" "eu"
+  "Do Citizens Get It Right? How Individuals Perceive Party Positions on the European Union" "eu"
+  "Do you Always Toe the Line? The Influence of Party Cues on Public Opinion Formation in the 2019 European Parliament Election" "eu"
+  "Hostility towards Whom? Public Opinion on Roma and Immigrant Groups in Spain and Portugal" "immigration"
+  "Constructing Migration Narratives Through Organised Campaigns. A Content Analysis of Migration Communication Campaigns in Europe" "immigration"
+  "Who Participates in Deliberative Democracy (and Does it Matter)? An Analysis of Lisbon’s Citizens’ Assembly" "democracy"
+}}
 
 <div class="col-12 col-lg-8">
   <div class="research-intro">
@@ -17,9 +34,9 @@
     <p><strong>Democracy and Political Attitudes</strong>: I investigate how citizens develop attitudes toward democratic institutions and processes, focusing particularly on deliberative participation, political efficacy, institutional trust, and political representation.</p>
   </div>
   <nav class="research-topic-nav" aria-label="Research areas">
-      <a class="btn btn-outline-primary" href="#european-union" data-research-topic="eu" aria-pressed="false">European Union &amp; Public Opinion</a>
-      <a class="btn btn-outline-primary" href="#immigration" data-research-topic="immigration" aria-pressed="false">Immigration &amp; Political Communication</a>
-      <a class="btn btn-outline-primary" href="#democracy" data-research-topic="democracy" aria-pressed="false">Democracy &amp; Political Attitudes</a>
+      <a class="btn btn-outline-primary" href="#publications" data-research-topic="eu" aria-pressed="false">European Union &amp; Public Opinion</a>
+      <a class="btn btn-outline-primary" href="#publications" data-research-topic="immigration" aria-pressed="false">Immigration &amp; Political Communication</a>
+      <a class="btn btn-outline-primary" href="#publications" data-research-topic="democracy" aria-pressed="false">Democracy &amp; Political Attitudes</a>
   </nav>
   <nav class="research-subsection-nav" aria-label="Research subsections">
     <a class="btn btn-outline-primary active" href="#all" data-research-tab="all" aria-controls="research-panel-articles research-panel-book-chapters research-panel-working-papers" aria-pressed="true">All</a>
@@ -34,7 +51,8 @@
       <div id="research-panel-articles" class="publication-group publication-articles" data-research-panel="articles">
         <h2 id="articles" class="publication-subheading mt-4">Articles</h2>
         {{ range $index, $item := $articles }}
-          {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
+          {{ $topicTags := index $research_topics $item.Title | default "" }}
+          <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
         {{ end }}
       </div>
     {{ end }}
@@ -47,7 +65,8 @@
       <div id="research-panel-book-chapters" class="publication-group" data-research-panel="book-chapters">
         <h2 id="book-chapters" class="publication-subheading mt-4">Book Chapters</h2>
         {{ range $index, $item := $chapters }}
-          {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
+          {{ $topicTags := index $research_topics $item.Title | default "" }}
+          <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
         {{ end }}
       </div>
     {{ end }}
@@ -59,7 +78,8 @@
     <div id="research-panel-working-papers" class="publication-group" data-research-panel="working-papers">
       <h2 id="working-papers" class="publication-subheading mt-4">Working Papers</h2>
       {{ range $index, $item := $working_papers }}
-        {{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}
+        {{ $topicTags := index $research_topics $item.Title | default "" }}
+        <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
       {{ end }}
     </div>
   {{ end }}
