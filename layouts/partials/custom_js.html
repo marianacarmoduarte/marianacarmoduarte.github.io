@@ -172,7 +172,7 @@
     // Delegation ensures menu clicks work even if the mobile menu is re-rendered.
     document.addEventListener("click", function (event) {
       // Research-area and publication-type controls filter the publication list in place.
-      const topicLink = event.target.closest("#publications .research-topic-nav [data-research-topic]");
+      const topicLink = event.target.closest("#publications [data-research-topic]");
       const subsectionLink = event.target.closest("#publications .research-subsection-nav [data-research-tab]");
       if (topicLink || subsectionLink) {
         event.preventDefault();
