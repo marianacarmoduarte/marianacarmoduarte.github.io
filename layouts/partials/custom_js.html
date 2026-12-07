@@ -182,15 +182,13 @@
         if (typeof publicationRoot.dataset.selectedType === "undefined") publicationRoot.dataset.selectedType = "all";
 
         if (topicLink) {
-          // A research-area choice is a standalone filter: clear any publication-type choice.
+          // Toggle the research-area filter without changing the publication-type filter.
           const chosenTopic = topicLink.getAttribute("data-research-topic");
           publicationRoot.dataset.selectedTopic = publicationRoot.dataset.selectedTopic === chosenTopic ? "" : chosenTopic;
-          publicationRoot.dataset.selectedType = "all";
         }
         if (subsectionLink) {
-          // A publication-type choice is a standalone filter: clear any research-area choice.
+          // Change only the publication-type filter; preserve the selected research area.
           publicationRoot.dataset.selectedType = subsectionLink.getAttribute("data-research-tab");
-          publicationRoot.dataset.selectedTopic = "";
         }
 
         const selectedTopic = publicationRoot.dataset.selectedTopic;
