@@ -88,3 +88,16 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
   }
 }
 
+/* Keep the About biography paragraphs at a more comfortable reading width. */
+#about .article-style,
+#about .bio-text {
+  max-width: 680px;
+  margin-right: auto !important;
+}
+
+@media (max-width: 767.98px) {
+  #about .article-style,
+  #about .bio-text {
+    max-width: 100%;
+  }
+}
