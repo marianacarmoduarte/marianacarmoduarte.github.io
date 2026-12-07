@@ -101,3 +101,11 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
     max-width: 100%;
   }
 }
+
+/* Keep unselected research filters in their outline style while hovered. */
+#publications .research-topic-button:not(.active):hover,
+#publications .research-subsection-nav .btn:not(.active):hover {
+  color: var(--bs-btn-color, var(--bs-primary)) !important;
+  background-color: transparent !important;
+  border-color: var(--bs-btn-border-color, var(--bs-primary)) !important;
+}
