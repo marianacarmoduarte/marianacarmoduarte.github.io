@@ -350,3 +350,11 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
     gap: 0.45rem;
   }
 }
+
+/* Keep unselected research filters in their outline style while hovered. */
+#publications .research-topic-button:not(.active):hover,
+#publications .research-subsection-nav .btn:not(.active):hover {
+  color: var(--bs-btn-color, var(--bs-primary)) !important;
+  background-color: transparent !important;
+  border-color: var(--bs-btn-border-color, var(--bs-primary)) !important;
+}
