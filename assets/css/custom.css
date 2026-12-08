@@ -133,3 +133,24 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
 #research .research-intro p.research-topic-description .research-topic-button {
   font-size: 0.875rem;
 }
+
+/* On hover, keep unselected Research filters outlined; selected filters stay solid blue. */
+#research [data-research-topic].btn-outline-primary:not(.active):hover,
+#research [data-research-topic].btn-outline-primary:not(.active):focus-visible,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary:not(.active):hover,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary:not(.active):focus-visible {
+  color: #0d6efd !important;
+  background-color: #fff !important;
+  border-color: #0d6efd !important;
+}
+
+#research [data-research-topic].btn-outline-primary.active,
+#research [data-research-topic].btn-outline-primary.active:hover,
+#research [data-research-topic].btn-outline-primary.active:focus-visible,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary.active,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:hover,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:focus-visible {
+  color: #fff !important;
+  background-color: #0d6efd !important;
+  border-color: #0d6efd !important;
+}
