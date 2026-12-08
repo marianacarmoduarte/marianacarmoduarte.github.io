@@ -359,8 +359,14 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   border-color: var(--bs-btn-border-color, var(--bs-primary)) !important;
 }
 
-/* Use a slightly darker charcoal for the site's text. */
+/* Apply a clearly darker charcoal to actual site text, including theme-styled content. */
 html,
 body {
+  --bs-body-color: #30343b;
+  --bs-body-color-rgb: 48, 52, 59;
+  color: #30343b !important;
+}
+
+body :where(h1, h2, h3, h4, h5, h6, p, li, label, blockquote, small, strong, em, td, th, .article-style, .bio-text, .pub-list-item, .research-intro, .text-muted) {
   color: #30343b !important;
 }
