@@ -14,18 +14,22 @@
 
     // Topic filters always start unselected on a fresh page load or refresh.
     function resetResearchTopicFilters() {
-      const publicationRoot = document.querySelector("#publications");
+      const publicationRoot = document.querySelector("#research");
       if (!publicationRoot) return;
-      publicationRoot.dataset.selectedTopic = "";
+      publicationRoot.dataset.selectedTopic = "eu";
+      publicationRoot.dataset.selectedType = "all";
       document.querySelectorAll("#research [data-research-topic]").forEach(button => {
-        button.classList.remove("active");
-        button.setAttribute("aria-pressed", "false");
+        const active = button.getAttribute("data-research-topic") === "eu";
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", active ? "true" : "false");
       });
       publicationRoot.querySelectorAll(".research-publication-item").forEach(item => {
-        item.hidden = false;
+        const tags = (item.getAttribute("data-research-topics") || "").split(",").filter(Boolean);
+        item.hidden = !tags.includes("eu");
       });
       publicationRoot.querySelectorAll("[data-research-panel]").forEach(panel => {
-        panel.hidden = false;
+        const hasVisible = Array.from(panel.querySelectorAll(".research-publication-item")).some(item => !item.hidden);
+        panel.hidden = !hasVisible;
       });
     }
     resetResearchTopicFilters();
@@ -183,10 +187,10 @@
     document.addEventListener("click", function (event) {
       // Research-area and publication-type controls filter the publication list in place.
       const topicLink = event.target.closest("#research [data-research-topic]");
-      const subsectionLink = event.target.closest("#publications .research-subsection-nav [data-research-tab]");
+      const subsectionLink = event.target.closest("#research .research-subsection-nav [data-research-tab], #publications .research-subsection-nav [data-research-tab]");
       if (topicLink || subsectionLink) {
         event.preventDefault();
-        const publicationRoot = document.querySelector("#publications");
+        const publicationRoot = topicLink ? document.querySelector("#research") : subsectionLink.closest("#research, #publications");
         if (!publicationRoot) return;
         if (typeof publicationRoot.dataset.selectedTopic === "undefined") publicationRoot.dataset.selectedTopic = "";
         if (typeof publicationRoot.dataset.selectedType === "undefined") publicationRoot.dataset.selectedType = "all";
@@ -216,7 +220,7 @@
           button.classList.toggle("active", active);
         });
 
-        if (topicLink) showSection("publications", true);
+        if (topicLink) showSection("research", true);
         publicationRoot.querySelectorAll("[data-research-panel]").forEach(panel => {
           const typeMatches = selectedType === "all" || panel.getAttribute("data-research-panel") === selectedType;
           let visibleCount = 0;
