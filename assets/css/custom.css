@@ -300,3 +300,26 @@ a:not(.btn):hover,
 a:not(.btn):focus-visible {
   color: #a83242;
 }
+
+/* Match publication-type filter buttons to the site's red-coral hyperlink accent. */
+#research .research-subsection-nav [data-research-tab].btn-outline-primary,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary:visited {
+  color: #c44755 !important;
+  border-color: #c44755 !important;
+  background-color: #fff !important;
+}
+
+#research .research-subsection-nav [data-research-tab].btn-outline-primary:hover,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary:focus-visible {
+  color: #a83242 !important;
+  border-color: #a83242 !important;
+  background-color: #fff !important;
+}
+
+#research .research-subsection-nav [data-research-tab].btn-outline-primary.active,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:hover,
+#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:focus-visible {
+  color: #fff !important;
+  border-color: #c44755 !important;
+  background-color: #c44755 !important;
+}
