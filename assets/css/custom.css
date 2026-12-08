@@ -154,3 +154,32 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   background-color: #0d6efd !important;
   border-color: #0d6efd !important;
 }
+
+/* Give each Research topic its own colour, including selected and hover states. */
+#research [data-research-topic="eu"] {
+  --research-topic-color: #8b3a62;
+}
+
+#research [data-research-topic="immigration"] {
+  --research-topic-color: #168477;
+}
+
+#research [data-research-topic="democracy"] {
+  --research-topic-color: #a66a16;
+}
+
+#research [data-research-topic].btn-outline-primary,
+#research [data-research-topic].btn-outline-primary:not(.active):hover,
+#research [data-research-topic].btn-outline-primary:not(.active):focus-visible {
+  color: var(--research-topic-color) !important;
+  background-color: #fff !important;
+  border-color: var(--research-topic-color) !important;
+}
+
+#research [data-research-topic].btn-outline-primary.active,
+#research [data-research-topic].btn-outline-primary.active:hover,
+#research [data-research-topic].btn-outline-primary.active:focus-visible {
+  color: #fff !important;
+  background-color: var(--research-topic-color) !important;
+  border-color: var(--research-topic-color) !important;
+}
