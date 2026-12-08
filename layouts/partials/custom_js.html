@@ -196,9 +196,9 @@
         if (typeof publicationRoot.dataset.selectedType === "undefined") publicationRoot.dataset.selectedType = "all";
 
         if (topicLink) {
-          // Toggle the research-area filter without changing the publication-type filter.
+          // A research line must always remain selected; clicking another line switches the filter.
           const chosenTopic = topicLink.getAttribute("data-research-topic");
-          publicationRoot.dataset.selectedTopic = publicationRoot.dataset.selectedTopic === chosenTopic ? "" : chosenTopic;
+          publicationRoot.dataset.selectedTopic = chosenTopic;
         }
         if (subsectionLink) {
           // Change only the publication-type filter; preserve the selected research area.
