@@ -11,10 +11,16 @@ sections:
       title: 
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
-  - block: publications
+  - block: research
     id: research
     content:
       title: Research
+    design:
+      columns: '1'
+  - block: publications
+    id: publications
+    content:
+      title: Publications
     design:
       columns: '1'
       view: citation
