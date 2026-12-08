@@ -21,32 +21,11 @@
 }}
 
 <div class="col-12 col-lg-8">
-  <div class="research-intro">
-    <style>
-      .research-intro p { margin-bottom: 0.5rem; }
-    </style>
-    <p>I study the individual and contextual determinants of public opinion formation across three main research lines:</p>
-
-    <div class="research-lines-grid">
-      <article class="research-line-card research-line-eu">
-        <a class="research-topic-button" href="#research" data-research-topic="eu" aria-pressed="false">European Union</a>
-        <p class="research-topic-description">The role of party competition, political information, framing, and individual predispositions in shaping citizens’ attitudes toward the European Union.</p>
-      </article>
-      <article class="research-line-card research-line-immigration">
-        <a class="research-topic-button" href="#research" data-research-topic="immigration" aria-pressed="false">Immigration</a>
-        <p class="research-topic-description">The influence of political parties, the media, and communication campaigns on public concern about immigration and attitudes toward immigrants.</p>
-      </article>
-      <article class="research-line-card research-line-democracy">
-        <a class="research-topic-button" href="#research" data-research-topic="democracy" aria-pressed="false">Deliberative Democracy</a>
-        <p class="research-topic-description">Patterns of participation and representation in deliberative democratic processes, and their implications for citizens’ political efficacy, institutional trust, and democratic attitudes.</p>
-      </article>
-    </div>
-  </div>
   <nav class="research-subsection-nav" aria-label="Research subsections">
-    <a class="btn btn-outline-primary active" href="#all" data-research-tab="all" aria-controls="research-panel-articles research-panel-book-chapters research-panel-working-papers" aria-pressed="true">All</a>
-    <a class="btn btn-outline-primary" href="#articles" data-research-tab="articles" aria-controls="research-panel-articles" aria-pressed="false">Articles</a>
-    <a class="btn btn-outline-primary" href="#book-chapters" data-research-tab="book-chapters" aria-controls="research-panel-book-chapters" aria-pressed="false">Book Chapters</a>
-    <a class="btn btn-outline-primary" href="#working-papers" data-research-tab="working-papers" aria-controls="research-panel-working-papers" aria-pressed="false">Working Papers</a>
+    <a class="btn btn-outline-primary active" href="#publications" data-research-tab="all" aria-controls="research-panel-articles research-panel-book-chapters research-panel-working-papers" aria-pressed="true">All</a>
+    <a class="btn btn-outline-primary" href="#publications" data-research-tab="articles" aria-controls="research-panel-articles" aria-pressed="false">Articles</a>
+    <a class="btn btn-outline-primary" href="#publications" data-research-tab="book-chapters" aria-controls="research-panel-book-chapters" aria-pressed="false">Book Chapters</a>
+    <a class="btn btn-outline-primary" href="#publications" data-research-tab="working-papers" aria-controls="research-panel-working-papers" aria-pressed="false">Working Papers</a>
   </nav>
   {{ if $article_archive }}
     {{ $articles := $query | intersect $article_archive.Pages }}
