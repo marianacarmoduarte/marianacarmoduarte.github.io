@@ -323,3 +323,15 @@ a:not(.btn):focus-visible {
   border-color: #c44755 !important;
   background-color: #c44755 !important;
 }
+
+/* Match the main navigation links to the site's red-coral accent. */
+#navbar-content .navbar-nav > .nav-item > a.nav-link,
+#navbar-content .navbar-nav > .nav-item > a.nav-link:visited {
+  color: #c44755 !important;
+}
+
+#navbar-content .navbar-nav > .nav-item > a.nav-link:hover,
+#navbar-content .navbar-nav > .nav-item > a.nav-link:focus-visible,
+#navbar-content .navbar-nav > .nav-item > a.nav-link.active {
+  color: #a83242 !important;
+}
