@@ -339,7 +339,7 @@ a:not(.btn):focus-visible {
   color: #c44755 !important;
 }
 
-/* Match Research's section spacing, content width, and heading alignment to Publications. */
+/* Match Research's section spacing, content width, and centered heading to Publications. */
 #research {
   padding-top: 1.5rem !important;
   padding-bottom: 1.5rem !important;
@@ -358,6 +358,8 @@ a:not(.btn):focus-visible {
 }
 
 #research .section-heading {
+  display: flex !important;
+  justify-content: center !important;
   align-items: center !important;
   text-align: center !important;
   margin-bottom: 1.1rem;
@@ -366,7 +368,8 @@ a:not(.btn):focus-visible {
 #research .section-heading h1,
 #research .section-heading h2,
 #research .section-heading h3 {
-  text-align: left !important;
+  width: 100%;
+  text-align: center !important;
   font-weight: 700;
 }
 
