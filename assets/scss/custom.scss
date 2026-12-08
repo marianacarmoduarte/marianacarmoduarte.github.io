@@ -351,13 +351,7 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   }
 }
 
-/* Keep unselected research filters in their outline style while hovered. */
-#research .research-topic-button:not(.active):hover,
-#research .research-subsection-nav .btn:not(.active):hover {
-  color: var(--bs-btn-color, var(--bs-primary)) !important;
-  background-color: transparent !important;
-  border-color: var(--bs-btn-border-color, var(--bs-primary)) !important;
-}
+/* Research topic buttons use the same Bootstrap hover treatment as Cite and Code. */
 
 /* Apply a clearly darker charcoal to actual site text, including theme-styled content. */
 html,
