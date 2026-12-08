@@ -257,3 +257,24 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   }
 }
 
+/* Keep the entire site background consistently white. */
+html,
+body,
+body #page-wrapper,
+body .page-wrapper,
+body main,
+body header,
+body footer,
+body .navbar,
+body .home-section,
+body .home-section-bg,
+body .universal-wrapper,
+body .article-container {
+  background-color: #fff !important;
+}
+
+html,
+body {
+  background: #fff !important;
+}
+
