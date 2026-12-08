@@ -290,13 +290,13 @@ body {
   padding-right: 0.75rem;
 }
 
-/* Use the European Union accent colour for regular hyperlinks site-wide. */
+/* Use the Immigration green accent colour for regular hyperlinks site-wide. */
 a:not(.btn),
 a:not(.btn):visited {
-  color: #8b3a62;
+  color: #168477;
 }
 
 a:not(.btn):hover,
 a:not(.btn):focus-visible {
-  color: #8b3a62;
+  color: #168477;
 }
