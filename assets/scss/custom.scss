@@ -370,3 +370,9 @@ body {
 body :where(h1, h2, h3, h4, h5, h6, p, li, label, blockquote, small, strong, em, td, th, .article-style, .bio-text, .pub-list-item, .research-intro, .text-muted) {
   color: #30343b !important;
 }
+
+/* Slightly strengthen TeX Gyre Schola's regular strokes for better readability. */
+body :not(i):not([class*="icon"]):not([class*="fa-"]) {
+  -webkit-text-stroke: 0.16px currentColor;
+  text-shadow: 0 0 0.01px currentColor;
+}
