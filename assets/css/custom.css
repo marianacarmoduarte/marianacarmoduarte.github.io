@@ -183,3 +183,77 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   background-color: var(--research-topic-color) !important;
   border-color: var(--research-topic-color) !important;
 }
+
+/* Present the three research lines as restrained, equal-width cards. */
+#research .research-lines-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  width: 100%;
+  margin: 1rem 0 1.5rem;
+  align-items: stretch;
+}
+
+#research .research-line-card {
+  min-width: 0;
+  height: 100%;
+  padding: 1.15rem 1.1rem;
+  border: 1px solid rgba(100, 100, 100, 0.28);
+  border-top: 3px solid var(--research-topic-color);
+  border-radius: 0.3rem;
+  background: #fff;
+}
+
+#research .research-line-eu {
+  --research-topic-color: #8b3a62;
+}
+
+#research .research-line-immigration {
+  --research-topic-color: #168477;
+}
+
+#research .research-line-democracy {
+  --research-topic-color: #a66a16;
+}
+
+#research .research-line-card .research-topic-button {
+  display: inline-block;
+  margin: 0 0 0.65rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--research-topic-color) !important;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#research .research-line-card .research-topic-button:hover,
+#research .research-line-card .research-topic-button:focus-visible {
+  color: var(--research-topic-color) !important;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+#research .research-line-card .research-topic-button.active,
+#research .research-line-card .research-topic-button[aria-pressed="true"] {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+#research .research-line-card .research-topic-description {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 767.98px) {
+  #research .research-lines-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
