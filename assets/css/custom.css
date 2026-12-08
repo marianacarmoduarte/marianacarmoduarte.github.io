@@ -329,3 +329,12 @@ a:not(.btn):focus-visible {
 #navbar-content .navbar-nav > .nav-item > a.nav-link.active {
   color: #a83242 !important;
 }
+
+/* Keep all three research-line titles in the shared red-coral accent. */
+#research .research-line-card a.research-topic-button,
+#research .research-line-card a.research-topic-button:visited,
+#research .research-line-card a.research-topic-button:hover,
+#research .research-line-card a.research-topic-button:focus-visible,
+#research .research-line-card a.research-topic-button:active {
+  color: #c44755 !important;
+}
