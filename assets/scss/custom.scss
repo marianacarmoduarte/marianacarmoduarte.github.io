@@ -22,7 +22,7 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 @media (max-width: 575.98px) {
   #about .bio-text {
-    font-size: 1.15rem !important;
+    font-size: 1.05rem !important;
   }
 
   #about .avatar {
@@ -542,7 +542,7 @@ body {
   #navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#data"],
   #navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#contact"],
   #navbar-content .navbar-nav > .nav-item > a.nav-link[href*="resume.pdf"] {
-    font-size: 1.1rem !important;
+    font-size: 1.05rem !important;
   }
 }
 
