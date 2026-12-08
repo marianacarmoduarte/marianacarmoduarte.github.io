@@ -47,13 +47,6 @@
       </div>
 
     <div class="research-publications">
-      <h2 class="publication-subheading mt-4">Selected publications</h2>
-        <nav class="research-subsection-nav" aria-label="Research subsections">
-          <a class="btn btn-outline-primary active" href="#publications" data-research-tab="all" aria-controls="research-line-panel-articles research-line-panel-book-chapters research-line-panel-working-papers" aria-pressed="true">All</a>
-          <a class="btn btn-outline-primary" href="#publications" data-research-tab="articles" aria-controls="research-line-panel-articles" aria-pressed="false">Articles</a>
-          <a class="btn btn-outline-primary" href="#publications" data-research-tab="book-chapters" aria-controls="research-line-panel-book-chapters" aria-pressed="false">Book Chapters</a>
-          <a class="btn btn-outline-primary" href="#publications" data-research-tab="working-papers" aria-controls="research-line-panel-working-papers" aria-pressed="false">Working Papers</a>
-        </nav>
         {{ if $article_archive }}
           {{ $articles := $query | intersect $article_archive.Pages }}
           {{ $articles = sort $articles "Date" "desc" }}
