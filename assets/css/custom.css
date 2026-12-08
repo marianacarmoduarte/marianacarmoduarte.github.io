@@ -278,3 +278,22 @@ body {
   background: #fff !important;
 }
 
+/* Enlarge the main navigation links for Research, Data, Contact, and the CV. */
+#navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#research"],
+#navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#data"],
+#navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#contact"],
+#navbar-content .navbar-nav > .nav-item > a.nav-link[href*="resume.pdf"] {
+  font-size: 1.15rem !important;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+@media (max-width: 991.98px) {
+  #navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#research"],
+  #navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#data"],
+  #navbar-content .navbar-nav > .nav-item > a.nav-link[href*="#contact"],
+  #navbar-content .navbar-nav > .nav-item > a.nav-link[href*="resume.pdf"] {
+    font-size: 1.1rem !important;
+  }
+}
+
