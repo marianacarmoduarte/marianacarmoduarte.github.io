@@ -239,10 +239,20 @@
     showSection(sectionIds.includes(initial) ? initial : "about", false);
 
     // Re-apply the URL-selected section after refresh or browser page restoration.
-    window.addEventListener("pageshow", function () {
+    // Wait for the browser's layout pass before resetting scroll, so late layout
+    // and scroll restoration do not leave Research or Data slightly offset.
+    function restoreSectionAtTop() {
       const id = location.hash.slice(1);
       showSection(sectionIds.includes(id) ? id : "about", false);
-    });
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+        });
+      });
+    }
+
+    window.addEventListener("pageshow", restoreSectionAtTop);
+    window.addEventListener("load", restoreSectionAtTop, { once: true });
   }
 
   if (document.readyState === "loading") {
