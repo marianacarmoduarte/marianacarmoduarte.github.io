@@ -290,13 +290,13 @@ body {
   padding-right: 0.75rem;
 }
 
-/* Use the Immigration green accent colour for regular hyperlinks site-wide. */
+/* Use a muted coral accent colour for regular hyperlinks site-wide. */
 a:not(.btn),
 a:not(.btn):visited {
-  color: #168477;
+  color: #c65b52;
 }
 
 a:not(.btn):hover,
 a:not(.btn):focus-visible {
-  color: #168477;
+  color: #a94740;
 }
