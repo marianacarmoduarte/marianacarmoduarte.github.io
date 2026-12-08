@@ -12,6 +12,24 @@
 
     if (!sections.length) return;
 
+    // Topic filters always start unselected on a fresh page load or refresh.
+    function resetResearchTopicFilters() {
+      const publicationRoot = document.querySelector("#research");
+      if (!publicationRoot) return;
+      publicationRoot.dataset.selectedTopic = "";
+      publicationRoot.querySelectorAll("[data-research-topic]").forEach(button => {
+        button.classList.remove("active");
+        button.setAttribute("aria-pressed", "false");
+      });
+      publicationRoot.querySelectorAll(".research-publication-item").forEach(item => {
+        item.hidden = false;
+      });
+      publicationRoot.querySelectorAll("[data-research-panel]").forEach(panel => {
+        panel.hidden = false;
+      });
+    }
+    resetResearchTopicFilters();
+
     const navLinks = Array.from(document.querySelectorAll("#navbar-main a[href]"))
       .filter(link => sectionIds.includes(link.getAttribute("href").replace(/^.*#/, "")));
 
@@ -242,6 +260,7 @@
     // Wait for the browser's layout pass before resetting scroll, so late layout
     // and scroll restoration do not leave Research or Data slightly offset.
     function restoreSectionAtTop() {
+      resetResearchTopicFilters();
       const id = location.hash.slice(1);
       showSection(sectionIds.includes(id) ? id : "about", false);
       requestAnimationFrame(() => {
