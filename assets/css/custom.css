@@ -122,12 +122,4 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   text-shadow: 0 0 0.01px currentColor;
 }
 
-/* Keep unselected research-topic labels blue when hovered or focused. */
-#research .research-topic-button[aria-pressed="false"]:hover,
-#research .research-topic-button[aria-pressed="false"]:focus,
-#research .research-topic-button[aria-pressed="false"]:focus-visible,
-#research .research-topic-button[aria-pressed="false"]:active {
-  color: var(--bs-primary) !important;
-  background-color: #fff !important;
-  border-color: var(--bs-primary) !important;
-}
+/* Research topic buttons inherit the same Bootstrap hover colours as publication action buttons. */
