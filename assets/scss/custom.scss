@@ -34,20 +34,20 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 }
 
 /* Left-align the Publications section heading on all screen sizes. */
-#research .section-heading {
+#publications .section-heading {
   align-items: flex-start !important;
   text-align: left;
 }
 
 /* Reduce horizontal and vertical whitespace in Publications only. */
-#research {
+#publications {
   padding-top: 1.5rem !important;
   padding-bottom: 1.5rem !important;
 }
 
-#research > .container,
-#research .container,
-#research .universal-wrapper {
+#publications > .container,
+#publications .container,
+#publications .universal-wrapper {
   width: calc(100% - 1rem) !important;
   max-width: 1600px !important;
   padding-left: 0.5rem !important;
@@ -57,27 +57,27 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   box-sizing: border-box;
 }
 
-#research .section-heading {
+#publications .section-heading {
   margin-bottom: 1.1rem;
 }
 
-#research .pub-list-item,
+#publications .pub-list-item,
 #data .pub-list-item {
   margin-bottom: 1.35rem;
   padding-bottom: 1.1rem;
   border-bottom: 1px solid rgba(128, 128, 128, 0.22);
 }
 
-#research .pub-list-item:last-child,
+#publications .pub-list-item:last-child,
 #data .pub-list-item:last-child {
   border-bottom: 0;
   padding-bottom: 0;
 }
 
 @media (max-width: 575.98px) {
-  #research > .container,
-  #research .container,
-  #research .universal-wrapper {
+  #publications > .container,
+  #publications .container,
+  #publications .universal-wrapper {
     width: calc(100% - 0.5rem) !important;
     padding-left: 0.25rem !important;
     padding-right: 0.25rem !important;
@@ -85,8 +85,8 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 }
 
 /* Slightly stronger dividers under publication category headings (e.g. Articles, Book Chapters). */
-#research h2:not(.section-heading),
-#research h3 {
+#publications h2:not(.section-heading),
+#publications h3 {
   padding-bottom: 0.45rem;
   border-bottom: 1px solid rgba(100, 100, 100, 0.42);
   margin-bottom: 1rem;
@@ -174,24 +174,24 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 
 /* Emphasize the publication category headings. */
-#research .publication-subheading {
+#publications .publication-subheading {
   font-weight: 700;
 }
 
 /* Make the main Publications section title bold. */
-#research .section-heading h1,
-#research .section-heading h2,
-#research .section-heading h3 {
+#publications .section-heading h1,
+#publications .section-heading h2,
+#publications .section-heading h3 {
   font-weight: 700;
 }
 
 /* Add breathing room between the Articles list and Book Chapters heading. */
-#research .publication-articles {
+#publications .publication-articles {
   margin-bottom: 1.5rem;
 }
 
 /* Explicitly increase the gap before the Book Chapters heading. */
-#research h2.publication-subheading.mt-4 {
+#publications h2.publication-subheading.mt-4 {
   margin-top: 3rem !important;
 }
 
@@ -329,7 +329,7 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
 }
 
 /* Navigation buttons for the three Research subsections. */
-#research .research-subsection-nav {
+#publications .research-subsection-nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -337,16 +337,16 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   margin: 1rem 0 1rem;
 }
 
-#research .research-subsection-nav .btn {
+#publications .research-subsection-nav .btn {
   margin: 0;
 }
 
-#research .publication-subheading[id] {
+#publications .publication-subheading[id] {
   scroll-margin-top: 6rem;
 }
 
 @media (max-width: 575.98px) {
-  #research .research-subsection-nav {
+  #publications .research-subsection-nav {
     gap: 0.45rem;
   }
 }
@@ -386,8 +386,8 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
 /* On hover, keep unselected Research filters outlined; selected filters stay solid blue. */
 #research [data-research-topic].btn-outline-primary:not(.active):hover,
 #research [data-research-topic].btn-outline-primary:not(.active):focus-visible,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary:not(.active):hover,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary:not(.active):focus-visible {
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary:not(.active):hover,
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary:not(.active):focus-visible {
   color: #0d6efd !important;
   background-color: #fff !important;
   border-color: #0d6efd !important;
@@ -396,9 +396,9 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
 #research [data-research-topic].btn-outline-primary.active,
 #research [data-research-topic].btn-outline-primary.active:hover,
 #research [data-research-topic].btn-outline-primary.active:focus-visible,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary.active,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:hover,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:focus-visible {
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary.active,
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary.active:hover,
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary.active:focus-visible {
   color: #fff !important;
   background-color: #0d6efd !important;
   border-color: #0d6efd !important;
@@ -543,23 +543,23 @@ a:not(.btn):focus-visible {
 }
 
 /* Match publication-type filter buttons to the site's red-coral hyperlink accent. */
-#research .research-subsection-nav [data-research-tab].btn-outline-primary,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary:visited {
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary,
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary:visited {
   color: #c44755 !important;
   border-color: #c44755 !important;
   background-color: #fff !important;
 }
 
-#research .research-subsection-nav [data-research-tab].btn-outline-primary:hover,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary:focus-visible {
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary:hover,
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary:focus-visible {
   color: #a83242 !important;
   border-color: #a83242 !important;
   background-color: #fff !important;
 }
 
-#research .research-subsection-nav [data-research-tab].btn-outline-primary.active,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:hover,
-#research .research-subsection-nav [data-research-tab].btn-outline-primary.active:focus-visible {
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary.active,
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary.active:hover,
+#publications .research-subsection-nav [data-research-tab].btn-outline-primary.active:focus-visible {
   color: #fff !important;
   border-color: #c44755 !important;
   background-color: #c44755 !important;
