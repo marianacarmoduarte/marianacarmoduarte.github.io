@@ -221,15 +221,17 @@
         });
 
         if (topicLink) showSection("research", true);
+        // Filter every publication directly. Research now uses one year-ordered
+        // list rather than separate Article/Chapter/Working Paper panels.
+        publicationRoot.querySelectorAll(".research-publication-item").forEach(item => {
+          const tags = (item.getAttribute("data-research-topics") || "").split(",").filter(Boolean);
+          const topicMatches = !selectedTopic || tags.includes(selectedTopic);
+          item.hidden = !topicMatches;
+        });
+        // Keep compatibility with the category panels used by the separate Publications section.
         publicationRoot.querySelectorAll("[data-research-panel]").forEach(panel => {
           const typeMatches = selectedType === "all" || panel.getAttribute("data-research-panel") === selectedType;
-          let visibleCount = 0;
-          panel.querySelectorAll(".research-publication-item").forEach(item => {
-            const tags = (item.getAttribute("data-research-topics") || "").split(",").filter(Boolean);
-            const topicMatches = !selectedTopic || tags.includes(selectedTopic);
-            item.hidden = !topicMatches;
-            if (topicMatches) visibleCount++;
-          });
+          const visibleCount = Array.from(panel.querySelectorAll(".research-publication-item")).filter(item => !item.hidden).length;
           panel.hidden = !typeMatches || visibleCount === 0;
         });
         return;
