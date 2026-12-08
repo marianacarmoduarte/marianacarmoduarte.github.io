@@ -12,7 +12,7 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
   - block: publications
-    id: publications
+    id: research
     content:
       title: Research
     design:
