@@ -204,16 +204,10 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   background: #fff;
 }
 
-#research .research-line-eu {
-  --research-topic-color: #8b3a62;
-}
-
-#research .research-line-immigration {
-  --research-topic-color: #168477;
-}
-
+#research .research-line-eu,
+#research .research-line-immigration,
 #research .research-line-democracy {
-  --research-topic-color: #a66a16;
+  --research-topic-color: #c44755;
 }
 
 #research .research-line-card .research-topic-button {
