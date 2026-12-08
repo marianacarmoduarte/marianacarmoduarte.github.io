@@ -585,3 +585,44 @@ a:not(.btn):focus-visible {
 #research .research-line-card a.research-topic-button:active {
   color: #c44755 !important;
 }
+
+/* Match Research's section spacing, content width, and heading alignment to Publications. */
+#research {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+#research > .container,
+#research .container,
+#research .universal-wrapper {
+  width: calc(100% - 1rem) !important;
+  max-width: 1600px !important;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box;
+}
+
+#research .section-heading {
+  align-items: flex-start !important;
+  text-align: left !important;
+  margin-bottom: 1.1rem;
+}
+
+#research .section-heading h1,
+#research .section-heading h2,
+#research .section-heading h3 {
+  text-align: left !important;
+  font-weight: 700;
+}
+
+@media (max-width: 575.98px) {
+  #research > .container,
+  #research .container,
+  #research .universal-wrapper {
+    width: calc(100% - 0.5rem) !important;
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+  }
+}
