@@ -372,3 +372,13 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
 }
 
 /* Research topic buttons inherit the same Bootstrap hover colours as publication action buttons. */
+
+/* Slightly reduce the font size of the three research-area descriptions. */
+#research .research-intro p.research-topic-description {
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+#research .research-intro p.research-topic-description .research-topic-button {
+  font-size: 0.875rem;
+}
