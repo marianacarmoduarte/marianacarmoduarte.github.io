@@ -358,3 +358,9 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   background-color: transparent !important;
   border-color: var(--bs-btn-border-color, var(--bs-primary)) !important;
 }
+
+/* Use a slightly darker charcoal for the site's text. */
+html,
+body {
+  color: #30343b !important;
+}
