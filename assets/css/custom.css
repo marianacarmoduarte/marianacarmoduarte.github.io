@@ -127,21 +127,3 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   -webkit-text-stroke: 0.16px currentColor;
   text-shadow: 0 0 0.01px currentColor;
 }
-
-
-/* Keep research-topic filters white on page load; only selected topics are filled. */
-#research .research-topic-button[aria-pressed="false"],
-#research .research-topic-button[aria-pressed="false"]:hover,
-#research .research-topic-button[aria-pressed="false"]:focus,
-#research .research-topic-button[aria-pressed="false"]:active {
-  color: var(--bs-primary) !important;
-  background-color: #fff !important;
-  border-color: var(--bs-primary) !important;
-}
-
-#research .research-topic-button[aria-pressed="true"],
-#research .research-topic-button.active {
-  color: #fff !important;
-  background-color: var(--bs-primary) !important;
-  border-color: var(--bs-primary) !important;
-}
