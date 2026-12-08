@@ -109,3 +109,9 @@ body :where(h1, h2, h3, h4, h5, h6, p, a, li, span, div, button, input, textarea
   background-color: transparent !important;
   border-color: var(--bs-btn-border-color, var(--bs-primary)) !important;
 }
+
+/* Use a slightly darker charcoal for the site's text. */
+html,
+body {
+  color: #30343b !important;
+}
