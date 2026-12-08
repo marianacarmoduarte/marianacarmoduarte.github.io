@@ -17,7 +17,7 @@
       const publicationRoot = document.querySelector("#publications");
       if (!publicationRoot) return;
       publicationRoot.dataset.selectedTopic = "";
-      publicationRoot.querySelectorAll("[data-research-topic]").forEach(button => {
+      document.querySelectorAll("#research [data-research-topic]").forEach(button => {
         button.classList.remove("active");
         button.setAttribute("aria-pressed", "false");
       });
@@ -186,7 +186,7 @@
       const subsectionLink = event.target.closest("#publications .research-subsection-nav [data-research-tab]");
       if (topicLink || subsectionLink) {
         event.preventDefault();
-        const publicationRoot = document.querySelector("#research");
+        const publicationRoot = document.querySelector("#publications");
         if (!publicationRoot) return;
         if (typeof publicationRoot.dataset.selectedTopic === "undefined") publicationRoot.dataset.selectedTopic = "";
         if (typeof publicationRoot.dataset.selectedType === "undefined") publicationRoot.dataset.selectedType = "all";
