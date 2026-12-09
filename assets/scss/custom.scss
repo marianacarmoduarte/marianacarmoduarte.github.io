@@ -804,3 +804,61 @@ input[type="reset"]:hover,
   box-shadow: none !important;
   outline-color: #000 !important;
 }
+
+
+/* Final global selector for the Publications filters.
+   Deliberately not scoped to #publications: the theme's rendered section wrapper
+   does not consistently preserve that ID around this block. */
+.research-subsection-nav a[data-research-tab],
+.research-subsection-nav a[data-research-tab]:link,
+.research-subsection-nav a[data-research-tab]:visited {
+  --bs-btn-color: #000 !important;
+  --bs-btn-bg: #fff !important;
+  --bs-btn-border-color: #000 !important;
+  --bs-btn-hover-color: #fff !important;
+  --bs-btn-hover-bg: #000 !important;
+  --bs-btn-hover-border-color: #000 !important;
+  --bs-btn-active-color: #fff !important;
+  --bs-btn-active-bg: #000 !important;
+  --bs-btn-active-border-color: #000 !important;
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  background: #fff !important;
+  background-color: #fff !important;
+  border: 1px solid #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+.research-subsection-nav a[data-research-tab]:hover,
+.research-subsection-nav a[data-research-tab]:focus,
+.research-subsection-nav a[data-research-tab]:focus-visible,
+.research-subsection-nav a[data-research-tab]:active,
+.research-subsection-nav a[data-research-tab].active {
+  --bs-btn-color: #fff !important;
+  --bs-btn-bg: #000 !important;
+  --bs-btn-border-color: #000 !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  background: #000 !important;
+  background-color: #000 !important;
+  border: 1px solid #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+.research-subsection-nav a[data-research-tab] *,
+.research-subsection-nav a[data-research-tab]::before,
+.research-subsection-nav a[data-research-tab]::after {
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+.research-subsection-nav a[data-research-tab]:hover *,
+.research-subsection-nav a[data-research-tab]:focus-visible *,
+.research-subsection-nav a[data-research-tab]:active *,
+.research-subsection-nav a[data-research-tab].active * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
