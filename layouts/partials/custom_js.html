@@ -48,7 +48,15 @@
             item.hidden = false;
             target.appendChild(item);
           });
-          target.hidden = matchingItems.length === 0;
+          // Keep each Related work disclosure collapsed by default.
+          target.hidden = true;
+          const toggle = target.parentElement &&
+            target.parentElement.querySelector(".research-related-work-toggle");
+          if (toggle) {
+            toggle.setAttribute("aria-expanded", "false");
+            const indicator = toggle.querySelector("span");
+            if (indicator) indicator.textContent = "+";
+          }
         });
         researchRoot.querySelectorAll("[data-topic-publications]").forEach(target => {
           target.hidden = true;
