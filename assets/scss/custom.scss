@@ -1053,25 +1053,3 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
     display: block;
   }
 }
-
-/* Center and bold the Publications archive page title only. */
-#publications .article-header,
-#publications .page-header {
-  text-align: center !important;
-}
-
-#publications .article-header h1,
-#publications .page-header h1 {
-  width: 100%;
-  text-align: center !important;
-  font-weight: 700 !important;
-}
-
-
-/* Publications archive: target the actual page heading regardless of theme wrapper classes. */
-#publications h1 {
-  display: block;
-  width: 100%;
-  text-align: center !important;
-  font-weight: 700 !important;
-}
