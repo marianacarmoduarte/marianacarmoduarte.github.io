@@ -944,7 +944,12 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
 }
 
 @media (max-width: 767.98px) {
-  #research .research-topic-publications-disclosure {
+  /* Show the Publications disclosure only for the currently selected topic. */
+  #research .research-line-card .research-topic-publications-disclosure {
+    display: none;
+  }
+
+  #research .research-line-card:has(.research-topic-button[aria-pressed="true"]) .research-topic-publications-disclosure {
     display: block;
     margin-top: 0.8rem;
     padding-top: 0.65rem;
