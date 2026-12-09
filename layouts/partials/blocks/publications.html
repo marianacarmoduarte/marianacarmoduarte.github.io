@@ -69,3 +69,34 @@
     </div>
   {{ end }}
 </div>
+
+
+<style>
+/* Publication filter controls: explicit page-level black-and-white states. */
+#publications nav[aria-label="Publication types"] a[data-research-tab],
+#publications nav[aria-label="Publication types"] a[data-research-tab]:link,
+#publications nav[aria-label="Publication types"] a[data-research-tab]:visited {
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+  background: #fff !important;
+  background-color: #fff !important;
+  border: 1px solid #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+#publications nav[aria-label="Publication types"] a[data-research-tab]:hover,
+#publications nav[aria-label="Publication types"] a[data-research-tab]:focus,
+#publications nav[aria-label="Publication types"] a[data-research-tab]:focus-visible,
+#publications nav[aria-label="Publication types"] a[data-research-tab]:active,
+#publications nav[aria-label="Publication types"] a[data-research-tab].active,
+#publications nav[aria-label="Publication types"] a[data-research-tab].active:hover,
+#publications nav[aria-label="Publication types"] a[data-research-tab].active:focus-visible {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  background: #000 !important;
+  background-color: #000 !important;
+  border: 1px solid #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+</style>
