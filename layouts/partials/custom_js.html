@@ -80,7 +80,7 @@
     function syncMobileResearchCards() {
       const isMobile = window.matchMedia("(max-width: 767.98px)").matches;
       researchCards.forEach((card, index) => {
-        card.classList.toggle("mobile-expanded", !isMobile || index === 0);
+        card.classList.toggle("mobile-expanded", isMobile && index === 0);
       });
     }
     syncMobileResearchCards();
