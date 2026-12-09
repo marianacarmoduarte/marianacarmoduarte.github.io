@@ -72,10 +72,22 @@
 
 
 <style>
-/* Uniform solid-black publication filters; remove inherited blue and outlined typography. */
+/* Publication filters match the Abstract / Cite / Code button treatment:
+   inactive buttons are white with black text and border; active/hover are black with white text. */
 #publications .research-subsection-nav a[data-research-tab],
 #publications .research-subsection-nav a[data-research-tab]:link,
-#publications .research-subsection-nav a[data-research-tab]:visited,
+#publications .research-subsection-nav a[data-research-tab]:visited {
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  background: #fff !important;
+  background-color: #fff !important;
+  border: 1px solid #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
 #publications .research-subsection-nav a[data-research-tab]:hover,
 #publications .research-subsection-nav a[data-research-tab]:focus,
 #publications .research-subsection-nav a[data-research-tab]:focus-visible,
@@ -93,15 +105,22 @@
   border: 1px solid #000 !important;
   border-color: #000 !important;
   box-shadow: none !important;
-  outline: none !important;
   text-decoration: none !important;
 }
 #publications .research-subsection-nav a[data-research-tab] *,
 #publications .research-subsection-nav a[data-research-tab]::before,
 #publications .research-subsection-nav a[data-research-tab]::after {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
   -webkit-text-stroke: 0 !important;
   text-shadow: none !important;
+}
+#publications .research-subsection-nav a[data-research-tab]:not(.active) * {
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+}
+#publications .research-subsection-nav a[data-research-tab].active *,
+#publications .research-subsection-nav a[data-research-tab]:hover *,
+#publications .research-subsection-nav a[data-research-tab]:focus-visible * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
 }
 </style>
