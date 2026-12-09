@@ -706,3 +706,20 @@ input[type="reset"]:hover,
 .research-topic-button[aria-pressed="true"] {
   color: #000 !important;
 }
+
+
+/* Keep co-author names as working hyperlinks with a black dotted underline. */
+.li-cite-author a,
+.li-cite-author a:visited,
+.li-cite-author a:hover,
+.li-cite-author a:focus-visible,
+.author-external-link,
+.author-external-link:visited,
+.author-external-link:hover,
+.author-external-link:focus-visible {
+  color: #000 !important;
+  text-decoration-line: underline !important;
+  text-decoration-style: dotted !important;
+  text-decoration-color: #000 !important;
+  text-underline-offset: 0.15em;
+}
