@@ -512,3 +512,48 @@ input[type="reset"]:hover,
   border-color: #000 !important;
   box-shadow: none !important;
 }
+
+
+
+/* Final override: publication filter buttons must remain strictly black and white. */
+#publications nav.research-subsection-nav > a.btn[data-research-tab],
+#publications nav.research-subsection-nav > a.btn[data-research-tab]:link,
+#publications nav.research-subsection-nav > a.btn[data-research-tab]:visited {
+  --bs-btn-color: #000 !important;
+  --bs-btn-bg: #fff !important;
+  --bs-btn-border-color: #000 !important;
+  --bs-btn-hover-color: #fff !important;
+  --bs-btn-hover-bg: #000 !important;
+  --bs-btn-hover-border-color: #000 !important;
+  --bs-btn-active-color: #fff !important;
+  --bs-btn-active-bg: #000 !important;
+  --bs-btn-active-border-color: #000 !important;
+  --bs-btn-focus-shadow-rgb: 0, 0, 0 !important;
+  color: #000 !important;
+  background: #fff !important;
+  background-color: #fff !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+
+#publications nav.research-subsection-nav > a.btn[data-research-tab]:hover,
+#publications nav.research-subsection-nav > a.btn[data-research-tab]:focus,
+#publications nav.research-subsection-nav > a.btn[data-research-tab]:focus-visible,
+#publications nav.research-subsection-nav > a.btn[data-research-tab]:active,
+#publications nav.research-subsection-nav > a.btn[data-research-tab].active,
+#publications nav.research-subsection-nav > a.btn[data-research-tab].active:hover,
+#publications nav.research-subsection-nav > a.btn[data-research-tab].active:focus,
+#publications nav.research-subsection-nav > a.btn[data-research-tab].active:focus-visible {
+  --bs-btn-color: #fff !important;
+  --bs-btn-bg: #000 !important;
+  --bs-btn-border-color: #000 !important;
+  --bs-btn-hover-color: #fff !important;
+  --bs-btn-hover-bg: #000 !important;
+  --bs-btn-hover-border-color: #000 !important;
+  color: #fff !important;
+  background: #000 !important;
+  background-color: #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+  outline-color: #000 !important;
+}
