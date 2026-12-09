@@ -23,10 +23,10 @@
 
 <div class="col-12 col-lg-8">
   <nav class="research-subsection-nav" aria-label="Publication types">
-    <a class="btn btn-outline-primary active" href="#publications" data-research-tab="all" aria-controls="research-panel-articles research-panel-book-chapters research-panel-working-papers" aria-pressed="true">All</a>
-    <a class="btn btn-outline-primary" href="#publications" data-research-tab="articles" aria-controls="research-panel-articles" aria-pressed="false">Articles</a>
-    <a class="btn btn-outline-primary" href="#publications" data-research-tab="book-chapters" aria-controls="research-panel-book-chapters" aria-pressed="false">Book Chapters</a>
-    <a class="btn btn-outline-primary" href="#publications" data-research-tab="working-papers" aria-controls="research-panel-working-papers" aria-pressed="false">Working Papers</a>
+    <a class="btn publication-filter-button active" href="#publications" data-research-tab="all" aria-controls="research-panel-articles research-panel-book-chapters research-panel-working-papers" aria-pressed="true">All</a>
+    <a class="btn publication-filter-button" href="#publications" data-research-tab="articles" aria-controls="research-panel-articles" aria-pressed="false">Articles</a>
+    <a class="btn publication-filter-button" href="#publications" data-research-tab="book-chapters" aria-controls="research-panel-book-chapters" aria-pressed="false">Book Chapters</a>
+    <a class="btn publication-filter-button" href="#publications" data-research-tab="working-papers" aria-controls="research-panel-working-papers" aria-pressed="false">Working Papers</a>
   </nav>
 
   {{ if $article_archive }}
@@ -71,104 +71,40 @@
 </div>
 
 
+
 <style>
-/* Publication filters: white buttons normally; black fill with white text on hover/selection. */
-.research-subsection-nav a[data-research-tab],
-.research-subsection-nav a[data-research-tab]:link,
-.research-subsection-nav a[data-research-tab]:visited {
+/* Single source of truth for the publication filter buttons. */
+html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab] {
+  --bs-btn-color: #000;
+  --bs-btn-bg: #fff;
+  --bs-btn-border-color: #000;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #000;
+  --bs-btn-hover-border-color: #000;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #000;
+  --bs-btn-active-border-color: #000;
   color: #000 !important;
   -webkit-text-fill-color: #000 !important;
   background: #fff !important;
-  background-color: #fff !important;
   border: 1px solid #000 !important;
-  border-color: #000 !important;
   box-shadow: none !important;
   text-shadow: none !important;
-  -webkit-text-stroke: 0 !important;
 }
-.research-subsection-nav a[data-research-tab]:hover,
-.research-subsection-nav a[data-research-tab]:focus,
-.research-subsection-nav a[data-research-tab]:focus-visible,
-.research-subsection-nav a[data-research-tab]:active,
-.research-subsection-nav a[data-research-tab].active {
+html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab]:hover,
+html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab]:focus,
+html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab]:focus-visible,
+html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab]:active,
+html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab].active,
+html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab].active:hover {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #000;
+  --bs-btn-border-color: #000;
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
   background: #000 !important;
-  background-color: #000 !important;
-  border: 1px solid #000 !important;
-  border-color: #000 !important;
-  box-shadow: none !important;
-  text-shadow: none !important;
-  -webkit-text-stroke: 0 !important;
-}
-.research-subsection-nav a[data-research-tab] *,
-.research-subsection-nav a[data-research-tab]::before,
-.research-subsection-nav a[data-research-tab]::after {
-  text-shadow: none !important;
-  -webkit-text-stroke: 0 !important;
-}
-.research-subsection-nav a[data-research-tab]:hover *,
-.research-subsection-nav a[data-research-tab]:focus-visible *,
-.research-subsection-nav a[data-research-tab].active * {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-}
-</style>
-
-
-<style>
-/* Exact requested behavior for the four publication filters. */
-nav.research-subsection-nav > a.btn[data-research-tab]:not(.active) {
-  color: #000 !important;
-  -webkit-text-fill-color: #000 !important;
-  -webkit-text-stroke: 0 !important;
-  text-shadow: none !important;
-  background-color: #fff !important;
-  background-image: none !important;
   border: 1px solid #000 !important;
   box-shadow: none !important;
-}
-nav.research-subsection-nav > a.btn[data-research-tab]:not(.active):hover,
-nav.research-subsection-nav > a.btn[data-research-tab]:not(.active):focus,
-nav.research-subsection-nav > a.btn[data-research-tab]:not(.active):focus-visible,
-nav.research-subsection-nav > a.btn[data-research-tab]:not(.active):active,
-nav.research-subsection-nav > a.btn[data-research-tab].active,
-nav.research-subsection-nav > a.btn[data-research-tab].active:hover,
-nav.research-subsection-nav > a.btn[data-research-tab].active:focus,
-nav.research-subsection-nav > a.btn[data-research-tab].active:focus-visible {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  -webkit-text-stroke: 0 !important;
   text-shadow: none !important;
-  background-color: #000 !important;
-  background-image: none !important;
-  border: 1px solid #000 !important;
-  box-shadow: none !important;
-}
-</style>
-
-
-<style>
-/* Final page-level coral styling for the publication type filters. */
-nav.research-subsection-nav > a[data-research-tab],
-nav.research-subsection-nav > a[data-research-tab]:link,
-nav.research-subsection-nav > a[data-research-tab]:visited {
-  color: #c44755 !important;
-  -webkit-text-fill-color: #c44755 !important;
-  background: #fff !important;
-  border: 1px solid #c44755 !important;
-  box-shadow: none !important;
-}
-nav.research-subsection-nav > a[data-research-tab]:hover,
-nav.research-subsection-nav > a[data-research-tab]:focus,
-nav.research-subsection-nav > a[data-research-tab]:focus-visible,
-nav.research-subsection-nav > a[data-research-tab]:active,
-nav.research-subsection-nav > a[data-research-tab].active,
-nav.research-subsection-nav > a[data-research-tab].active:hover {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  background: #c44755 !important;
-  border: 1px solid #c44755 !important;
-  box-shadow: none !important;
 }
 </style>
