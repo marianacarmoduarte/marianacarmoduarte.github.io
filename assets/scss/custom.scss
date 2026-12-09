@@ -1009,8 +1009,13 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
   }
 
   #research .research-line-card:not(.mobile-expanded) .research-topic-description,
-  #research .research-line-card:not(.mobile-expanded) .research-topic-publications-disclosure {
+  #research .research-line-card:not(.mobile-expanded) .research-topic-publications-disclosure,
+  #research .research-line-card:not(.mobile-expanded) .research-topic-publications-mobile {
     display: none !important;
+  }
+
+  #research .research-topic-publications-mobile {
+    margin-top: 0.9rem;
   }
 }
 
