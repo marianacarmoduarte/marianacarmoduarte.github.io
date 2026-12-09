@@ -34,26 +34,14 @@
         <article class="research-line-card research-line-eu">
           <a class="research-topic-button" href="#research" data-research-topic="eu" aria-pressed="false">European Union</a>
           <p class="research-topic-description">The role of party competition, political information, framing, and individual predispositions in shaping citizens’ attitudes toward the European Union.</p>
-          <details class="research-topic-publications-disclosure">
-            <summary>Publications</summary>
-            <div class="research-topic-publications" data-topic-publications="eu"></div>
-          </details>
         </article>
         <article class="research-line-card research-line-immigration">
           <a class="research-topic-button" href="#research" data-research-topic="immigration" aria-pressed="false">Immigration</a>
           <p class="research-topic-description">The influence of political parties, the media, and communication campaigns on public concern about immigration and attitudes toward immigrants.</p>
-          <details class="research-topic-publications-disclosure">
-            <summary>Publications</summary>
-            <div class="research-topic-publications" data-topic-publications="immigration"></div>
-          </details>
         </article>
         <article class="research-line-card research-line-democracy">
           <a class="research-topic-button" href="#research" data-research-topic="democracy" aria-pressed="false">Deliberative Democracy</a>
           <p class="research-topic-description">Patterns of participation and representation in deliberative democratic processes, and their implications for citizens’ political efficacy, institutional trust, and democratic attitudes.</p>
-          <details class="research-topic-publications-disclosure">
-            <summary>Publications</summary>
-            <div class="research-topic-publications" data-topic-publications="democracy"></div>
-          </details>
         </article>
       </div>
     </div>
@@ -62,6 +50,17 @@
         {{ $topicTags := index $research_topics $item.Title | default "" }}
         <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
       {{ end }}
+    </div>
+  </div>
+  <div class="col-12 col-lg-8">
+    <div class="research-topic-publications" data-topic-publications="eu" hidden>
+      <h3>Related work</h3>
+    </div>
+    <div class="research-topic-publications" data-topic-publications="immigration" hidden>
+      <h3>Related work</h3>
+    </div>
+    <div class="research-topic-publications" data-topic-publications="democracy" hidden>
+      <h3>Related work</h3>
     </div>
   </div>
 </div>
