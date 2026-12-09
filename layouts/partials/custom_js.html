@@ -27,26 +27,29 @@
     function renderResearchPublicationsForViewport() {
       const researchRoot = document.querySelector("#research");
       if (!researchRoot || !researchPublicationList) return;
-      const isMobile = window.matchMedia("(max-width: 767.98px)").matches;
       const selectedTopic = researchRoot.dataset.selectedTopic || "eu";
 
-      // Restore the original chronological list before deciding where items belong.
+      // Restore the chronological source list, then place matching publications
+      // inside the selected research line on every screen size.
       researchItems.forEach(item => {
         if (item.__researchHome && item.__researchHome.parentNode) {
           item.__researchHome.parentNode.insertBefore(item, item.__researchHome.nextSibling);
         }
       });
 
-      if (!isMobile) return;
+      const targets = researchRoot.querySelectorAll(".research-topic-publications");
+      targets.forEach(target => {
+        target.hidden = target.getAttribute("data-topic-publications") !== selectedTopic;
+      });
 
       const target = researchRoot.querySelector(
         '.research-topic-publications[data-topic-publications="' + selectedTopic + '"]'
       );
       if (!target) return;
 
-      researchItems.forEach(item => {
-        if (!item.hidden) target.appendChild(item);
-      });
+      const matchingItems = researchItems.filter(item => !item.hidden);
+      matchingItems.forEach(item => target.appendChild(item));
+      target.hidden = matchingItems.length === 0;
     }
 
     // Topic filters always start unselected on a fresh page load or refresh.
