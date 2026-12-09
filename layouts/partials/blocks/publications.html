@@ -33,12 +33,11 @@
     {{ $articles := $query | intersect $article_archive.Pages }}
     {{ $articles = sort $articles "Date" "desc" }}
     {{ if gt (len $articles) 0 }}
-      <div id="research-panel-articles" class="publication-group publication-articles" data-research-panel="articles" style="counter-reset: publication-number {{ add (len $articles) 1 }};">
+      <div id="research-panel-articles" class="publication-group publication-articles" data-research-panel="articles">
         <h2 id="articles" class="publication-subheading mt-4">Articles</h2>
         {{ range $index, $item := $articles }}
-          {{ $publicationNumber := sub (len $articles) $index }}
           {{ $topicTags := index $research_topics $item.Title | default "" }}
-          <div class="research-publication-item" data-research-topics="{{ $topicTags }}" data-publication-number="{{ $publicationNumber }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
+          <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
         {{ end }}
       </div>
     {{ end }}
@@ -48,12 +47,11 @@
     {{ $chapters := $query | intersect $chapter_archive.Pages }}
     {{ $chapters = sort $chapters "Date" "desc" }}
     {{ if gt (len $chapters) 0 }}
-      <div id="research-panel-book-chapters" class="publication-group" data-research-panel="book-chapters" style="counter-reset: publication-number {{ add (len $chapters) 1 }};">
+      <div id="research-panel-book-chapters" class="publication-group" data-research-panel="book-chapters">
         <h2 id="book-chapters" class="publication-subheading mt-4">Book Chapters</h2>
         {{ range $index, $item := $chapters }}
-          {{ $publicationNumber := sub (len $chapters) $index }}
           {{ $topicTags := index $research_topics $item.Title | default "" }}
-          <div class="research-publication-item" data-research-topics="{{ $topicTags }}" data-publication-number="{{ $publicationNumber }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
+          <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
         {{ end }}
       </div>
     {{ end }}
@@ -62,12 +60,11 @@
   {{ $working_papers := where site.RegularPages "Section" "wpapers" }}
   {{ $working_papers = sort $working_papers "Date" "desc" }}
   {{ if gt (len $working_papers) 0 }}
-    <div id="research-panel-working-papers" class="publication-group" data-research-panel="working-papers" style="counter-reset: publication-number {{ add (len $working_papers) 1 }};">
+    <div id="research-panel-working-papers" class="publication-group" data-research-panel="working-papers">
       <h2 id="working-papers" class="publication-subheading mt-4">Working Papers</h2>
       {{ range $index, $item := $working_papers }}
-          {{ $publicationNumber := sub (len $working_papers) $index }}
         {{ $topicTags := index $research_topics $item.Title | default "" }}
-        <div class="research-publication-item" data-research-topics="{{ $topicTags }}" data-publication-number="{{ $publicationNumber }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
+        <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
       {{ end }}
     </div>
   {{ end }}
@@ -76,34 +73,6 @@
 
 
 <style>
-/* Number each publication in the Publications section only.
-   Use a two-column grid so the number and citation occupy the same row.
-   The source list remains newest-first; its stored number runs newest-to-oldest,
-   making the oldest entry at the bottom number 1. */
-#publications .publication-group .research-publication-item {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  column-gap: 0.45rem;
-  align-items: start;
-}
-
-#publications .publication-group .research-publication-item::before {
-  content: attr(data-publication-number) ".";
-  grid-column: 1;
-  grid-row: 1;
-  font-weight: 600;
-}
-
-#publications .publication-group .research-publication-item > .pub-list-item {
-  grid-column: 2;
-  grid-row: 1;
-  min-width: 0;
-}
-
-/* Remove the file icon in the Publications section only. */
-#publications .publication-group .research-publication-item .pub-icon {
-  display: none !important;
-}
 /* Publication filters: white when inactive, solid coral when selected or hovered. */
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab] {
   color: #c44755 !important;
