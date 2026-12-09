@@ -295,6 +295,12 @@
       if (!link) return;
       const id = link.getAttribute("href").replace(/^.*#/, "");
       if (!sectionIds.includes(id)) return;
+
+      // Only intercept section navigation when that section exists on this page.
+      // On /publication/, navbar links point back to homepage sections; let the
+      // browser follow those links instead of preventing navigation.
+      if (!document.getElementById(id)) return;
+
       event.preventDefault();
       showSection(id, true);
 
