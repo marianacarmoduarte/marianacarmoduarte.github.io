@@ -1005,3 +1005,23 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
     display: block;
   }
 }
+
+
+/* Number items oldest-to-newest on the dedicated Publications archive.
+   The counter belongs to the archive list, so filtering retains each item's
+   chronological number and the icon is removed only from this archive. */
+#container-publications {
+  counter-reset: publication-number;
+}
+
+#container-publications .pub-list-item::before {
+  counter-increment: publication-number;
+  content: counter(publication-number) ".";
+  display: inline;
+  margin-right: 0.45rem;
+  font-weight: 600;
+}
+
+#container-publications .pub-list-item .pub-icon {
+  display: none !important;
+}
