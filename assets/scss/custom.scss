@@ -498,8 +498,14 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   box-shadow: 0 0.25rem 0.9rem rgba(35, 35, 35, 0.08);
 }
 
+#research > .row > .col-12:has(> .research-topic-publications) {
+  width: 100%;
+}
+
 #research .research-topic-publications {
-  margin-top: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 1.25rem;
   padding: 1rem 1.05rem 0.35rem;
   border: 1px solid rgba(196, 71, 85, 0.28);
   border-radius: 0.3rem;
@@ -508,6 +514,10 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 #research .research-topic-publications[hidden] {
   display: none !important;
+}
+
+#research .research-topic-publications:not([hidden]) {
+  display: block;
 }
 
 #research .research-topic-publications h3 {
