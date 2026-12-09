@@ -76,20 +76,28 @@
 
 
 <style>
-/* Number publications independently within each category: newest at top, oldest at bottom (number 1).
-   Scope numbering to the Publications section so it disappears when entries
-   are moved into the Research topic disclosures on mobile. */
-#publications .publication-group {
+/* Number each publication in the Publications section only.
+   Use a two-column grid so the number and citation occupy the same row.
+   The source list remains newest-first; its stored number runs newest-to-oldest,
+   making the oldest entry at the bottom number 1. */
+#publications .publication-group .research-publication-item {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 0.45rem;
+  align-items: start;
 }
 
-/* Put the number inside the citation row, immediately before the authors.
-   The outer wrapper is block-level, so numbering it would force a line break. */
-#publications .publication-group .research-publication-item .pub-list-item::before {
-  counter-increment: publication-number -1;
-  content: counter(publication-number) ".";
-  display: inline;
-  margin-right: 0.45rem;
+#publications .publication-group .research-publication-item::before {
+  content: attr(data-publication-number) ".";
+  grid-column: 1;
+  grid-row: 1;
   font-weight: 600;
+}
+
+#publications .publication-group .research-publication-item > .pub-list-item {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
 }
 
 /* Remove the file icon in the Publications section only. */
