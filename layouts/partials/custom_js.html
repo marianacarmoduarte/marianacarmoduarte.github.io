@@ -264,6 +264,22 @@
 
     // Delegation ensures menu clicks work even if the mobile menu is re-rendered.
     document.addEventListener("click", function (event) {
+      // Mobile-only disclosure for the Related work list within each Research card.
+      const relatedWorkToggle = event.target.closest("#research .research-related-work-toggle");
+      if (relatedWorkToggle && window.matchMedia("(max-width: 767.98px)").matches) {
+        const wrapper = relatedWorkToggle.closest(".research-topic-publications-mobile");
+        const content = wrapper && wrapper.querySelector("[data-mobile-topic-publications]");
+        if (content) {
+          const expanded = relatedWorkToggle.getAttribute("aria-expanded") !== "true";
+          relatedWorkToggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+          content.hidden = !expanded;
+          const indicator = relatedWorkToggle.querySelector("span");
+          if (indicator) indicator.textContent = expanded ? "−" : "+";
+        }
+        event.preventDefault();
+        event.stopPropagation();
+        return;
+      }
       // Research-area and publication-type controls filter the publication list in place.
       // On desktop, the whole research card selects its topic. On mobile,
       // keep selection tied to the title so the Publications disclosure remains
