@@ -242,7 +242,11 @@
           : null);
       const subsectionLink = event.target.closest("#research .research-subsection-nav [data-research-tab], #publications .research-subsection-nav [data-research-tab]");
       if (topicLink || subsectionLink) {
-        event.preventDefault();
+        // Native details summaries control whether a research line is expanded.
+        // Keep their default toggle behavior while still updating the topic filter.
+        if (!topicLink || !topicLink.closest(".research-line-disclosure > summary")) {
+          event.preventDefault();
+        }
         const publicationRoot = topicLink ? document.querySelector("#research") : subsectionLink.closest("#research, #publications");
         if (!publicationRoot) return;
         if (typeof publicationRoot.dataset.selectedTopic === "undefined") publicationRoot.dataset.selectedTopic = "";
