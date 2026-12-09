@@ -5,16 +5,16 @@
 
 main:
   - name: Research
-    url: '#research'
+    url: '/#research'
     weight: 30
   - name: Publications
     url: '/publication/'
     weight: 40
   - name: Data
-    url: '#data'
+    url: '/#data'
     weight: 50
   - name: Contact
-    url: '#contact'
+    url: '/#contact'
     weight: 60
   - name: CV
     url: uploads/resume.pdf
