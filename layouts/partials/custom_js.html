@@ -27,27 +27,51 @@
     function renderResearchPublicationsForViewport() {
       const researchRoot = document.querySelector("#research");
       if (!researchRoot || !researchPublicationList) return;
+      const isMobile = window.matchMedia("(max-width: 767.98px)").matches;
       const selectedTopic = researchRoot.dataset.selectedTopic || "eu";
 
-      // Restore the chronological source list, then place matching publications
-      // in the full-width panel below all three research cards.
+      // Return every publication to its chronological source before redistributing it.
       researchItems.forEach(item => {
         if (item.__researchHome && item.__researchHome.parentNode) {
           item.__researchHome.parentNode.insertBefore(item, item.__researchHome.nextSibling);
         }
       });
 
-      const targets = researchRoot.querySelectorAll(".research-topic-publications");
+      if (isMobile) {
+        // On mobile, each research card contains its own expanded Related work list.
+        researchRoot.querySelectorAll("[data-mobile-topic-publications]").forEach(target => {
+          const topic = target.getAttribute("data-mobile-topic-publications");
+          const matchingItems = researchItems.filter(item =>
+            (item.getAttribute("data-research-topics") || "").split(",").filter(Boolean).includes(topic)
+          );
+          matchingItems.forEach(item => {
+            item.hidden = false;
+            target.appendChild(item);
+          });
+          target.hidden = matchingItems.length === 0;
+        });
+        researchRoot.querySelectorAll("[data-topic-publications]").forEach(target => {
+          target.hidden = true;
+        });
+        return;
+      }
+
+      // Desktop keeps the original single Related work panel beneath the cards.
+      const mobileTargets = researchRoot.querySelectorAll("[data-mobile-topic-publications]");
+      mobileTargets.forEach(target => { target.hidden = true; });
+      const targets = researchRoot.querySelectorAll("[data-topic-publications]");
       targets.forEach(target => {
         target.hidden = target.getAttribute("data-topic-publications") !== selectedTopic;
       });
-
       const target = researchRoot.querySelector(
         '.research-topic-publications[data-topic-publications="' + selectedTopic + '"]'
       );
       if (!target) return;
-
-      const matchingItems = researchItems.filter(item => !item.hidden);
+      const matchingItems = researchItems.filter(item => {
+        const tags = (item.getAttribute("data-research-topics") || "").split(",").filter(Boolean);
+        item.hidden = !tags.includes(selectedTopic);
+        return !item.hidden;
+      });
       matchingItems.forEach(item => target.appendChild(item));
       target.hidden = matchingItems.length === 0;
     }
