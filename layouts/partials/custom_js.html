@@ -12,6 +12,43 @@
 
     if (!sections.length) return;
 
+    // On mobile, place the selected topic's publications directly beneath its description.
+    const researchPublicationList = document.querySelector("#research .research-publications");
+    const researchItems = researchPublicationList
+      ? Array.from(researchPublicationList.querySelectorAll(".research-publication-item"))
+      : [];
+    researchItems.forEach(item => {
+      if (!item.__researchHome) {
+        item.__researchHome = document.createComment(" research publication home ");
+        item.parentNode.insertBefore(item.__researchHome, item);
+      }
+    });
+
+    function renderResearchPublicationsForViewport() {
+      const researchRoot = document.querySelector("#research");
+      if (!researchRoot || !researchPublicationList) return;
+      const isMobile = window.matchMedia("(max-width: 767.98px)").matches;
+      const selectedTopic = researchRoot.dataset.selectedTopic || "eu";
+
+      // Restore the original chronological list before deciding where items belong.
+      researchItems.forEach(item => {
+        if (item.__researchHome && item.__researchHome.parentNode) {
+          item.__researchHome.parentNode.insertBefore(item, item.__researchHome.nextSibling);
+        }
+      });
+
+      if (!isMobile) return;
+
+      const target = researchRoot.querySelector(
+        '.research-topic-publications[data-topic-publications="' + selectedTopic + '"]'
+      );
+      if (!target) return;
+
+      researchItems.forEach(item => {
+        if (!item.hidden) target.appendChild(item);
+      });
+    }
+
     // Topic filters always start unselected on a fresh page load or refresh.
     function resetResearchTopicFilters() {
       const publicationRoot = document.querySelector("#research");
@@ -31,8 +68,11 @@
         const hasVisible = Array.from(panel.querySelectorAll(".research-publication-item")).some(item => !item.hidden);
         panel.hidden = !hasVisible;
       });
+      renderResearchPublicationsForViewport();
     }
     resetResearchTopicFilters();
+
+    window.addEventListener("resize", renderResearchPublicationsForViewport);
 
     const navLinks = Array.from(document.querySelectorAll("#navbar-main a[href]"))
       .filter(link => sectionIds.includes(link.getAttribute("href").replace(/^.*#/, "")));
@@ -237,6 +277,7 @@
           const visibleCount = Array.from(panel.querySelectorAll(".research-publication-item")).filter(item => !item.hidden).length;
           panel.hidden = !typeMatches || visibleCount === 0;
         });
+        if (topicLink) renderResearchPublicationsForViewport();
         return;
       }
 
