@@ -73,23 +73,15 @@
 
 
 <style>
-/* Single source of truth for the publication filter buttons. */
+/* Publication filters: white when inactive, light coral when selected or hovered. */
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab] {
-  --bs-btn-color: #000;
-  --bs-btn-bg: #fff;
-  --bs-btn-border-color: #000;
-  --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #000;
-  --bs-btn-hover-border-color: #000;
-  --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #000;
-  --bs-btn-active-border-color: #000;
-  color: #000 !important;
-  -webkit-text-fill-color: #000 !important;
+  color: #c44755 !important;
+  -webkit-text-fill-color: #c44755 !important;
   background: #fff !important;
-  border: 1px solid #000 !important;
+  border: 1px solid rgba(196, 71, 85, 0.55) !important;
   box-shadow: none !important;
   text-shadow: none !important;
+  transition: background-color 160ms ease, border-color 160ms ease;
 }
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab]:hover,
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab]:focus,
@@ -97,13 +89,10 @@ html body nav.research-subsection-nav > a.publication-filter-button[data-researc
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab]:active,
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab].active,
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab].active:hover {
-  --bs-btn-color: #fff;
-  --bs-btn-bg: #000;
-  --bs-btn-border-color: #000;
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  background: #000 !important;
-  border: 1px solid #000 !important;
+  color: #c44755 !important;
+  -webkit-text-fill-color: #c44755 !important;
+  background: #f7dfe3 !important;
+  border: 1px solid rgba(196, 71, 85, 0.55) !important;
   box-shadow: none !important;
   text-shadow: none !important;
 }
