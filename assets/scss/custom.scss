@@ -901,3 +901,41 @@ html body .research-subsection-nav > a[data-research-tab].active * {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+
+
+/* Publication filters restored to the site's coral accent. */
+html body .research-subsection-nav > a[data-research-tab],
+html body .research-subsection-nav > a[data-research-tab]:link,
+html body .research-subsection-nav > a[data-research-tab]:visited {
+  color: #c44755 !important;
+  -webkit-text-fill-color: #c44755 !important;
+  background: #fff !important;
+  background-color: #fff !important;
+  background-image: none !important;
+  border: 1px solid #c44755 !important;
+  border-color: #c44755 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html body .research-subsection-nav > a[data-research-tab]:hover,
+html body .research-subsection-nav > a[data-research-tab]:focus,
+html body .research-subsection-nav > a[data-research-tab]:focus-visible,
+html body .research-subsection-nav > a[data-research-tab]:active,
+html body .research-subsection-nav > a[data-research-tab].active,
+html body .research-subsection-nav > a[data-research-tab].active:hover,
+html body .research-subsection-nav > a[data-research-tab].active:focus {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  background: #c44755 !important;
+  background-color: #c44755 !important;
+  background-image: none !important;
+  border: 1px solid #c44755 !important;
+  border-color: #c44755 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html body .research-subsection-nav > a[data-research-tab]:hover *,
+html body .research-subsection-nav > a[data-research-tab].active * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
