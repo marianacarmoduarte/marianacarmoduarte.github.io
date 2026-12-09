@@ -83,9 +83,14 @@
 #publications .publication-group .research-publication-item::before {
   counter-increment: publication-number;
   content: counter(publication-number) ".";
-  display: block;
-  margin-bottom: 0.3rem;
+  display: inline;
+  margin-right: 0.45rem;
   font-weight: 600;
+}
+
+/* Remove the file icon in the Publications section only. */
+#publications .research-publication-item .pub-icon {
+  display: none;
 }
 /* Publication filters: white when inactive, solid coral when selected or hovered. */
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab] {
