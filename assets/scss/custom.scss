@@ -761,7 +761,6 @@ input[type="reset"]:hover,
 }
 
 
-
 /* Final override: publication filter buttons must remain strictly black and white. */
 #publications nav.research-subsection-nav > a.btn[data-research-tab],
 #publications nav.research-subsection-nav > a.btn[data-research-tab]:link,
@@ -938,4 +937,15 @@ html body .research-subsection-nav > a[data-research-tab]:hover *,
 html body .research-subsection-nav > a[data-research-tab].active * {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
+}
+
+
+/* Lightly tint the selected Research line's card. */
+#research .research-line-card {
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+#research .research-line-card:has(.research-topic-button[aria-pressed="true"]) {
+  background-color: rgba(196, 71, 85, 0.055);
+  border-color: rgba(196, 71, 85, 0.38);
 }
