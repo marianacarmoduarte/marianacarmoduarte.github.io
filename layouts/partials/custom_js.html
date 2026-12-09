@@ -80,6 +80,7 @@
       }
       .home-section[hidden] { display: none !important; }
       #navbar-main .nav-link.active { font-weight: 700; }
+      #research .research-line-card { cursor: pointer; }
 
       /* Reduce the space above the About content on mobile and tablet. */
       @media (max-width: 991.98px) {
@@ -186,7 +187,9 @@
     // Delegation ensures menu clicks work even if the mobile menu is re-rendered.
     document.addEventListener("click", function (event) {
       // Research-area and publication-type controls filter the publication list in place.
-      const topicLink = event.target.closest("#research [data-research-topic]");
+      const topicCard = event.target.closest("#research .research-line-card");
+      const topicLink = event.target.closest("#research [data-research-topic]") ||
+        (topicCard && topicCard.querySelector("[data-research-topic]"));
       const subsectionLink = event.target.closest("#research .research-subsection-nav [data-research-tab], #publications .research-subsection-nav [data-research-tab]");
       if (topicLink || subsectionLink) {
         event.preventDefault();
