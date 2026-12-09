@@ -72,24 +72,36 @@
 
 
 <style>
-/* Publication type filters: solid black buttons with white lettering in every state. */
-#publications nav[aria-label="Publication types"] a[data-research-tab],
-#publications nav[aria-label="Publication types"] a[data-research-tab]:link,
-#publications nav[aria-label="Publication types"] a[data-research-tab]:visited,
-#publications nav[aria-label="Publication types"] a[data-research-tab]:hover,
-#publications nav[aria-label="Publication types"] a[data-research-tab]:focus,
-#publications nav[aria-label="Publication types"] a[data-research-tab]:focus-visible,
-#publications nav[aria-label="Publication types"] a[data-research-tab]:active,
-#publications nav[aria-label="Publication types"] a[data-research-tab].active,
-#publications nav[aria-label="Publication types"] a[data-research-tab].active:hover,
-#publications nav[aria-label="Publication types"] a[data-research-tab].active:focus-visible {
+/* Uniform solid-black publication filters; remove inherited blue and outlined typography. */
+#publications .research-subsection-nav a[data-research-tab],
+#publications .research-subsection-nav a[data-research-tab]:link,
+#publications .research-subsection-nav a[data-research-tab]:visited,
+#publications .research-subsection-nav a[data-research-tab]:hover,
+#publications .research-subsection-nav a[data-research-tab]:focus,
+#publications .research-subsection-nav a[data-research-tab]:focus-visible,
+#publications .research-subsection-nav a[data-research-tab]:active,
+#publications .research-subsection-nav a[data-research-tab].active,
+#publications .research-subsection-nav a[data-research-tab].active:hover,
+#publications .research-subsection-nav a[data-research-tab].active:focus,
+#publications .research-subsection-nav a[data-research-tab].active:focus-visible {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
   background: #000 !important;
   background-color: #000 !important;
   border: 1px solid #000 !important;
   border-color: #000 !important;
   box-shadow: none !important;
+  outline: none !important;
   text-decoration: none !important;
+}
+#publications .research-subsection-nav a[data-research-tab] *,
+#publications .research-subsection-nav a[data-research-tab]::before,
+#publications .research-subsection-nav a[data-research-tab]::after {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
 }
 </style>
