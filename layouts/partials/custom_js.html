@@ -75,6 +75,29 @@
     }
     resetResearchTopicFilters();
 
+    // The accordion is mobile-only. On desktop all research-line content stays
+    // expanded, preserving the previous three-card presentation.
+    const researchLineDetails = Array.from(document.querySelectorAll(
+      "#research .research-line-disclosure"
+    ));
+    const mobileResearchLayout = window.matchMedia("(max-width: 767.98px)");
+    function syncResearchLineDisclosure() {
+      researchLineDetails.forEach((details, index) => {
+        details.open = mobileResearchLayout.matches ? index === 0 : true;
+      });
+    }
+    researchLineDetails.forEach(details => {
+      details.addEventListener("toggle", () => {
+        if (!mobileResearchLayout.matches && !details.open) details.open = true;
+      });
+    });
+    syncResearchLineDisclosure();
+    if (mobileResearchLayout.addEventListener) {
+      mobileResearchLayout.addEventListener("change", syncResearchLineDisclosure);
+    } else {
+      mobileResearchLayout.addListener(syncResearchLineDisclosure);
+    }
+
     window.addEventListener("resize", renderResearchPublicationsForViewport);
 
     const navLinks = Array.from(document.querySelectorAll("#navbar-main a[href]"))
