@@ -1066,3 +1066,12 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
   text-align: center !important;
   font-weight: 700 !important;
 }
+
+
+/* Publications archive: target the actual page heading regardless of theme wrapper classes. */
+#publications h1 {
+  display: block;
+  width: 100%;
+  text-align: center !important;
+  font-weight: 700 !important;
+}
