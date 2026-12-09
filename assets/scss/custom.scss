@@ -1026,3 +1026,20 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
 #research .research-line-disclosure:not([open]) > .research-topic-publications-disclosure {
   display: none;
 }
+
+
+/* Desktop Research remains fully expanded; accordion behavior is mobile-only. */
+@media (min-width: 768px) {
+  #research .research-line-disclosure > .research-topic-button {
+    cursor: pointer;
+  }
+
+  #research .research-line-disclosure > .research-topic-button::after {
+    content: none !important;
+  }
+
+  #research .research-line-disclosure:not([open]) > .research-topic-description,
+  #research .research-line-disclosure:not([open]) > .research-topic-publications-disclosure {
+    display: block;
+  }
+}
