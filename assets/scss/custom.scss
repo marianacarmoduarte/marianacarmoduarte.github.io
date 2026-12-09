@@ -1053,3 +1053,11 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
     display: block;
   }
 }
+
+
+/* Smaller note beneath the publication filters. */
+#publications .publication-access-note {
+  margin: 0.75rem 0 1.5rem;
+  font-size: 0.85rem;
+  text-align: center;
+}
