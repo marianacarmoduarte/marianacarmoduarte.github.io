@@ -476,3 +476,22 @@ input[type="reset"]:hover,
   text-decoration-color: #000 !important;
   text-underline-offset: 0.15em;
 }
+
+
+/* Ensure the Publications All / Articles / Book Chapters / Working Papers filters
+   use the same black-and-white button styling as the rest of the site. */
+#publications .research-subsection-nav a[data-research-tab].btn,
+#publications .research-subsection-nav a[data-research-tab].btn:visited {
+  color: #000 !important;
+  background-color: #fff !important;
+  border-color: #000 !important;
+}
+
+#publications .research-subsection-nav a[data-research-tab].btn:hover,
+#publications .research-subsection-nav a[data-research-tab].btn:focus-visible,
+#publications .research-subsection-nav a[data-research-tab].btn:active,
+#publications .research-subsection-nav a[data-research-tab].btn.active {
+  color: #fff !important;
+  background-color: #000 !important;
+  border-color: #000 !important;
+}
