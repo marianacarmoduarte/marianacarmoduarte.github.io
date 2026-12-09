@@ -650,3 +650,59 @@ a:not(.btn):focus-visible {
   font-size: 1rem !important;
   font-weight: 400 !important;
 }
+
+
+/* Use a consistent black-and-white style for buttons throughout the website. */
+.btn,
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+[role="button"],
+.research-topic-button {
+  color: #000 !important;
+  border-color: #000 !important;
+}
+
+.btn,
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+[role="button"] {
+  background-color: #fff !important;
+}
+
+.btn:hover,
+.btn:focus-visible,
+.btn:active,
+.btn.active,
+button:hover,
+button:focus-visible,
+button:active,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+[role="button"]:hover,
+[role="button"]:focus-visible {
+  color: #fff !important;
+  background-color: #000 !important;
+  border-color: #000 !important;
+}
+
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus-visible,
+.btn-primary:active,
+.btn-primary.active {
+  color: #fff !important;
+  background-color: #000 !important;
+  border-color: #000 !important;
+}
+
+.research-topic-button:hover,
+.research-topic-button:focus-visible,
+.research-topic-button.active,
+.research-topic-button[aria-pressed="true"] {
+  color: #000 !important;
+}
