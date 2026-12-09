@@ -30,7 +30,7 @@
       const selectedTopic = researchRoot.dataset.selectedTopic || "eu";
 
       // Restore the chronological source list, then place matching publications
-      // inside the selected research line on every screen size.
+      // in the full-width panel below all three research cards.
       researchItems.forEach(item => {
         if (item.__researchHome && item.__researchHome.parentNode) {
           item.__researchHome.parentNode.insertBefore(item, item.__researchHome.nextSibling);
