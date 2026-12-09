@@ -739,3 +739,12 @@ html body .research-subsection-nav > a[data-research-tab].active * {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+
+
+/* Subtle highlight for the selected research line. */
+#research .research-line-card:has(.research-topic-button[aria-pressed="true"]) {
+  background-color: #fbf3f4;
+  border-color: rgba(196, 71, 85, 0.38);
+  border-top-color: #c44755;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
