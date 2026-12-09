@@ -742,3 +742,20 @@ input[type="reset"]:hover,
   background-color: #000 !important;
   border-color: #000 !important;
 }
+
+
+/* Force publication filter hover, focus, and pressed states to black (never blue or coral). */
+#publications .research-subsection-nav a.btn[data-research-tab]:hover,
+#publications .research-subsection-nav a.btn[data-research-tab]:focus,
+#publications .research-subsection-nav a.btn[data-research-tab]:focus-visible,
+#publications .research-subsection-nav a.btn[data-research-tab]:active,
+#publications .research-subsection-nav a.btn[data-research-tab].active,
+#publications .research-subsection-nav a.btn[data-research-tab].active:hover,
+#publications .research-subsection-nav a.btn[data-research-tab].active:focus,
+#publications .research-subsection-nav a.btn[data-research-tab].active:focus-visible {
+  color: #fff !important;
+  background: #000 !important;
+  background-color: #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
