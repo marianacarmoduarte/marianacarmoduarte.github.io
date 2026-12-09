@@ -31,13 +31,14 @@
 
   {{ if $article_archive }}
     {{ $articles := $query | intersect $article_archive.Pages }}
-    {{ $articles = sort $articles "Date" "asc" }}
+    {{ $articles = sort $articles "Date" "desc" }}
     {{ if gt (len $articles) 0 }}
       <div id="research-panel-articles" class="publication-group publication-articles" data-research-panel="articles">
         <h2 id="articles" class="publication-subheading mt-4">Articles</h2>
         {{ range $index, $item := $articles }}
+          {{ $publicationNumber := sub (len $articles) $index }}
           {{ $topicTags := index $research_topics $item.Title | default "" }}
-          <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
+          <div class="research-publication-item" data-research-topics="{{ $topicTags }}" data-publication-number="{{ $publicationNumber }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
         {{ end }}
       </div>
     {{ end }}
@@ -45,26 +46,28 @@
 
   {{ if $chapter_archive }}
     {{ $chapters := $query | intersect $chapter_archive.Pages }}
-    {{ $chapters = sort $chapters "Date" "asc" }}
+    {{ $chapters = sort $chapters "Date" "desc" }}
     {{ if gt (len $chapters) 0 }}
       <div id="research-panel-book-chapters" class="publication-group" data-research-panel="book-chapters">
         <h2 id="book-chapters" class="publication-subheading mt-4">Book Chapters</h2>
         {{ range $index, $item := $chapters }}
+          {{ $publicationNumber := sub (len $chapters) $index }}
           {{ $topicTags := index $research_topics $item.Title | default "" }}
-          <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
+          <div class="research-publication-item" data-research-topics="{{ $topicTags }}" data-publication-number="{{ $publicationNumber }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
         {{ end }}
       </div>
     {{ end }}
   {{ end }}
 
   {{ $working_papers := where site.RegularPages "Section" "wpapers" }}
-  {{ $working_papers = sort $working_papers "Date" "asc" }}
+  {{ $working_papers = sort $working_papers "Date" "desc" }}
   {{ if gt (len $working_papers) 0 }}
     <div id="research-panel-working-papers" class="publication-group" data-research-panel="working-papers">
       <h2 id="working-papers" class="publication-subheading mt-4">Working Papers</h2>
       {{ range $index, $item := $working_papers }}
+          {{ $publicationNumber := sub (len $working_papers) $index }}
         {{ $topicTags := index $research_topics $item.Title | default "" }}
-        <div class="research-publication-item" data-research-topics="{{ $topicTags }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
+        <div class="research-publication-item" data-research-topics="{{ $topicTags }}" data-publication-number="{{ $publicationNumber }}">{{ partial "functions/render_view" (dict "page" $.wcBlock "item" $item "view" "citation" "index" $index) }}</div>
       {{ end }}
     </div>
   {{ end }}
@@ -73,18 +76,16 @@
 
 
 <style>
-/* Number publications independently within each category, newest first.
+/* Number publications independently within each category: newest at top, oldest at bottom (number 1).
    Scope numbering to the Publications section so it disappears when entries
    are moved into the Research topic disclosures on mobile. */
 #publications .publication-group {
-  counter-reset: publication-number;
 }
 
 /* Put the number inside the citation row, immediately before the authors.
    The outer wrapper is block-level, so numbering it would force a line break. */
 #publications .publication-group .research-publication-item > .pub-list-item::before {
-  counter-increment: publication-number;
-  content: counter(publication-number) ".";
+  content: attr(data-publication-number) ".";
   display: inline;
   margin-right: 0.45rem;
   font-weight: 600;
