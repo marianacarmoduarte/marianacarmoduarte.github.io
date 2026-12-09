@@ -987,59 +987,42 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
 }
 
 
+/* Mobile-only Research accordion: EU starts open; the other lines expand on tap. */
+@media (max-width: 767.98px) {
+  #research .research-line-disclosure {
+    margin: 0;
+  }
 
-
-/* Research-line accordion: EU starts expanded; the other lines open on demand. */
-#research .research-line-disclosure {
-  margin: 0;
-}
-
-#research .research-line-disclosure > .research-topic-button {
-  display: flex;
-  width: 100%;
-  align-items: center;
-  justify-content: space-between;
-  cursor: pointer;
-  list-style: none;
-}
-
-#research .research-line-disclosure > .research-topic-button::-webkit-details-marker {
-  display: none;
-}
-
-#research .research-line-disclosure > .research-topic-button::after {
-  content: "+";
-  margin-left: 0.75rem;
-  font-size: 1.15rem;
-  font-weight: 400;
-}
-
-#research .research-line-disclosure[open] > .research-topic-button::after {
-  content: "−";
-}
-
-#research .research-line-disclosure:not([open]) > .research-topic-button {
-  margin-bottom: 0;
-}
-
-#research .research-line-disclosure:not([open]) > .research-topic-description,
-#research .research-line-disclosure:not([open]) > .research-topic-publications-disclosure {
-  display: none;
-}
-
-
-/* Desktop Research remains fully expanded; accordion behavior is mobile-only. */
-@media (min-width: 768px) {
   #research .research-line-disclosure > .research-topic-button {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
     cursor: pointer;
+    list-style: none;
+  }
+
+  #research .research-line-disclosure > .research-topic-button::-webkit-details-marker {
+    display: none;
   }
 
   #research .research-line-disclosure > .research-topic-button::after {
-    content: none !important;
+    content: "+";
+    margin-left: 0.75rem;
+    font-size: 1.15rem;
+    font-weight: 400;
+  }
+
+  #research .research-line-disclosure[open] > .research-topic-button::after {
+    content: "−";
+  }
+
+  #research .research-line-disclosure:not([open]) > .research-topic-button {
+    margin-bottom: 0;
   }
 
   #research .research-line-disclosure:not([open]) > .research-topic-description,
   #research .research-line-disclosure:not([open]) > .research-topic-publications-disclosure {
-    display: block;
+    display: none;
   }
 }
