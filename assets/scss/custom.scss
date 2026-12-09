@@ -1022,3 +1022,13 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
     text-align: center;
   }
 }
+
+
+/* Restore the 88632f7 Publications access-note styling on mobile only. */
+@media (max-width: 767.98px) {
+  #publications .publication-access-note {
+    margin: 0.75rem 0 1.5rem;
+    font-size: 0.78rem;
+    text-align: center;
+  }
+}
