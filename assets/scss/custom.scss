@@ -495,8 +495,54 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
 
 @media (max-width: 767.98px) {
   #research .research-lines-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.85rem;
+    margin-top: 1rem;
+    margin-bottom: 1.35rem;
+  }
+
+  /* Keep the complete research descriptions visible and comfortable to read. */
+  #research .research-line-card {
+    height: auto;
+    padding: 1.1rem 1.15rem;
+  }
+
+  #research .research-line-card .research-topic-button {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    margin-bottom: 0.45rem;
+    font-size: 1.08rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  #research .research-line-card .research-topic-description {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+  }
+
+  #research .research-intro > p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 0.85rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #research .research-lines-grid {
     gap: 0.75rem;
+  }
+
+  #research .research-line-card {
+    padding: 1rem 1.05rem;
+  }
+
+  #research .research-line-card .research-topic-description {
+    font-size: 0.98rem;
+    line-height: 1.65;
   }
 }
 
