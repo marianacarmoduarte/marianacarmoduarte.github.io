@@ -1005,3 +1005,153 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
     display: block;
   }
 }
+
+
+/* A coordinated dark palette. Hugo Academic applies the .dark class to the page. */
+.dark {
+  --bs-body-color: #e7e4df;
+  --bs-body-color-rgb: 231, 228, 223;
+  --bs-body-bg: #191b1f;
+  --bs-tertiary-bg: #25282e;
+  --bs-border-color: #41454d;
+  --bs-link-color: #e17a83;
+  --bs-link-hover-color: #f09aa1;
+  color-scheme: dark;
+  background-color: #191b1f !important;
+  color: #e7e4df !important;
+}
+
+.dark body,
+.dark body #page-wrapper,
+.dark body .page-wrapper,
+.dark body main,
+.dark body header,
+.dark body footer,
+.dark body .navbar,
+.dark body .home-section,
+.dark body .home-section-bg,
+.dark body .universal-wrapper,
+.dark body .article-container {
+  background-color: #191b1f !important;
+  color: #e7e4df !important;
+}
+
+.dark body :where(h1, h2, h3, h4, h5, h6, p, li, label, blockquote, small, strong, em, td, th, .article-style, .bio-text, .pub-list-item, .research-intro, .text-muted) {
+  color: #e7e4df !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+
+.dark a:not(.btn),
+.dark a:not(.btn):visited,
+.dark #navbar-main .navbar-nav > .nav-item > a.nav-link,
+.dark #navbar-content .navbar-nav > .nav-item > a.nav-link,
+.dark #research .research-line-card .research-topic-button,
+.dark #research .research-topic-publications-disclosure > summary {
+  color: #e17a83 !important;
+}
+
+.dark a:not(.btn):hover,
+.dark a:not(.btn):focus-visible,
+.dark #navbar-main .navbar-nav > .nav-item > a.nav-link:hover,
+.dark #navbar-main .navbar-nav > .nav-item > a.nav-link:focus-visible {
+  color: #f09aa1 !important;
+}
+
+.dark #research .research-line-card {
+  background: #24272d !important;
+  border-color: #41454d !important;
+  border-top-color: var(--research-topic-color) !important;
+}
+
+.dark #research .research-line-card:has(.research-topic-button[aria-pressed="true"]) {
+  background: #2b252a !important;
+  border-color: rgba(225, 122, 131, 0.55) !important;
+  border-top-color: var(--research-topic-color) !important;
+}
+
+.dark #research .research-line-card .research-topic-button,
+.dark #research .research-line-card .research-topic-button:hover,
+.dark #research .research-line-card .research-topic-button:focus-visible {
+  color: #e17a83 !important;
+}
+
+.dark .pub-list-item .pub-action-links > .pub-abstract > .pub-abstract-content {
+  background: #25282e !important;
+  border-color: #41454d !important;
+  color: #e7e4df !important;
+}
+
+.dark #publications h2:not(.section-heading),
+.dark #publications h3,
+.dark #research .research-topic-publications-disclosure,
+.dark #publications .pub-list-item,
+.dark #data .pub-list-item {
+  border-color: #41454d !important;
+}
+
+/* Keep controls legible and consistent instead of the light-mode black/white overrides. */
+.dark .btn,
+.dark button,
+.dark input[type="button"],
+.dark input[type="submit"],
+.dark input[type="reset"],
+.dark [role="button"] {
+  color: #e7e4df !important;
+  background-color: #25282e !important;
+  border-color: #777d87 !important;
+}
+
+.dark .btn:hover,
+.dark .btn:focus-visible,
+.dark button:hover,
+.dark button:focus-visible,
+.dark [role="button"]:hover,
+.dark [role="button"]:focus-visible {
+  color: #fff !important;
+  background-color: #3a3034 !important;
+  border-color: #e17a83 !important;
+}
+
+.dark #publications .research-subsection-nav [data-research-tab].btn-outline-primary,
+.dark #publications .research-subsection-nav [data-research-tab].btn-outline-primary:visited {
+  color: #e17a83 !important;
+  background: #25282e !important;
+  border-color: #e17a83 !important;
+}
+
+.dark #publications .research-subsection-nav [data-research-tab].btn-outline-primary.active,
+.dark #publications .research-subsection-nav [data-research-tab].btn-outline-primary.active:hover,
+.dark #publications .research-subsection-nav [data-research-tab].btn-outline-primary.active:focus-visible {
+  color: #191b1f !important;
+  background: #e17a83 !important;
+  border-color: #e17a83 !important;
+}
+
+.dark #research [data-research-topic].btn-outline-primary,
+.dark #research [data-research-topic].btn-outline-primary:not(.active):hover,
+.dark #research [data-research-topic].btn-outline-primary:not(.active):focus-visible {
+  color: var(--research-topic-color) !important;
+  background: #25282e !important;
+  border-color: var(--research-topic-color) !important;
+}
+
+.dark #research [data-research-topic].btn-outline-primary.active,
+.dark #research [data-research-topic].btn-outline-primary.active:hover,
+.dark #research [data-research-topic].btn-outline-primary.active:focus-visible {
+  color: #191b1f !important;
+  background: var(--research-topic-color) !important;
+  border-color: var(--research-topic-color) !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+  color: #e7e4df !important;
+  background-color: #25282e !important;
+  border-color: #555b65 !important;
+}
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #aaa6a0 !important;
+}
