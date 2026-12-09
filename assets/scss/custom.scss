@@ -33,10 +33,11 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   }
 }
 
-/* Left-align the Publications section heading on all screen sizes. */
+/* Center the Publications section heading, as in the original layout. */
 #publications .section-heading {
-  align-items: flex-start !important;
-  text-align: left;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
 }
 
 /* Reduce horizontal and vertical whitespace in Publications only. */
@@ -61,14 +62,17 @@ body *:not(i):not([class*="icon"]):not([class*="fa-"]) {
   margin-bottom: 1.1rem;
 }
 
-#publications .pub-list-item,
+#publications .pub-list-item {
+  margin-bottom: 1.35rem;
+}
+
+/* Keep Data section publication styling independent of Publications. */
 #data .pub-list-item {
   margin-bottom: 1.35rem;
   padding-bottom: 1.1rem;
   border-bottom: 1px solid rgba(128, 128, 128, 0.22);
 }
 
-#publications .pub-list-item:last-child,
 #data .pub-list-item:last-child {
   border-bottom: 0;
   padding-bottom: 0;
