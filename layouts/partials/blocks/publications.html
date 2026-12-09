@@ -80,7 +80,9 @@
   counter-reset: publication-number;
 }
 
-#publications .publication-group .research-publication-item::before {
+/* Put the number inside the citation row, immediately before the authors.
+   The outer wrapper is block-level, so numbering it would force a line break. */
+#publications .publication-group .research-publication-item > .pub-list-item::before {
   counter-increment: publication-number;
   content: counter(publication-number) ".";
   display: inline;
@@ -89,8 +91,8 @@
 }
 
 /* Remove the file icon in the Publications section only. */
-#publications .research-publication-item .pub-icon {
-  display: none;
+#publications .publication-group .research-publication-item .pub-icon {
+  display: none !important;
 }
 /* Publication filters: white when inactive, solid coral when selected or hovered. */
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab] {
