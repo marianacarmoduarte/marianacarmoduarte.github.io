@@ -937,3 +937,33 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
   border-color: #c44755 !important;
   box-shadow: none !important;
 }
+
+/* Mobile Research accordion: show the full description only for the selected line.
+   Desktop continues to display all three descriptions. */
+@media (max-width: 767.98px) {
+  #research .research-line-card {
+    padding: 0.55rem 1.05rem;
+  }
+
+  #research .research-line-card .research-topic-button {
+    width: 100%;
+    min-height: 48px;
+    margin: 0;
+  }
+
+  #research .research-line-card .research-topic-description {
+    display: none;
+  }
+
+  #research .research-line-card:has(.research-topic-button[aria-pressed="true"]) {
+    padding: 1rem 1.05rem;
+  }
+
+  #research .research-line-card:has(.research-topic-button[aria-pressed="true"]) .research-topic-button {
+    margin-bottom: 0.45rem;
+  }
+
+  #research .research-line-card:has(.research-topic-button[aria-pressed="true"]) .research-topic-description {
+    display: block;
+  }
+}
