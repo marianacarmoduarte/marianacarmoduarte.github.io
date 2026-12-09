@@ -1017,6 +1017,38 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
   #research .research-topic-publications-mobile {
     margin-top: 0.9rem;
   }
+
+  #research .research-related-work-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0.65rem 0;
+    border: 0;
+    border-top: 1px solid rgba(196, 71, 85, 0.25);
+    background: transparent !important;
+    color: #c44755 !important;
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  #research .research-related-work-toggle:hover,
+  #research .research-related-work-toggle:focus-visible {
+    color: #a83242 !important;
+    background: transparent !important;
+  }
+
+  #research .research-topic-publications[data-mobile-topic-publications][hidden] {
+    display: none !important;
+  }
+
+  #research .research-topic-publications[data-mobile-topic-publications]:not([hidden]) {
+    display: block;
+    margin-top: 0.35rem;
+  }
 }
 
 /* Restore the 88632f7 Publications access-note size on desktop only. */
