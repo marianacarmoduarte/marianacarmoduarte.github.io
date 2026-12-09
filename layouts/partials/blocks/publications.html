@@ -72,54 +72,44 @@
 
 
 <style>
-/* Publication filters match the Abstract / Cite / Code button treatment:
-   inactive buttons are white with black text and border; active/hover are black with white text. */
-#publications .research-subsection-nav a[data-research-tab],
-#publications .research-subsection-nav a[data-research-tab]:link,
-#publications .research-subsection-nav a[data-research-tab]:visited {
+/* Publication filters: white buttons normally; black fill with white text on hover/selection. */
+.research-subsection-nav a[data-research-tab],
+.research-subsection-nav a[data-research-tab]:link,
+.research-subsection-nav a[data-research-tab]:visited {
   color: #000 !important;
   -webkit-text-fill-color: #000 !important;
-  -webkit-text-stroke: 0 !important;
-  text-shadow: none !important;
   background: #fff !important;
   background-color: #fff !important;
   border: 1px solid #000 !important;
   border-color: #000 !important;
   box-shadow: none !important;
-  text-decoration: none !important;
+  text-shadow: none !important;
+  -webkit-text-stroke: 0 !important;
 }
-#publications .research-subsection-nav a[data-research-tab]:hover,
-#publications .research-subsection-nav a[data-research-tab]:focus,
-#publications .research-subsection-nav a[data-research-tab]:focus-visible,
-#publications .research-subsection-nav a[data-research-tab]:active,
-#publications .research-subsection-nav a[data-research-tab].active,
-#publications .research-subsection-nav a[data-research-tab].active:hover,
-#publications .research-subsection-nav a[data-research-tab].active:focus,
-#publications .research-subsection-nav a[data-research-tab].active:focus-visible {
+.research-subsection-nav a[data-research-tab]:hover,
+.research-subsection-nav a[data-research-tab]:focus,
+.research-subsection-nav a[data-research-tab]:focus-visible,
+.research-subsection-nav a[data-research-tab]:active,
+.research-subsection-nav a[data-research-tab].active {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
-  -webkit-text-stroke: 0 !important;
-  text-shadow: none !important;
   background: #000 !important;
   background-color: #000 !important;
   border: 1px solid #000 !important;
   border-color: #000 !important;
   box-shadow: none !important;
-  text-decoration: none !important;
-}
-#publications .research-subsection-nav a[data-research-tab] *,
-#publications .research-subsection-nav a[data-research-tab]::before,
-#publications .research-subsection-nav a[data-research-tab]::after {
-  -webkit-text-stroke: 0 !important;
   text-shadow: none !important;
+  -webkit-text-stroke: 0 !important;
 }
-#publications .research-subsection-nav a[data-research-tab]:not(.active) * {
-  color: #000 !important;
-  -webkit-text-fill-color: #000 !important;
+.research-subsection-nav a[data-research-tab] *,
+.research-subsection-nav a[data-research-tab]::before,
+.research-subsection-nav a[data-research-tab]::after {
+  text-shadow: none !important;
+  -webkit-text-stroke: 0 !important;
 }
-#publications .research-subsection-nav a[data-research-tab].active *,
-#publications .research-subsection-nav a[data-research-tab]:hover *,
-#publications .research-subsection-nav a[data-research-tab]:focus-visible * {
+.research-subsection-nav a[data-research-tab]:hover *,
+.research-subsection-nav a[data-research-tab]:focus-visible *,
+.research-subsection-nav a[data-research-tab].active * {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
