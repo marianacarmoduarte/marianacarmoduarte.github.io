@@ -493,6 +493,40 @@ body :not(i):not([class*="icon"]):not([class*="fa-"]) {
   line-height: 1.55;
 }
 
+#research .research-line-card:has(.research-topic-button[aria-pressed="true"]) {
+  border-color: rgba(196, 71, 85, 0.5);
+  box-shadow: 0 0.25rem 0.9rem rgba(35, 35, 35, 0.08);
+}
+
+#research .research-topic-publications {
+  margin-top: 1rem;
+  padding: 1rem 1.05rem 0.35rem;
+  border: 1px solid rgba(196, 71, 85, 0.28);
+  border-radius: 0.3rem;
+  background: #fff9f9;
+}
+
+#research .research-topic-publications[hidden] {
+  display: none !important;
+}
+
+#research .research-topic-publications h3 {
+  margin: 0 0 0.75rem;
+  color: #30343b;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+#research .research-topic-publications .research-publication-item {
+  margin-bottom: 0.7rem;
+}
+
+#research .research-topic-publications .pub-list-item {
+  margin-bottom: 0;
+}
+
+
 @media (max-width: 767.98px) {
   #research .research-lines-grid {
     grid-template-columns: minmax(0, 1fr);
