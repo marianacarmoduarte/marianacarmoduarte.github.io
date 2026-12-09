@@ -862,3 +862,18 @@ input[type="reset"]:hover,
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+
+
+/* Keep the site name in the top-left navbar black in every link state. */
+#navbar-main .navbar-brand,
+#navbar-main .navbar-brand:link,
+#navbar-main .navbar-brand:visited,
+#navbar-main .navbar-brand:hover,
+#navbar-main .navbar-brand:focus,
+#navbar-main .navbar-brand:active,
+#navbar-main .navbar-brand span,
+#navbar-main .navbar-brand strong {
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+  text-decoration: none !important;
+}
