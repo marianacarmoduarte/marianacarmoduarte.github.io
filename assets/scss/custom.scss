@@ -629,3 +629,24 @@ a:not(.btn):focus-visible {
     padding-right: 0.25rem !important;
   }
 }
+
+/* Make every main navigation item uniform in size, weight, and black colour. */
+#navbar-main .navbar-nav > .nav-item > a.nav-link,
+#navbar-main .navbar-nav > .nav-item > a.nav-link:visited,
+#navbar-content .navbar-nav > .nav-item > a.nav-link,
+#navbar-content .navbar-nav > .nav-item > a.nav-link:visited {
+  color: #000 !important;
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+}
+
+#navbar-main .navbar-nav > .nav-item > a.nav-link:hover,
+#navbar-main .navbar-nav > .nav-item > a.nav-link:focus-visible,
+#navbar-main .navbar-nav > .nav-item > a.nav-link.active,
+#navbar-content .navbar-nav > .nav-item > a.nav-link:hover,
+#navbar-content .navbar-nav > .nav-item > a.nav-link:focus-visible,
+#navbar-content .navbar-nav > .nav-item > a.nav-link.active {
+  color: #000 !important;
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+}
