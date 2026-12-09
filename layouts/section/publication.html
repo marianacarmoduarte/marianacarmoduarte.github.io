@@ -1,11 +1,13 @@
 {{- define "main" -}}
 
 <div id="publications" class="publication-archive-page">
-  <div class="row justify-content-center">
-    <div class="section-heading col-12 mb-5 text-center">
-      <h1 class="mb-0">Publications</h1>
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="section-heading col-12 mb-5 text-center">
+        <h1 class="mb-0">Publications</h1>
+      </div>
+      {{ partial "blocks/publications.html" (dict "wcBlock" .) }}
     </div>
-    {{ partial "blocks/publications.html" (dict "wcBlock" .) }}
   </div>
 </div>
 
