@@ -73,6 +73,20 @@
 
 
 <style>
+/* Number publications independently within each category, newest first.
+   Scope numbering to the Publications section so it disappears when entries
+   are moved into the Research topic disclosures on mobile. */
+#publications .publication-group {
+  counter-reset: publication-number;
+}
+
+#publications .publication-group .research-publication-item::before {
+  counter-increment: publication-number;
+  content: counter(publication-number) ".";
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
 /* Publication filters: white when inactive, solid coral when selected or hovered. */
 html body nav.research-subsection-nav > a.publication-filter-button[data-research-tab] {
   color: #c44755 !important;
