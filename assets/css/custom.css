@@ -615,3 +615,50 @@ input[type="reset"]:hover,
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+
+
+/* Canonical publication-filter colours: white/black at rest, black/white on hover or selection. */
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab],
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:link,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:visited {
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  background: #fff !important;
+  background-color: #fff !important;
+  background-image: none !important;
+  border: 1px solid #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:hover,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:focus,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:focus-visible,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:active,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab].active,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab].active:hover,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab].active:focus,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab].active:focus-visible {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  background: #000 !important;
+  background-color: #000 !important;
+  background-image: none !important;
+  border: 1px solid #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab] *,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:hover *,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab].active * {
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab]:hover *,
+html body #publications nav.research-subsection-nav > a.btn[data-research-tab].active * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
