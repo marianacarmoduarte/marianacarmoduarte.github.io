@@ -1069,3 +1069,10 @@ html body #publications nav.research-subsection-nav > a.publication-filter-butto
     text-align: center;
   }
 }
+
+/* The per-card Related work controls are mobile-only; desktop keeps its separate panel. */
+@media (min-width: 768px) {
+  #research .research-topic-publications-mobile {
+    display: none !important;
+  }
+}
